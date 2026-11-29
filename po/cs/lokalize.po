@@ -1678,15 +1678,13 @@ msgid "Attach Alternate Translation File"
 msgstr "Připojit soubor s alternativním překladem"
 
 #: src/editortab.cpp:1760
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Would you like to search for the source file locally or via lxr.kde.org?"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Would you like to search for the source file locally or via codesearch.kde."
 "org?"
-msgstr "Chcete vyhledat zdrojový soubor lokálně nebo přes lxr.kde.org?"
+msgstr ""
+"Chcete vyhledat zdrojový soubor lokálně nebo na stránce codesearch.kde.org?"
 
 #: src/editortab.cpp:1761
 #, kde-format
@@ -1701,12 +1699,10 @@ msgid "Search Locally"
 msgstr "Hledat místně"
 
 #: src/editortab.cpp:1763 src/editortab.cpp:1807
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search on lxr.kde.org"
+#, kde-format
 msgctxt "@action"
 msgid "Search on codesearch.kde.org"
-msgstr "Hledat na lxr.kde.org"
+msgstr "Hledat na codesearch.kde.org"
 
 #: src/editortab.cpp:1766 src/editortab.cpp:1811
 #, kde-format
