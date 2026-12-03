@@ -17,14 +17,14 @@ msgstr ""
 "Project-Id-Version: lokalize\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-23 01:07+0000\n"
-"PO-Revision-Date: 2026-09-15 15:31+0900\n"
+"PO-Revision-Date: 2026-12-02 17:11+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #, kde-format
@@ -1641,15 +1641,12 @@ msgid "Attach Alternate Translation File"
 msgstr "附加其他翻譯的檔案"
 
 #: src/editortab.cpp:1760
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Would you like to search for the source file locally or via lxr.kde.org?"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Would you like to search for the source file locally or via codesearch.kde."
 "org?"
-msgstr "您想要在本機搜尋來源檔案或是透過 lxr.kde.org 呢？"
+msgstr "您想要在本機搜尋來源檔案，還是要在 codesearch.kde.org 搜尋呢？"
 
 #: src/editortab.cpp:1761
 #, kde-format
@@ -1664,12 +1661,10 @@ msgid "Search Locally"
 msgstr "在本機搜尋"
 
 #: src/editortab.cpp:1763 src/editortab.cpp:1807
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search on lxr.kde.org"
+#, kde-format
 msgctxt "@action"
 msgid "Search on codesearch.kde.org"
-msgstr "在 lxr.kde.org 搜尋"
+msgstr "在 codesearch.kde.org 搜尋"
 
 #: src/editortab.cpp:1766 src/editortab.cpp:1811
 #, kde-format
