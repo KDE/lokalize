@@ -1,0 +1,4636 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: lokalize\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-23 01:07+0000\n"
+"PO-Revision-Date: 2026-12-03 12:10+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#, kde-format
+msgid "default"
+msgstr "andoza"
+
+#: src/alttransview.cpp:38 src/alttransview.cpp:41
+#, kde-format
+msgctxt "@title:window"
+msgid "Alternate Translations"
+msgstr "Muqobil tarjimalar"
+
+#: src/alttransview.cpp:163
+#, kde-format
+msgid "From alternate translations folder"
+msgstr "Muqobil tarjimalar jildidan"
+
+#: src/alttransview.cpp:186
+#, kde-format
+msgctxt "Title for an alternate translation entry context diff."
+msgid "Comparison with previous context:"
+msgstr "Avvalgi kontekst bilan taqqoslaş:"
+
+#: src/alttransview.cpp:201
+#, kde-format
+msgctxt "Title for alternate translation source diff."
+msgid "Comparison with previous source:"
+msgstr "Avvalgi manba bilan taqqoslaş:"
+
+#: src/alttransview.cpp:259
+#, kde-format
+msgid ""
+"There is useful data available in Alternate Translations view.\n"
+"\n"
+"For Gettext PO files it displays difference between current source text and "
+"the source text corresponding to the fuzzy translation found by msgmerge "
+"when updating PO based on POT template.\n"
+"\n"
+"Do you want to show the view with the data?"
+msgstr ""
+"Muqobil tarjimalar körinişida foydali maʼlumotlar mavjud.\n"
+"\n"
+"Gettext PO fayllari uçun u joriy manba matni bilan POT şabloni asosida PO "
+"faylini yangilaşda msgmerge topgan noaniq tarjimaga mos keluvçi manba matni "
+"örtasidagi farqni körsatadi.\n"
+"\n"
+"Maʼlumotlar körinişini körsatişni istaysizmi?"
+
+#: src/alttransview.cpp:264
+#, kde-format
+msgctxt "@title"
+msgid "Alternative Translations Available"
+msgstr "Muqobil tarjimalar mavjud"
+
+#: src/alttransview.cpp:265
+#, kde-format
+msgctxt "@action"
+msgid "Show Data View"
+msgstr "Maʼlumotlar körinişini körsatiş"
+
+#: src/alttransview.cpp:284
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Origin: %1"
+msgstr "Kelib çiqişi: %1"
+
+#: src/alttransview.cpp:291
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Sometimes, if source text is changed, its translation becomes deprecated and "
+"is either marked as needing review (i.e., loses approval status), or (only "
+"in case of XLIFF file) moved to the alternate translations section "
+"accompanying the unit. This toolview also shows the difference between "
+"current source string and the previous source string, so that you can easily "
+"see which changes should be applied to existing translation to make it "
+"reflect current source. Double-clicking any word in this toolview inserts it "
+"into translation. Drop translation file onto this toolview to use it as a "
+"source for additional alternate translations."
+msgstr ""
+"Baʼzan manba matni özgarganda, uning tarjimasi eskiradi va tekşiruv talab "
+"qiluvçi sifatida belgilanadi (yaʼni tasdiqlanganlik holatini yöqotadi) yoki "
+"(faqat XLIFF fayli holatida) birlikka hamroh bölgan muqobil tarjimalar "
+"bölimiga köçiriladi. Bu asboblar körinişi joriy manba satri bilan avvalgi "
+"manba satri örtasidagi farqni ham körsatadi, şunda mavjud tarjimani joriy "
+"manbaga moslaştiriş uçun qanday özgarişlar kiritiş kerakligini osonlikça "
+"körişingiz mumkin. Bu körinişdagi istalgan sözga ikki marta bosiş uni "
+"tarjimaga qöşadi. Qöşimça muqobil tarjimalar manbai sifatida foydalaniş uçun "
+"tarjima faylini bu körinişga sudrab taşlang."
+
+#: src/alttransview.cpp:323
+#, kde-format
+msgctxt "@item Undo action"
+msgid "Use alternate translation"
+msgstr "Muqobil tarjimadan foydalaniş"
+
+#: src/binunitsview.cpp:109
+#, kde-format
+msgid "no"
+msgstr "yöq"
+
+#: src/binunitsview.cpp:109
+#, kde-format
+msgid "yes"
+msgstr "ha"
+
+#: src/binunitsview.cpp:129
+#, kde-format
+msgctxt "@title:column"
+msgid "Source"
+msgstr "Manba"
+
+#: src/binunitsview.cpp:131
+#, kde-format
+msgctxt "@title:column"
+msgid "Target"
+msgstr "Maqsad"
+
+#: src/binunitsview.cpp:133
+#, kde-format
+msgctxt "@title:column"
+msgid "Approved"
+msgstr "Tasdiqlangan"
+
+#: src/binunitsview.cpp:140
+#, kde-format
+msgctxt "@title toolview name"
+msgid "Binary Units"
+msgstr "Ikkilik birliklar"
+
+#: src/binunitsview.cpp:178
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Set the file"
+msgstr "Faylni belgilaş"
+
+#: src/binunitsview.cpp:179
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Use source file"
+msgstr "Manba fayldan foydalaniş"
+
+#: src/catalog/catalog.cpp:41
+#, kde-format
+msgid "All supported files (*.po *.pot *.xlf *.xliff *.ts)"
+msgstr "Barça qöllab-quvvatlanadigan fayllar (*.po *.pot *.xlf *.xliff *.ts)"
+
+#: src/catalog/catalog.cpp:42
+#, kde-format
+msgid "Gettext (*.po *.pot)"
+msgstr "Gettext (*.po *.pot)"
+
+#: src/catalog/catalog.cpp:44
+#, kde-format
+msgid "All supported files (*.po *.xlf *.xliff *.ts)"
+msgstr "Barça qöllab-quvvatlanadigan fayllar (*.po *.xlf *.xliff *.ts)"
+
+#: src/catalog/catalog.cpp:45
+#, kde-format
+msgid "Gettext (*.po)"
+msgstr "Gettext (*.po)"
+
+#: src/catalog/catalog.cpp:47
+#, kde-format
+msgid "XLIFF (*.xlf *.xliff)"
+msgstr "XLIFF (*.xlf *.xliff)"
+
+#: src/catalog/catalog.cpp:48
+#, kde-format
+msgid "Linguist (*.ts)"
+msgstr "Linguist (*.ts)"
+
+#: src/catalog/catalog.cpp:57
+#, kde-format
+msgid "New"
+msgstr "Yangi"
+
+#: src/catalog/catalog.cpp:58
+#, kde-format
+msgid "Needs translation"
+msgstr "Tarjima talab qiladi"
+
+#: src/catalog/catalog.cpp:59
+#, kde-format
+msgid "Needs full localization"
+msgstr "Töliq mahalliylaştiriş talab qiladi"
+
+#: src/catalog/catalog.cpp:60
+#, kde-format
+msgid "Needs adaptation"
+msgstr "Moslaştiriş talab qiladi"
+
+#: src/catalog/catalog.cpp:61
+#, kde-format
+msgid "Translated"
+msgstr "Tarjima qilingan"
+
+#: src/catalog/catalog.cpp:62
+#, kde-format
+msgid "Needs translation review"
+msgstr "Tarjima tekşiruvini talab qiladi"
+
+#: src/catalog/catalog.cpp:63
+#, kde-format
+msgid "Needs full localization review"
+msgstr "Töliq mahalliylaştiriş tekşiruvini talab qiladi"
+
+#: src/catalog/catalog.cpp:64
+#, kde-format
+msgid "Needs adaptation review"
+msgstr "Moslaştiriş tekşiruvini talab qiladi"
+
+#: src/catalog/catalog.cpp:65
+#, kde-format
+msgid "Final"
+msgstr "Yakuniy"
+
+#: src/catalog/catalog.cpp:66
+#, kde-format
+msgid "Signed-off"
+msgstr "Tasdiqlab imzolangan"
+
+#: src/catalog/catalogstring.cpp:56
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "Start of paired tag"
+msgstr "Juft teg boşlanişi"
+
+#: src/catalog/catalogstring.cpp:57
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "End of paired tag"
+msgstr "Juft teg yakuni"
+
+#: src/catalog/catalogstring.cpp:58
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "Stand-alone tag"
+msgstr "Mustaqil teg"
+
+#: src/catalog/catalogstring.cpp:59
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "Isolated tag"
+msgstr "Ajratilgan teg"
+
+#: src/catalog/catalogstring.cpp:61
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "Marker"
+msgstr "Belgilagiç"
+
+#: src/catalog/catalogstring.cpp:62
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "Generic group placeholder"
+msgstr "Umumiy guruh örinbosari"
+
+#: src/catalog/catalogstring.cpp:63
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "Sub-flow"
+msgstr "Quyi oqim"
+
+#: src/catalog/catalogstring.cpp:65
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "Generic placeholder"
+msgstr "Umumiy örinbosar"
+
+#: src/catalog/catalogstring.cpp:66
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "Start of paired placeholder"
+msgstr "Juft örinbosar boşlanişi"
+
+#: src/catalog/catalogstring.cpp:67
+#, kde-format
+msgctxt "XLIFF inline tag name"
+msgid "End of paired placeholder"
+msgstr "Juft örinbosar yakuni"
+
+#: src/catalog/catalogstring.cpp:111
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "abbreviation"
+msgstr "qisqartma"
+
+#: src/catalog/catalogstring.cpp:112
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"abbreviated form: a term resulting from the omission of any part of the full "
+"term while designating the same concept"
+msgstr ""
+"qisqartirilgan şakl: bir xil tuşunçani ifodalagan holda töliq atamaning "
+"biror qismini tuşirib qoldiriş natijasida hosil bölgan atama"
+
+#: src/catalog/catalogstring.cpp:114
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"abbreviation: an abbreviated form of a simple term resulting from the "
+"omission of some of its letters (e.g. 'adj.' for 'adjective')"
+msgstr ""
+"qisqartma: oddiy atamaning baʼzi harflarini tuşirib qoldiriş natijasida "
+"hosil bölgan qisqartirilgan şakl (masalan, 'adjective' örniga 'adj.')"
+
+#: src/catalog/catalogstring.cpp:116
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"acronym: an abbreviated form of a term made up of letters from the full form "
+"of a multiword term strung together into a sequence pronounced only "
+"syllabically (e.g. 'radar' for 'radio detecting and ranging')"
+msgstr ""
+"akronim: köp sözli atamaning töliq şaklidan olingan va faqat böğinlab "
+"talaffuz qilinadigan harflar ketma-ketligidan tuzilgan qisqartirilgan şakl "
+"(masalan, 'radio detecting and ranging' örniga 'radar')"
+
+#: src/catalog/catalogstring.cpp:118
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"appellation: a proper-name term, such as the name of an agency or other "
+"proper entity"
+msgstr "nomlaniş: muassasa yoki boşqa aniq obyekt nomi kabi atoqli ot atamasi"
+
+#: src/catalog/catalogstring.cpp:120
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"collocation: a recurrent word combination characterized by cohesion in that "
+"the components of the collocation must co-occur within an utterance or "
+"series of utterances, even though they do not necessarily have to maintain "
+"immediate proximity to one another"
+msgstr ""
+"kollokatsiya: tarkibiy qismlari bir-biriga bevosita yaqin turişi şart "
+"bölmasa-da, bir jumla yoki jumlalar qatorida birga keladigan, özaro "
+"boğliqligi bilan ajralib turuvçi takrorlanuvçi söz birikmasi"
+
+#: src/catalog/catalogstring.cpp:122
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"common name: a synonym for an international scientific term that is used in "
+"general discourse in a given language"
+msgstr ""
+"umumiy nom: muayyan tilda umumiy nutqda qöllaniladigan xalqaro ilmiy "
+"atamaning sinonimi"
+
+#: src/catalog/catalogstring.cpp:123
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "date and/or time"
+msgstr "sana va/yoki vaqt"
+
+#: src/catalog/catalogstring.cpp:125
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"equation: an expression used to represent a concept based on a statement "
+"that two mathematical expressions are, for instance, equal as identified by "
+"the equal sign (=), or assigned to one another by a similar sign"
+msgstr ""
+"tenglama: ikki matematik ifodaning, masalan, tenglik belgisi (=) bilan "
+"körsatilganidek tengligi yoki öxşaş belgi orqali bir-biriga tayinlangani "
+"haqidagi tasdiqqa asoslanib tuşunçani ifodalaş uçun işlatiladigan ifoda"
+
+#: src/catalog/catalogstring.cpp:127
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"expanded form: The complete representation of a term for which there is an "
+"abbreviated form"
+msgstr ""
+"kengaytirilgan şakl: qisqartirilgan şakli mavjud bölgan atamaning töliq "
+"körinişi"
+
+#: src/catalog/catalogstring.cpp:128
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"formula: figures, symbols or the like used to express a concept briefly, "
+"such as a mathematical or chemical formula"
+msgstr ""
+"formula: matematik yoki kimyoviy formula kabi biror tuşunçani qisqaça "
+"ifodalaş uçun işlatiladigan raqamlar, belgilar va şunga öxşaşlar"
+
+#: src/catalog/catalogstring.cpp:129
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"head term: the concept designation that has been chosen to head a "
+"terminological record"
+msgstr ""
+"boş atama: terminologik yozuvga sarlavha qilib tanlangan tuşunça belgisi"
+
+#: src/catalog/catalogstring.cpp:131
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"initialism: an abbreviated form of a term consisting of some of the initial "
+"letters of the words making up a multiword term or the term elements making "
+"up a compound term when these letters are pronounced individually (e.g. "
+"'BSE' for 'bovine spongiform encephalopathy')"
+msgstr ""
+"initsializm: köp sözli atamani taşkil etuvçi sözlarning yoki qöşma atama "
+"qismlarining har biri alohida talaffuz qilinadigan boşlanğiç harflaridan "
+"iborat qisqartirilgan şakl (masalan, 'bovine spongiform encephalopathy' "
+"örniga 'BSE')"
+
+#: src/catalog/catalogstring.cpp:135
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"international scientific term: a term that is part of an international "
+"scientific nomenclature as adopted by an appropriate scientific body"
+msgstr ""
+"xalqaro ilmiy atama: tegişli ilmiy taşkilot tomonidan qabul qilingan xalqaro "
+"ilmiy nomenklaturaning bir qismi bölgan atama"
+
+#: src/catalog/catalogstring.cpp:136
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"internationalism: a term that has the same or nearly identical orthographic "
+"or phonemic form in many languages"
+msgstr ""
+"internatsionalizm: köplab tillarda bir xil yoki deyarli bir xil imloviy "
+"yoxud fonemik şaklga ega bölgan atama"
+
+#: src/catalog/catalogstring.cpp:138
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"logical expression: an expression used to represent a concept based on "
+"mathematical or logical relations, such as statements of inequality, set "
+"relationships, Boolean operations, and the like"
+msgstr ""
+"mantiqiy ifoda: tengsizlik tasdiqlari, töplam munosabatlari, mantiqiy (Bul) "
+"amallar va şunga öxşaş matematik yoki mantiqiy munosabatlar asosida "
+"tuşunçani ifodalaş uçun işlatiladigan ifoda"
+
+#: src/catalog/catalogstring.cpp:140
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "materials management unit: a unit to track object"
+msgstr "materiallarni boşqariş birligi: obyektni kuzatiş birligi"
+
+#: src/catalog/catalogstring.cpp:141
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "name"
+msgstr "nomi"
+
+#: src/catalog/catalogstring.cpp:143
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"near synonym: a term that represents the same or a very similar concept as "
+"another term in the same language, but for which interchangeability is "
+"limited to some contexts and inapplicable in others"
+msgstr ""
+"yaqin sinonim: bir tildagi boşqa atama bilan bir xil yoki juda öxşaş "
+"tuşunçani ifodalovçi, ammo özaro almaştiriş faqat ayrim kontekstlarda mumkin "
+"bölgan va boşqalarida qöllanmaydigan atama"
+
+#: src/catalog/catalogstring.cpp:145
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"part number: a unique alphanumeric designation assigned to an object in a "
+"manufacturing system"
+msgstr ""
+"qism raqami: işlab çiqariş tizimida obyektga tayinlangan yagona harf-raqamli "
+"belgi"
+
+#: src/catalog/catalogstring.cpp:146
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "phrase"
+msgstr "ibora"
+
+#: src/catalog/catalogstring.cpp:148
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"phraseological: a group of two or more words that form a unit, the meaning "
+"of which frequently cannot be deduced based on the combined sense of the "
+"words making up the phrase"
+msgstr ""
+"frazeologik: maʼnosi köpinça uni taşkil etuvçi sözlarning birgalikdagi "
+"maʼnosidan kelib çiqmaydigan, yaxlit birlik hosil qiluvçi ikki yoki undan "
+"ortiq sözlar guruhi"
+
+#: src/catalog/catalogstring.cpp:150
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "protected: the marked text should not be translated"
+msgstr "himoyalangan: belgilangan matn tarjima qilinmasligi kerak"
+
+#: src/catalog/catalogstring.cpp:152
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"romanized form: a form of a term resulting from an operation whereby non-"
+"Latin writing systems are converted to the Latin alphabet"
+msgstr ""
+"lotinlaştirilgan şakl: lotin bölmagan yozuv tizimlarini lotin alifbosiga "
+"ötkaziş amali natijasida hosil bölgan atama şakli"
+
+#: src/catalog/catalogstring.cpp:153
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "segment: the marked text represents a segment"
+msgstr "segment: belgilangan matn segmentni ifodalaydi"
+
+#: src/catalog/catalogstring.cpp:154
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "set phrase: a fixed, lexicalized phrase"
+msgstr "turğun ibora: barqaror, leksikallaşgan ibora"
+
+#: src/catalog/catalogstring.cpp:156
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"short form: a variant of a multiword term that includes fewer words than the "
+"full form of the term (e.g. 'Group of Twenty-four' for 'Intergovernmental "
+"Group of Twenty-four on International Monetary Affairs')"
+msgstr ""
+"qisqa şakl: köp sözli atamaning töliq şakliga qaraganda kamroq sözdan iborat "
+"varianti (masalan, 'Intergovernmental Group of Twenty-four on International "
+"Monetary Affairs' örniga 'Group of Twenty-four')"
+
+#: src/catalog/catalogstring.cpp:159
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"stock keeping unit: an inventory item identified by a unique alphanumeric "
+"designation assigned to an object in an inventory control system"
+msgstr ""
+"tovar hisob birligi: ombor nazorati tizimida obyektga tayinlangan yagona "
+"harf-raqamli belgi bilan aniqlanadigan inventar birligi"
+
+#: src/catalog/catalogstring.cpp:160
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "standard text: a fixed chunk of recurring text"
+msgstr "standart matn: takrorlanuvçi matnning barqaror qismi"
+
+#: src/catalog/catalogstring.cpp:161
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"symbol: a designation of a concept by letters, numerals, pictograms or any "
+"combination thereof"
+msgstr ""
+"belgi: tuşunçaning harflar, raqamlar, piktogrammalar yoki ularning istalgan "
+"kombinatsiyasi orqali ifodalanişi"
+
+#: src/catalog/catalogstring.cpp:162
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"synonym: a term that represents the same or a very similar concept as the "
+"main entry term in a term entry"
+msgstr ""
+"sinonim: atama yozuvidagi asosiy atama bilan bir xil yoki juda öxşaş "
+"tuşunçani ifodalovçi atama"
+
+#: src/catalog/catalogstring.cpp:164
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"synonymous phrase: phraseological unit in a language that expresses the same "
+"semantic content as another phrase in that same language"
+msgstr ""
+"sinonim ibora: bir tildagi boşqa ibora bilan bir xil semantik mazmunni "
+"ifodalovçi frazeologik birlik"
+
+#: src/catalog/catalogstring.cpp:165
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "term"
+msgstr "atama"
+
+#: src/catalog/catalogstring.cpp:167
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"transcribed form: a form of a term resulting from an operation whereby the "
+"characters of one writing system are represented by characters from another "
+"writing system, taking into account the pronunciation of the characters "
+"converted"
+msgstr ""
+"transkripsiyalangan şakl: bir yozuv tizimi belgilarini ularning talaffuzini "
+"hisobga olgan holda boşqa yozuv tizimi belgilari bilan ifodalaş natijasida "
+"hosil bölgan atama şakli"
+
+#: src/catalog/catalogstring.cpp:170
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"transliterated form: a form of a term resulting from an operation whereby "
+"the characters of an alphabetic writing system are represented by characters "
+"from another alphabetic writing system"
+msgstr ""
+"transliteratsiyalangan şakl: bir alifboli yozuv tizimi belgilarini boşqa "
+"alifboli yozuv tizimi belgilari bilan ifodalaş natijasida hosil bölgan atama "
+"şakli"
+
+#: src/catalog/catalogstring.cpp:173
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid ""
+"truncated term: an abbreviated form of a term resulting from the omission of "
+"one or more term elements or syllables (e.g. 'flu' for 'influenza')"
+msgstr ""
+"qisqartilgan atama: bir yoki bir neçta atama unsurlari yoxud böğinlarini "
+"tuşirib qoldiriş natijasida hosil bölgan qisqartirilgan atama şakli "
+"(masalan, 'influenza' örniga 'flu')"
+
+#: src/catalog/catalogstring.cpp:175
+#, kde-format
+msgctxt "XLIFF mark type"
+msgid "variant: one of the alternate forms of a term"
+msgstr "variant: atamaning muqobil şakllaridan biri"
+
+#: src/catalog/cmd.cpp:75
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Insertion"
+msgstr "Qöşiş"
+
+#: src/catalog/cmd.cpp:115
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Deletion"
+msgstr "Öçiriş"
+
+#: src/catalog/cmd.cpp:162
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Approvement toggling"
+msgstr "Tasdiqlanişni almaştiriş"
+
+#: src/catalog/cmd.cpp:180
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Markup Insertion"
+msgstr "Belgilov qöşiş"
+
+#: src/catalog/cmd.cpp:203
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Markup Deletion"
+msgstr "Belgilovni öçiriş"
+
+#: src/catalog/cmd.cpp:225
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Note setting"
+msgstr "Eslatma qöyiş"
+
+#: src/catalog/cmd.cpp:260
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Update/add workflow phase"
+msgstr "Iş jarayoni bosqiçini yangilaş/qöşiş"
+
+#: src/catalog/cmd.cpp:279
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Translation Equivalence Setting"
+msgstr "Tarjima ekvivalentligini belgilaş"
+
+#: src/catalog/cmd.cpp:336
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Remove text with markup"
+msgstr "Matnni belgilov bilan olib taşlaş"
+
+#: src/catalog/cmd.cpp:381 src/xlifftextedit.cpp:575
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Insert text with markup"
+msgstr "Matnni belgilov bilan qöşiş"
+
+#: src/catalog/gettext/gettextstorage.cpp:100
+#, kde-format
+msgid "separator for different-length string alternatives"
+msgstr "turli uzunlikdagi muqobil satrlar ajratuvçisi"
+
+#: src/catalog/gettext/gettextstorage.cpp:290
+#, kde-format
+msgid ""
+"Previous source value, saved by Gettext during transition to a newer POT "
+"template"
+msgstr ""
+"Yangi POT şabloniga ötişda Gettext tomonidan saqlangan avvalgi manba qiymati"
+
+#: src/catalog/gettextheader.cpp:457
+#, kde-format
+msgctxt "@window:title"
+msgid "Author Name Missing"
+msgstr "Muallif ismi kiritilmagan"
+
+#: src/catalog/gettextheader.cpp:458
+#, kde-format
+msgid "Your name:"
+msgstr "Ismingiz:"
+
+#: src/catalog/gettextheader.cpp:469
+#, kde-format
+msgctxt "@window:title"
+msgid "Author Email Missing"
+msgstr "Muallif elektron poçtasi kiritilmagan"
+
+#: src/catalog/gettextheader.cpp:470
+#, kde-format
+msgid "Your email:"
+msgstr "Elektron poçtangiz:"
+
+#: src/catalog/ts/tsstorage.cpp:440
+#, kde-format
+msgid "Previous source value, saved by lupdate tool"
+msgstr "lupdate vositasi tomonidan saqlangan avvalgi manba qiymati"
+
+#: src/cataloglistview/cataloglistview.cpp:56
+#, kde-format
+msgctxt "@title:window aka Message Tree"
+msgid "Translation Units"
+msgstr "Tarjima birliklari"
+
+#: src/cataloglistview/cataloglistview.cpp:82 src/glossary/glossarytab.cpp:123
+#: src/project/projecttab.cpp:58
+#, kde-format
+msgid "Search"
+msgstr "Qidiriş"
+
+#: src/cataloglistview/cataloglistview.cpp:83 src/glossary/glossarytab.cpp:125
+#: src/project/projecttab.cpp:59
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Activated by Ctrl+L. Accepts regular expressions"
+msgstr "Ctrl+L orqali faollaştiriladi. Muntazam ifodalarni qabul qiladi"
+
+#: src/cataloglistview/cataloglistview.cpp:90
+#, kde-format
+msgid "Options"
+msgstr "Parametrlar"
+
+#: src/cataloglistview/cataloglistview.cpp:211
+#, kde-format
+msgid "Reset individual filter"
+msgstr "Alohida filtrni tiklaş"
+
+#: src/cataloglistview/cataloglistview.cpp:216 src/tm/tmtab.cpp:370
+#, kde-format
+msgid "Case insensitive"
+msgstr "Katta-kiçik harfga sezgir emas"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_ignoreAccelMarks)
+#: src/cataloglistview/cataloglistview.cpp:217 src/findextension.ui:40
+#, kde-format
+msgid "Ignore accelerator marks"
+msgstr "Tezkor tugma belgilariga eʼtibor bermaslik"
+
+#: src/cataloglistview/cataloglistview.cpp:218
+#, kde-format
+msgid "Ready"
+msgstr "Tayyor"
+
+#: src/cataloglistview/cataloglistview.cpp:219
+#, kde-format
+msgid "Non-ready"
+msgstr "Tayyor emas"
+
+#: src/cataloglistview/cataloglistview.cpp:220
+#, kde-format
+msgid "Non-empty"
+msgstr "Böş emas"
+
+#: src/cataloglistview/cataloglistview.cpp:221
+#, kde-format
+msgid "Empty"
+msgstr "Böş"
+
+#: src/cataloglistview/cataloglistview.cpp:222
+#, kde-format
+msgid "Changed since file open"
+msgstr "Fayl oçilgandan beri özgargan"
+
+#: src/cataloglistview/cataloglistview.cpp:223
+#, kde-format
+msgid "Unchanged since file open"
+msgstr "Fayl oçilgandan beri özgarmagan"
+
+#: src/cataloglistview/cataloglistview.cpp:224
+#, kde-format
+msgid "Same in sync file"
+msgstr "Sinxronlaş faylida bir xil"
+
+#: src/cataloglistview/cataloglistview.cpp:225
+#, kde-format
+msgid "Different in sync file"
+msgstr "Sinxronlaş faylida farqli"
+
+#: src/cataloglistview/cataloglistview.cpp:226
+#, kde-format
+msgid "Not in sync file"
+msgstr "Sinxronlaş faylida yöq"
+
+#: src/cataloglistview/cataloglistview.cpp:227
+#, kde-format
+msgid "Plural"
+msgstr "Köplik"
+
+#: src/cataloglistview/cataloglistview.cpp:228
+#, kde-format
+msgid "Non-plural"
+msgstr "Köplik emas"
+
+#: src/cataloglistview/cataloglistview.cpp:233
+#, kde-format
+msgctxt "@title:inmenu"
+msgid "Basic"
+msgstr "Asosiy"
+
+#: src/cataloglistview/cataloglistview.cpp:234
+#, kde-format
+msgctxt "@title:inmenu"
+msgid "States"
+msgstr "Holatlar"
+
+#: src/cataloglistview/cataloglistview.cpp:236
+#, kde-format
+msgctxt "@title:inmenu user selects a column to search within from a menu"
+msgid "Search Column"
+msgstr "Qidiriş ustuni"
+
+#: src/cataloglistview/cataloglistview.cpp:240
+#, kde-format
+msgctxt "@title:inmenu"
+msgid "Re-sort and refilter on content change"
+msgstr "Tarkib özgarganda qayta saralaş va filtrlaş"
+
+#: src/cataloglistview/cataloglistview.cpp:260
+#, kde-format
+msgctxt "@item:inmenu all columns"
+msgid "All"
+msgstr "Hammasi"
+
+#: src/cataloglistview/catalogmodel.cpp:91
+#, kde-format
+msgctxt "@title:column"
+msgid "Entry"
+msgstr "Yozuv"
+
+#: src/cataloglistview/catalogmodel.cpp:93 src/filesearch/filesearchtab.cpp:351
+#: src/glossary/glossary.cpp:195 src/tm/qamodel.cpp:95 src/tm/tmtab.cpp:67
+#, kde-format
+msgctxt "@title:column Original text"
+msgid "Source"
+msgstr "Manba"
+
+#: src/cataloglistview/catalogmodel.cpp:95 src/filesearch/filesearchtab.cpp:353
+#: src/glossary/glossary.cpp:197 src/tm/tmtab.cpp:68
+#, kde-format
+msgctxt "@title:column Text in target language"
+msgid "Target"
+msgstr "Maqsad"
+
+#: src/cataloglistview/catalogmodel.cpp:97
+#, kde-format
+msgctxt "@title:column"
+msgid "Notes"
+msgstr "Eslatmalar"
+
+#: src/cataloglistview/catalogmodel.cpp:99 src/tm/tmtab.cpp:69
+#, kde-format
+msgctxt "@title:column"
+msgid "Context"
+msgstr "Kontekst"
+
+#: src/cataloglistview/catalogmodel.cpp:101
+#, kde-format
+msgctxt "@title:column"
+msgid "Files"
+msgstr "Fayllar"
+
+#: src/cataloglistview/catalogmodel.cpp:103
+#: src/filesearch/filesearchtab.cpp:357 src/tm/tmtab.cpp:71
+#, kde-format
+msgctxt "@title:column"
+msgid "Translation Status"
+msgstr "Tarjima holati"
+
+#: src/cataloglistview/catalogmodel.cpp:105
+#, kde-format
+msgctxt "@title:column"
+msgid "Modified"
+msgstr "Özgargan"
+
+#: src/cataloglistview/catalogmodel.cpp:107
+#, kde-format
+msgctxt "@title:column Length of the original text"
+msgid "Source Length"
+msgstr "Manba uzunligi"
+
+#: src/cataloglistview/catalogmodel.cpp:109
+#, kde-format
+msgctxt "@title:column Length of the text in target language"
+msgid "Target Length"
+msgstr "Maqsad uzunligi"
+
+#: src/cataloglistview/catalogmodel.cpp:145 src/editortab.cpp:1214
+#: src/editortab.cpp:1419 src/tm/tmtab.cpp:234
+#, kde-format
+msgctxt "@info:status 'non-fuzzy' in gettext terminology"
+msgid "Ready"
+msgstr "Tayyor"
+
+#: src/cataloglistview/catalogmodel.cpp:147
+#, kde-format
+msgctxt "@info:status 'fuzzy' in gettext terminology"
+msgid "Needs Review"
+msgstr "Tekşiruvga muhtoj"
+
+#: src/cataloglistview/catalogmodel.cpp:149 src/editortab.cpp:1212
+#: src/tm/tmtab.cpp:236
+#, kde-format
+msgctxt "@info:status"
+msgid "Untranslated"
+msgstr "Tarjima qilinmagan"
+
+#: src/cataloglistview/catalogmodel.cpp:208
+#, kde-format
+msgctxt "@info:status"
+msgid "Yes"
+msgstr "Ha"
+
+#: src/cataloglistview/catalogmodel.cpp:208
+#, kde-format
+msgctxt "@info:status"
+msgid "No"
+msgstr "Yöq"
+
+#: src/common/languagelistmodel.cpp:74
+#, kde-format
+msgctxt "%1 is a language name, e.g. Irish, %2 is language code, e.g. ga"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: src/common/languagelistmodel.cpp:114 src/tm/dbparams.ui:146
+#, kde-format
+msgid "Target language:"
+msgstr "Maqsad tili:"
+
+#: src/common/termlabel.cpp:58
+#, kde-format
+msgctxt "@action:inmenu Edit term"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: src/editortab.cpp:196 src/lokalizemainwindow.cpp:674
+#, kde-format
+msgctxt "@title actions category"
+msgid "File"
+msgstr "Fayl"
+
+#: src/editortab.cpp:197 src/project/projecttab.cpp:84
+#, kde-format
+msgctxt "@title actions category"
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: src/editortab.cpp:198
+#, kde-format
+msgctxt "@title actions category"
+msgid "Editing"
+msgstr "Tahrirlaş"
+
+#: src/editortab.cpp:199
+#, kde-format
+msgid "Synchronization 1"
+msgstr "Sinxronlaş 1"
+
+#: src/editortab.cpp:200
+#, kde-format
+msgid "Synchronization 2"
+msgstr "Sinxronlaş 2"
+
+#: src/editortab.cpp:201
+#, kde-format
+msgid "Translation Memory"
+msgstr "Tarjima xotirasi"
+
+#: src/editortab.cpp:202 src/lokalizemainwindow.cpp:675
+#, kde-format
+msgctxt "@title actions category"
+msgid "Glossary"
+msgstr "Atamalar luğati"
+
+#: src/editortab.cpp:215
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Insert alternate translation #%1"
+msgstr "#%1 muqobil tarjimani qöyiş"
+
+#: src/editortab.cpp:219
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Attach Alternate Translation File…"
+msgstr "Muqobil tarjima faylini biriktiriş…"
+
+#: src/editortab.cpp:285
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add Note"
+msgstr "Eslatma qöşiş"
+
+#: src/editortab.cpp:294
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Insert translation memory suggestion #%1"
+msgstr "#%1 tarjima xotirasi taklifini qöyiş"
+
+#: src/editortab.cpp:299
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove translation memory suggestion #%1"
+msgstr "#%1 tarjima xotirasi taklifini olib taşlaş"
+
+#: src/editortab.cpp:352
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Insert term translation #%1"
+msgstr "#%1 atama tarjimasini qöyiş"
+
+#: src/editortab.cpp:365
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Define New Term"
+msgstr "Yangi atama belgilaş"
+
+#: src/editortab.cpp:388
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save All"
+msgstr "Barçasini saqlaş"
+
+#: src/editortab.cpp:394
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Revert All"
+msgstr "Barçasini qaytariş"
+
+#: src/editortab.cpp:402
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close All"
+msgstr "Barçasini yopiş"
+
+#: src/editortab.cpp:417
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Phases…"
+msgstr "Bosqiçlar…"
+
+#: src/editortab.cpp:420
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Word Count"
+msgstr "Sözlar soni"
+
+#: src/editortab.cpp:423
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Clear Translated Entries"
+msgstr "Tarjima qilingan yozuvlarni tozalaş"
+
+#: src/editortab.cpp:426
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Launch the Pology command on this file"
+msgstr "Uşbu faylda Pology buyruğini işga tuşiriş"
+
+#: src/editortab.cpp:430
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Merge translation into OpenDocument"
+msgstr "Tarjimani OpenDocument fayliga birlaştiriş"
+
+#: src/editortab.cpp:454
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Change Searching Direction"
+msgstr "Qidiriş yönalişini özgartiriş"
+
+#: src/editortab.cpp:463
+#, kde-format
+msgctxt ""
+"@option:check whether message is marked as translated/reviewed/approved "
+"(depending on your role)"
+msgid "Approved"
+msgstr "Tasdiqlangan"
+
+#: src/editortab.cpp:483
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Approve and Go Next"
+msgstr "Tasdiqlaş va keyingisiga ötiş"
+
+#: src/editortab.cpp:490
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Equivalent Translation"
+msgstr "Ekvivalent tarjima"
+
+#: src/editortab.cpp:501
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Source to Target"
+msgstr "Manbani maqsadga nusxalaş"
+
+#: src/editortab.cpp:505
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Source"
+msgstr "Manbadan nusxa oliş"
+
+#: src/editortab.cpp:506
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Copy source message to clipboard"
+msgstr "Manba xabarini almaşiş buferiga nusxalaş"
+
+#: src/editortab.cpp:515
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Target"
+msgstr "Maqsaddan nusxa oliş"
+
+#: src/editortab.cpp:516
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Copy target message to clipboard"
+msgstr "Maqsad xabarini almaşiş buferiga nusxalaş"
+
+#: src/editortab.cpp:524
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Unwrap Target"
+msgstr "Maqsad satrlarini birlaştiriş"
+
+#: src/editortab.cpp:531 src/filesearch/filesearchtab.cpp:137
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Clear"
+msgstr "Tozalaş"
+
+#: src/editortab.cpp:535
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Insert Tag"
+msgstr "Teg qöyiş"
+
+#: src/editortab.cpp:539
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Check this unit using LanguageTool"
+msgstr "Uşbu birlikni LanguageTool yordamida tekşiriş"
+
+#: src/editortab.cpp:543
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Insert Next Tag"
+msgstr "Keyingi tegni qöyiş"
+
+#: src/editortab.cpp:547
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Skip to next non-tag text"
+msgstr "Keyingi teg bölmagan matnga ötiş"
+
+#: src/editortab.cpp:551
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Completion"
+msgstr "Tugallaş"
+
+#: src/editortab.cpp:555
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Replace with best spellcheck suggestion"
+msgstr "Eng yaxşi imlo taklifi bilan almaştiriş"
+
+#: src/editortab.cpp:560
+#, kde-format
+msgctxt "@action:inmenu entry"
+msgid "&Next"
+msgstr "&Keyingi"
+
+#: src/editortab.cpp:565
+#, kde-format
+msgctxt "@action:inmenu entry"
+msgid "&Previous"
+msgstr "&Oldingi"
+
+#: src/editortab.cpp:571
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&First Entry"
+msgstr "&Birinçi yozuv"
+
+#: src/editortab.cpp:577
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Last Entry"
+msgstr "&Oxirgi yozuv"
+
+#: src/editortab.cpp:583
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Entry by Number"
+msgstr "Raqami böyiça yozuv"
+
+#: src/editortab.cpp:586 src/project/projecttab.cpp:99
+#, kde-format
+msgctxt ""
+"@action:inmenu\n"
+"'not ready' means 'fuzzy' in gettext terminology"
+msgid "Previous non-empty but not ready"
+msgstr "Oldingi böş emas, lekin tayyor emas"
+
+#: src/editortab.cpp:594 src/project/projecttab.cpp:105
+#, kde-format
+msgctxt ""
+"@action:inmenu\n"
+"'not ready' means 'fuzzy' in gettext terminology"
+msgid "Next non-empty but not ready"
+msgstr "Keyingi böş emas, lekin tayyor emas"
+
+#: src/editortab.cpp:601 src/project/projecttab.cpp:111
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Previous Untranslated"
+msgstr "Oldingi tarjima qilinmagan"
+
+#: src/editortab.cpp:606 src/project/projecttab.cpp:117
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Next Untranslated"
+msgstr "Keyingi tarjima qilinmagan"
+
+#: src/editortab.cpp:612 src/project/projecttab.cpp:87
+#, kde-format
+msgctxt ""
+"@action:inmenu\n"
+"'not ready' means 'fuzzy' in gettext terminology"
+msgid "Previous Not Ready"
+msgstr "Oldingi tayyor emas"
+
+#: src/editortab.cpp:624 src/project/projecttab.cpp:93
+#, kde-format
+msgctxt ""
+"@action:inmenu\n"
+"'not ready' means 'fuzzy' in gettext terminology"
+msgid "Next Not Ready"
+msgstr "Keyingi tayyor emas"
+
+#: src/editortab.cpp:633
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Focus the search line of Translation Units view"
+msgstr "Tarjima birliklari körinişining qidiriş satriga fokus qaratiş"
+
+#: src/editortab.cpp:637
+#, kde-format
+msgctxt "@option:check"
+msgid "Bookmark Message"
+msgstr "Xabarni xatçöpga qöşiş"
+
+#: src/editortab.cpp:642
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Previous Bookmark"
+msgstr "Oldingi xatçöp"
+
+#: src/editortab.cpp:646
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Next Bookmark"
+msgstr "Keyingi xatçöp"
+
+#: src/editortab.cpp:656
+#, no-c-format, kde-format
+msgctxt "@action:inmenu"
+msgid "Fill in all exact suggestions"
+msgstr "Barça aniq takliflarni töldiriş"
+
+#: src/editortab.cpp:661
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Fill in all exact suggestions and mark as fuzzy"
+msgstr "Barça aniq takliflarni töldiriş va noaniq deb belgilaş"
+
+#: src/editortab.cpp:669
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open file for sync/merge"
+msgstr "Sinxronlaş/birlaştiriş uçun faylni oçiş"
+
+#: src/editortab.cpp:670 src/editortab.cpp:729
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Open catalog to be merged into the current one / replicate base file changes "
+"to"
+msgstr ""
+"Joriy katalogga birlaştiriladigan / asosiy fayl özgarişlari köçiriladigan "
+"katalogni oçiş"
+
+#: src/editortab.cpp:676 src/editortab.cpp:735
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Previous Different"
+msgstr "Oldingi farqli"
+
+#: src/editortab.cpp:678 src/editortab.cpp:737
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Previous entry which is translated differently in the file being merged, "
+"including empty translations in merge source"
+msgstr ""
+"Birlaştirilayotgan faylda boşqaça tarjima qilingan oldingi yozuv, şuningdek "
+"birlaştiriş manbaidagi böş tarjimalar ham"
+
+#: src/editortab.cpp:687 src/editortab.cpp:744
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Next Different"
+msgstr "Keyingi farqli"
+
+#: src/editortab.cpp:689 src/editortab.cpp:746
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Next entry which is translated differently in the file being merged, "
+"including empty translations in merge source"
+msgstr ""
+"Birlaştirilayotgan faylda boşqaça tarjima qilingan keyingi yozuv, şuningdek "
+"birlaştiriş manbaidagi böş tarjimalar ham"
+
+#: src/editortab.cpp:697
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Next Different Approved"
+msgstr "Keyingi farqli tasdiqlangan"
+
+#: src/editortab.cpp:703 src/editortab.cpp:753
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy from merging source"
+msgstr "Birlaştiriş manbaidan nusxa oliş"
+
+#: src/editortab.cpp:710 src/editortab.cpp:758
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy all new translations"
+msgstr "Barça yangi tarjimalardan nusxa oliş"
+
+#: src/editortab.cpp:711
+#, kde-format
+msgctxt "@info:status"
+msgid "This changes only empty and non-ready entries in base file"
+msgstr "Bu faqat asosiy fayldagi böş va tayyor bölmagan yozuvlarni özgartiradi"
+
+#: src/editortab.cpp:719 src/editortab.cpp:765
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy to merging source"
+msgstr "Birlaştiriş manbaiga nusxalaş"
+
+#: src/editortab.cpp:728
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open file for secondary sync"
+msgstr "Ikkilamçi sinxronlaş uçun faylni oçiş"
+
+#: src/editortab.cpp:759
+#, kde-format
+msgctxt "@info:status"
+msgid "This changes only empty entries"
+msgstr "Bu faqat böş yozuvlarni özgartiradi"
+
+#: src/editortab.cpp:792
+#, kde-format
+msgctxt "editor tab title addition"
+msgid " (recovered)"
+msgstr " (tiklangan)"
+
+#: src/editortab.cpp:838 src/lokalizemainwindow.cpp:1200
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The document contains unsaved changes.\n"
+"Do you want to save your changes or discard them?"
+msgstr ""
+"Hujjatda saqlanmagan özgarişlar mavjud.\n"
+"Özgarişlarni saqlaşni yoki ularni bekor qilişni istaysizmi?"
+
+#: src/editortab.cpp:840 src/editortab.cpp:1614 src/lokalizemainwindow.cpp:1202
+#, kde-format
+msgctxt "@title:window"
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: src/editortab.cpp:860 src/mergemode/mergeview.cpp:166
+#, kde-format
+msgctxt "@title:window"
+msgid "Select translation file"
+msgstr "Tarjima faylini tanlaş"
+
+#: src/editortab.cpp:950
+#, kde-format
+msgctxt "@info"
+msgid "Error opening the file %1, line: %2"
+msgstr "%1 faylini oçişda xato, qator: %2"
+
+#: src/editortab.cpp:952
+#, kde-format
+msgctxt "@info"
+msgid "Error opening the file %1"
+msgstr "%1 faylini oçişda xato"
+
+#: src/editortab.cpp:960
+#, kde-format
+msgctxt "@title:window"
+msgid "Save File As"
+msgstr "Faylni boşqa nom bilan saqlaş"
+
+#: src/editortab.cpp:995
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Error saving the file %1\n"
+"Do you want to save to another file or cancel?"
+msgstr ""
+"%1 faylini saqlaşda xato\n"
+"Boşqa faylga saqlaşni yoki bekor qilişni istaysizmi?"
+
+#: src/editortab.cpp:998
+#, kde-format
+msgctxt "@title"
+msgid "Error"
+msgstr "Xato"
+
+#: src/editortab.cpp:1009
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Could not perform file autosaving.\n"
+"The target file was %1."
+msgstr ""
+"Faylni avtomatik saqlab bölmadi.\n"
+"Maqsad fayl: %1."
+
+#: src/editortab.cpp:1021
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The file <filename>%1</filename> has been modified by another program. If "
+"you save now, any changes made in the other program will be lost. Are you "
+"sure you want to continue?"
+msgstr ""
+"<filename>%1</filename> fayli boşqa dastur tomonidan özgartirilgan. Agar "
+"hozir saqlasangiz, boşqa dasturda qilingan barça özgarişlar yöqoladi. Davom "
+"etişga işonçingiz komilmi?"
+
+#: src/editortab.cpp:1024
+#, kde-format
+msgid "Save - Warning"
+msgstr "Saqlaş - Ogohlantiriş"
+
+#: src/editortab.cpp:1026
+#, kde-format
+msgid "Save a Copy Elsewhere"
+msgstr "Nusxasini boşqa joyga saqlaş"
+
+#: src/editortab.cpp:1119
+#, kde-format
+msgctxt "@title"
+msgid "Jump to Entry"
+msgstr "Yozuvga ötiş"
+
+#: src/editortab.cpp:1120
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Enter entry number:"
+msgstr "Yozuv raqamini kiriting:"
+
+#: src/editortab.cpp:1216 src/editortab.cpp:1414 src/tm/tmtab.cpp:235
+#, kde-format
+msgctxt "@info:status 'fuzzy' in gettext terminology"
+msgid "Needs review"
+msgstr "Tekşiruvga muhtoj"
+
+#: src/editortab.cpp:1395
+#, kde-format
+msgctxt "@option:check trans-unit state"
+msgid "Translated"
+msgstr "Tarjima qilingan"
+
+#: src/editortab.cpp:1396
+#, kde-format
+msgctxt "@option:check trans-unit state"
+msgid "Signed-off"
+msgstr "Tasdiqlab imzolangan"
+
+#: src/editortab.cpp:1397
+#, kde-format
+msgctxt "@option:check trans-unit state"
+msgid "Approved"
+msgstr "Tasdiqlangan"
+
+#: src/editortab.cpp:1398
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Translation is done (although still may need a review)"
+msgstr "Tarjima bajarildi (ammo hali ham tekşiruv talab qilişi mumkin)"
+
+#: src/editortab.cpp:1399
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Translation has received positive review"
+msgstr "Tarjima ijobiy tekşiruvdan ötdi"
+
+#: src/editortab.cpp:1400
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Entry is fully localized (i.e. final)"
+msgstr "Yozuv töliq mahalliylaştirilgan (yaʼni yakuniy)"
+
+#: src/editortab.cpp:1489
+#, kde-format
+msgctxt "@info"
+msgid "There are no bookmarked entries."
+msgstr "Xatçöpga qöşilgan yozuvlar yöq."
+
+#: src/editortab.cpp:1494
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Bookmarks"
+msgstr "Xatçöplarni tahrirlaş"
+
+#: src/editortab.cpp:1501
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Uncheck to remove this bookmark."
+msgstr "Uşbu xatçöpni olib taşlaş uçun belgini olib taşlang."
+
+#: src/editortab.cpp:1517
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Entry %1: %2"
+msgstr "%1-yozuv: %2"
+
+#: src/editortab.cpp:1545
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear All"
+msgstr "Hammasini tozalaş"
+
+#: src/editortab.cpp:1589 src/project/projecttab.cpp:289
+#, kde-format
+msgid "A Pology check is already in progress."
+msgstr "Pology tekşiruvi allaqaçon davom etmoqda."
+
+#: src/editortab.cpp:1589 src/editortab.cpp:1598 src/editortab.cpp:1602
+#: src/project/projecttab.cpp:289 src/project/projecttab.cpp:298
+#: src/project/projecttab.cpp:302
+#, kde-format
+msgid "Pology error"
+msgstr "Pology xatosi"
+
+#: src/editortab.cpp:1598 src/project/projecttab.cpp:298
+#, kde-format
+msgid ""
+"The Pology check has crashed unexpectedly:\n"
+"%1"
+msgstr ""
+"Pology tekşiruvi kutilmaganda töxtab qoldi:\n"
+"%1"
+
+#: src/editortab.cpp:1600 src/project/projecttab.cpp:300
+#, kde-format
+msgid "Pology success"
+msgstr "Pology muvaffaqiyatli yakunlandi"
+
+#: src/editortab.cpp:1600
+#, kde-format
+msgid "The Pology check has succeeded."
+msgstr "Pology tekşiruvi muvaffaqiyatli yakunlandi."
+
+#: src/editortab.cpp:1602 src/project/projecttab.cpp:302
+#, kde-format
+msgid ""
+"The Pology check has returned an error:\n"
+"%1"
+msgstr ""
+"Pology tekşiruvi xato qaytardi:\n"
+"%1"
+
+#: src/editortab.cpp:1612
+#, kde-format
+msgctxt "@info"
+msgid ""
+"This will delete all the translations from the file.\n"
+"Do you really want to clear all translated entries?"
+msgstr ""
+"Bu fayldagi barça tarjimalarni öçiradi.\n"
+"Haqiqatan ham barça tarjima qilingan yozuvlarni tozalamoqçimisiz?"
+
+#: src/editortab.cpp:1651
+#, kde-format
+msgctxt "@info words count"
+msgid "Source text words: %1<br/>Target text words: %2"
+msgstr "Manba matni sözlari: %1<br/>Maqsad matni sözlari: %2"
+
+#: src/editortab.cpp:1652
+#, kde-format
+msgctxt "@title"
+msgid "Word Count"
+msgstr "Sözlar soni"
+
+#: src/editortab.cpp:1658
+#, kde-format
+msgctxt "@title:window"
+msgid "Attach Alternate Translation File"
+msgstr "Muqobil tarjima faylini biriktiriş"
+
+#: src/editortab.cpp:1760
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Would you like to search for the source file locally or via codesearch.kde."
+"org?"
+msgstr ""
+"Manba faylni mahalliy tarzda yoki codesearch.kde.org orqali qidirişni "
+"istaysizmi?"
+
+#: src/editortab.cpp:1761
+#, kde-format
+msgctxt "@title"
+msgid "Source file lookup"
+msgstr "Manba faylni qidiriş"
+
+#: src/editortab.cpp:1762
+#, kde-format
+msgctxt "@action"
+msgid "Search Locally"
+msgstr "Mahalliy qidiriş"
+
+#: src/editortab.cpp:1763 src/editortab.cpp:1807
+#, kde-format
+msgctxt "@action"
+msgid "Search on codesearch.kde.org"
+msgstr "codesearch.kde.org saytida qidiriş"
+
+#: src/editortab.cpp:1766 src/editortab.cpp:1811
+#, kde-format
+msgid "Select project's base folder for source file lookup"
+msgstr "Manba faylni qidiriş uçun loyihaning asosiy jildini tanlang"
+
+#: src/editortab.cpp:1803
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Could not find source file in the folder specified.\n"
+"Do you want to change source files folder?"
+msgstr ""
+"Körsatilgan jildda manba fayl topilmadi.\n"
+"Manba fayllar jildini özgartirişni istaysizmi?"
+
+#: src/editortab.cpp:1805
+#, kde-format
+msgctxt "@title:window"
+msgid "Source file lookup"
+msgstr "Manba faylni qidiriş"
+
+#: src/editortab.cpp:1806
+#, kde-format
+msgctxt "@action"
+msgid "Select Folder"
+msgstr "Jildni tanlaş"
+
+#: src/editortab.cpp:1848
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Cannot open the target source file: The target source file is not relative "
+"to the current translation file, and there are currently no scripts loaded "
+"to handle opening source files in custom paths. Refer to the Lokalize "
+"handbook for script examples and how to plug them into your project."
+msgstr ""
+"Maqsadli manba faylni oçib bölmaydi: maqsadli manba fayl joriy tarjima "
+"fayliga nisbiy emas va hozirda maxsus yöllardagi manba fayllarni oçişni "
+"boşqariş uçun heç qanday skript yuklanmagan. Skript namunalari va ularni "
+"loyihangizga qanday ulaş haqida Lokalize qöllanmasiga qarang."
+
+#: src/editortab.cpp:1862 src/project/project.cpp:394
+#: src/project/project.cpp:399
+#, kde-format
+msgid "Install translate-toolkit package and retry"
+msgstr "translate-toolkit paketini örnating va qayta urinib köring"
+
+#: src/editortab.cpp:1867
+#, kde-format
+msgid "Install translate-toolkit package and retry."
+msgstr "translate-toolkit paketini örnating va qayta urinib köring."
+
+#: src/editortab.cpp:1875
+#, kde-format
+msgid "Select original OpenDocument on which current XLIFF file is based"
+msgstr "Joriy XLIFF fayli asoslangan asl OpenDocument faylini tanlang"
+
+#: src/editortab.cpp:1877 src/project/project.cpp:404
+#, kde-format
+msgid "OpenDocument files (*.odt *.ods)"
+msgstr "OpenDocument fayllari (*.odt *.ods)"
+
+#: src/editortab.cpp:1922
+#, kde-format
+msgid "Install python-uno package for additional functionality."
+msgstr "Qöşimça imkoniyatlar uçun python-uno paketini örnating."
+
+#: src/editortab.cpp:2046
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Set unit text"
+msgstr "Birlik matnini belgilaş"
+
+#: src/editortab_findreplace.cpp:431
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Replace"
+msgstr "Almaştiriş"
+
+#: src/editortab_findreplace.cpp:494
+#, kde-format
+msgid ""
+"Lokalize has reached end of document. Do you want to continue from start?"
+msgstr "Lokalize hujjatning oxiriga yetdi. Boşidan davom etişni istaysizmi?"
+
+#: src/editortab_findreplace.cpp:495 src/editortab_findreplace.cpp:503
+#, kde-format
+msgctxt "@title"
+msgid "Spellcheck"
+msgstr "Imlo tekşiruvi"
+
+#: src/editortab_findreplace.cpp:503
+#, kde-format
+msgid "Lokalize has finished spellchecking"
+msgstr "Lokalize imlo tekşiruvini yakunladi"
+
+#. i18n: ectx: Menu (file)
+#: src/editorui.rc:6 src/lokalizemainwindowui.rc:6
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (edit)
+#: src/editorui.rc:39 src/filesearch/filesearchtabui.rc:11
+#: src/lokalizemainwindowui.rc:55 src/project/projectmanagerui.rc:25
+#: src/tm/translationmemoryrui.rc:11
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (glossary)
+#: src/editorui.rc:77
+#, kde-format
+msgid "&Glossary"
+msgstr "&Atamalar luğati"
+
+#. i18n: ectx: Menu (tmquery)
+#: src/editorui.rc:103
+#, kde-format
+msgid "Translation &Memory"
+msgstr "Tarjima &xotirasi"
+
+#. i18n: ectx: Menu (alttrans)
+#: src/editorui.rc:135
+#, kde-format
+msgid "Alternate Translations"
+msgstr "Muqobil tarjimalar"
+
+#. i18n: ectx: Menu (go)
+#: src/editorui.rc:154 src/filesearch/filesearchtabui.rc:14
+#: src/lokalizemainwindowui.rc:59 src/project/projectmanagerui.rc:6
+#: src/tm/translationmemoryrui.rc:14
+#, kde-format
+msgid "&Go"
+msgstr "&Ötiş"
+
+#. i18n: ectx: Menu (bookmarks)
+#: src/editorui.rc:185
+#, kde-format
+msgid "&Bookmarks"
+msgstr "&Xatçöplar"
+
+#. i18n: ectx: Menu (merge)
+#: src/editorui.rc:193 src/filesearch/filesearchtabui.rc:17
+#: src/lokalizemainwindowui.rc:63 src/project/projectmanagerui.rc:28
+#: src/tm/translationmemoryrui.rc:17
+#, kde-format
+msgid "S&ync"
+msgstr "S&inxronlaş"
+
+#. i18n: ectx: Menu (mergesecondary)
+#: src/editorui.rc:204
+#, kde-format
+msgid "&Secondary sync source"
+msgstr "&Ikkilamçi sinxronlaş manbai"
+
+#. i18n: ectx: Menu (toolviews)
+#: src/editorui.rc:225 src/lokalizemainwindowui.rc:50
+#, kde-format
+msgid "Tool&views"
+msgstr "Asboblar &körinişlari"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: src/editorui.rc:240 src/filesearch/filesearchtabui.rc:21
+#: src/project/projectmanagerui.rc:32 src/tm/translationmemoryrui.rc:21
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#: src/editorview.cpp:43
+#, kde-format
+msgctxt "@label whether entry is fuzzy"
+msgid "Not ready:"
+msgstr "Tayyor emas:"
+
+#: src/editorview.cpp:45
+#, kde-format
+msgctxt "@label whether entry is untranslated"
+msgid "Untranslated:"
+msgstr "Tarjima qilinmagan:"
+
+#: src/editorview.cpp:56
+#, kde-format
+msgctxt "@action"
+msgid "Hide"
+msgstr "Yarişiriş"
+
+#: src/editorview.cpp:66
+#, kde-format
+msgctxt "@info:label cursor position"
+msgid "Column: %1"
+msgstr "Ustun: %1"
+
+#: src/editorview.cpp:84
+#, kde-format
+msgid ""
+"<qt><p><b>Original String</b></p>\n"
+"<p>This part of the window shows the original message\n"
+"of the currently displayed entry.</p></qt>"
+msgstr ""
+"<qt><p><b>Asl satr</b></p>\n"
+"<p>Oynaning bu qismi hozir körsatilayotgan yozuvning\n"
+"asl xabarini körsatadi.</p></qt>"
+
+#: src/editorview.cpp:176
+#, kde-format
+msgctxt "@title:tab"
+msgid "Plural Form %1"
+msgstr "Köplik şakli %1"
+
+#: src/editorview.cpp:240
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Unwrap"
+msgstr "Satrlarni birlaştiriş"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, querySource)
+#: src/filesearch/filesearchoptions.ui:24
+#, kde-format
+msgid ""
+"Search expression for source language part.\n"
+"Press Ctrl+L to go to this control.\n"
+"Press Enter to start the search.\n"
+"Press Esc to stop the search."
+msgstr ""
+"Manba tili qismi uçun qidiriş ifodasi.\n"
+"Bu boşqaruv elementiga ötiş uçun Ctrl+L tugmasini bosing.\n"
+"Qidirişni boşlaş uçun Enter tugmasini bosing.\n"
+"Qidirişni töxtatiş uçun Esc tugmasini bosing."
+
+#. i18n: ectx: property (text), widget (QCheckBox, invertTarget)
+#. i18n: ectx: property (text), widget (QCheckBox, invertSource)
+#: src/filesearch/filesearchoptions.ui:31
+#: src/filesearch/filesearchoptions.ui:80 src/tm/queryoptions.ui:108
+#: src/tm/queryoptions.ui:118
+#, kde-format
+msgid "Invert"
+msgstr "Teskari aylantiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, querySourceLabel)
+#: src/filesearch/filesearchoptions.ui:38 src/tm/queryoptions.ui:85
+#, kde-format
+msgid "Source:"
+msgstr "Manba:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, queryTarget)
+#: src/filesearch/filesearchoptions.ui:49 src/tm/queryoptions.ui:78
+#, kde-format
+msgid ""
+"Search expression for target language part.\n"
+"Press Enter to start the search."
+msgstr ""
+"Maqsad tili qismi uçun qidiriş ifodasi.\n"
+"Qidirişni boşlaş uçun Enter tugmasini bosing."
+
+#. i18n: ectx: property (text), widget (QCheckBox, useRegExps)
+#. i18n: ectx: property (text), widget (QCheckBox, regEx)
+#: src/filesearch/filesearchoptions.ui:56
+#: src/filesearch/massreplaceoptions.ui:78
+#, kde-format
+msgid "Regular expressions"
+msgstr "Muntazam ifodalar"
+
+#. i18n: ectx: property (text), widget (QLabel, queryTargetLabel)
+#: src/filesearch/filesearchoptions.ui:63 src/tm/queryoptions.ui:95
+#, kde-format
+msgid "Target:"
+msgstr "Manzil:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, matchCase)
+#: src/filesearch/filesearchoptions.ui:73
+#: src/filesearch/massreplaceoptions.ui:85
+#, kde-format
+msgid "Match case"
+msgstr "Katta-kiçik harfni inobatga oliş"
+
+#. i18n: ectx: property (text), widget (QPushButton, doFind)
+#: src/filesearch/filesearchoptions.ui:96 src/tm/queryoptions.ui:190
+#, kde-format
+msgid "&Search"
+msgstr "&Qidiruv"
+
+#: src/filesearch/filesearchtab.cpp:120
+#, kde-format
+msgctxt "@title:window"
+msgid "File List"
+msgstr "Fayllar röyxati"
+
+#: src/filesearch/filesearchtab.cpp:122
+#, kde-format
+msgid "Drop translation files here…"
+msgstr "Tarjima fayllarini şu yerga taşlang…"
+
+#: src/filesearch/filesearchtab.cpp:355 src/tm/tmtab.cpp:70
+#, kde-format
+msgctxt "@title:column"
+msgid "File"
+msgstr "Fayl"
+
+#: src/filesearch/filesearchtab.cpp:448
+#, kde-format
+msgctxt "@title:tab"
+msgid "Search && Replace"
+msgstr "Qidiriş && Almaştiriş"
+
+#: src/filesearch/filesearchtab.cpp:478 src/tm/tmtab.cpp:406
+#, kde-format
+msgid "Copy source to clipboard"
+msgstr "Manbani almaşiş buferiga nusxalaş"
+
+#: src/filesearch/filesearchtab.cpp:484 src/tm/tmtab.cpp:412
+#, kde-format
+msgid "Copy target to clipboard"
+msgstr "Maqsadni almaşiş buferiga nusxalaş"
+
+#: src/filesearch/filesearchtab.cpp:490 src/tm/tmtab.cpp:418
+#, kde-format
+msgid "Open file"
+msgstr "Faylni oçiş"
+
+#: src/filesearch/filesearchtab.cpp:517
+#, kde-format
+msgctxt "@title actions category"
+msgid "Search && Replace"
+msgstr "Qidiriş && Almaştiriş"
+
+#: src/filesearch/filesearchtab.cpp:722
+#, kde-format
+msgctxt "@title:window"
+msgid "Mass Replace"
+msgstr "Ommaviy almaştiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/filesearch/massreplaceoptions.ui:17
+#, kde-format
+msgid "Replace:"
+msgstr "Almaştiriş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: src/filesearch/massreplaceoptions.ui:27
+#, kde-format
+msgid "With:"
+msgstr "Bilan:"
+
+#. i18n: ectx: property (text), widget (QPushButton, doPreview)
+#: src/filesearch/massreplaceoptions.ui:37
+#, kde-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, doReplace)
+#: src/filesearch/massreplaceoptions.ui:56
+#, kde-format
+msgid "Mass Replace"
+msgstr "Ommaviy almaştiriş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_skipTags)
+#: src/findextension.ui:30
+#, kde-format
+msgid "Skip tags"
+msgstr "Teglarni ötkazib yuboriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_skipTags)
+#: src/findextension.ui:33
+#, kde-format
+msgctxt "@option:check"
+msgid "Skip markup"
+msgstr "Belgilovni ötkazib yuboriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_ignoreAccelMarks)
+#: src/findextension.ui:43
+#, kde-format
+msgctxt "@option:check"
+msgid "Ignore accelerator marks"
+msgstr "Tezkor tugma belgilariga eʼtibor bermaslik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_notes)
+#: src/findextension.ui:54
+#, kde-format
+msgid "Include notes"
+msgstr "Eslatmalarni ham qöşiş"
+
+#: src/glossary/glossary.cpp:199
+#, kde-format
+msgctxt "@title:column"
+msgid "Subject Field"
+msgstr "Mavzu sohasi"
+
+#: src/glossary/glossary.cpp:653
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Failed to Save Glossary\n"
+"%1\n"
+"Details: %2"
+msgstr ""
+"Atamalar luğatini saqlab bölmadi\n"
+"%1\n"
+"Tafsilotlar: %2"
+
+#: src/glossary/glossary.cpp:653
+#, kde-format
+msgid "Glossary Error"
+msgstr "Atamalar luğati xatosi"
+
+#: src/glossary/glossary.cpp:661
+#, kde-format
+msgid "The folder for the glossary does not exist."
+msgstr "Atamalar luğati uçun jild mavjud emas."
+
+#: src/glossary/glossary.cpp:664
+#, kde-format
+msgid "The path points to a folder, not a file."
+msgstr "Yöl faylga emas, jildga körsatmoqda."
+
+#: src/glossary/glossary.cpp:667
+#, kde-format
+msgid "Cannot write to file. Check permissions."
+msgstr "Faylga yozib bölmaydi. Ruxsatlarni tekşiring."
+
+#: src/glossary/glossarytab.cpp:88
+#, kde-format
+msgctxt "@title"
+msgid "Glossary"
+msgstr "Atamalar luğati"
+
+#: src/glossary/glossarytab.cpp:138
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add new glossary entry"
+msgstr "Atamalar luğatiga yangi yozuv qöşiş"
+
+#: src/glossary/glossarytab.cpp:139
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove selected glossary entry"
+msgstr "Tanlangan atamalar luğati yozuvini olib taşlaş"
+
+#: src/glossary/glossarytab.cpp:306
+#, kde-format
+msgctxt "@title:window"
+msgid "Add New Term"
+msgstr "Yangi atama qöşiş"
+
+#: src/glossary/glossarytab.cpp:310
+#, kde-format
+msgid ""
+"Glossary entries represent individual meanings of a word. Words with "
+"multiple meanings should have separate glossary entries, each corresponding "
+"to a specific definition."
+msgstr ""
+"Atamalar luğati yozuvlari sözning alohida maʼnolarini ifodalaydi. Bir neçta "
+"maʼnoga ega sözlar har biri muayyan taʼrifga mos keladigan alohida luğat "
+"yozuvlariga ega bölişi kerak."
+
+#: src/glossary/glossarytab.cpp:317
+#, kde-format
+msgid "English term:"
+msgstr "Inglizça atama:"
+
+#: src/glossary/glossarytab.cpp:321
+#, kde-format
+msgid "Target term:"
+msgstr "Maqsad tilidagi atama:"
+
+#: src/glossary/glossaryview.cpp:36 src/glossary/glossaryview.cpp:43
+#, kde-format
+msgctxt "@title:window"
+msgid "Glossary"
+msgstr "Atamalar luğati"
+
+#: src/glossary/glossaryview.cpp:55
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<p>Glossary entries will be shown here.</p><p>Press the shortcut displayed "
+"near a term to insert its translation.</p><p>Use the context menu to add a "
+"new entry to the glossary (tip:&nbsp;select terms in the source and target "
+"fields in the translation unit before calling <interface>Define&nbsp;"
+"New&nbsp;Term</interface>). You can specify the location of the glossary "
+"file in the project settings.</p>"
+msgstr ""
+"<p>Atamalar luğati yozuvlari şu yerda körsatiladi.</p><p>Atama tarjimasini "
+"qöyiş uçun uning yonida körsatilgan tezkor tugmani bosing.</p><p>Atamalar "
+"luğatiga yangi yozuv qöşiş uçun kontekst menyusidan foydalaning (maslahat:"
+"&nbsp;<interface>Yangi&nbsp;atama&nbsp;belgilaş</interface> buyruğini "
+"çağirişdan avval tarjima birligidagi manba va maqsad maydonlarida atamalarni "
+"tanlang). Atamalar luğati faylining joylaşuvini loyiha sozlamalarida "
+"körsatişingiz mumkin.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/glossary/termedit.ui:25
+#, kde-format
+msgid "English synonyms (double-click to edit):"
+msgstr "Inglizça sinonimlar (tahrirlaş uçun ikki marta bosing):"
+
+#. i18n: ectx: property (text), widget (QPushButton, addEngTerm)
+#. i18n: ectx: property (text), widget (QPushButton, addTargetTerm)
+#: src/glossary/termedit.ui:32 src/glossary/termedit.ui:78
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, addEngTerm)
+#: src/glossary/termedit.ui:35
+#, kde-format
+msgid "Add new source synonym"
+msgstr "Yangi manba sinonimini qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, remove)
+#. i18n: ectx: property (text), widget (QPushButton, remEngTerm)
+#. i18n: ectx: property (text), widget (QPushButton, remTargetTerm)
+#: src/glossary/termedit.ui:45 src/glossary/termedit.ui:91
+#: src/tm/managedatabases.ui:47
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, remEngTerm)
+#: src/glossary/termedit.ui:48
+#, kde-format
+msgid "Remove selected source synonym"
+msgstr "Tanlangan manba sinonimini olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, l2)
+#: src/glossary/termedit.ui:71
+#, kde-format
+msgid "Corresponding target language synonyms:"
+msgstr "Maqsad tilidagi mos sinonimlar:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, addTargetTerm)
+#: src/glossary/termedit.ui:81
+#, kde-format
+msgid "Add new target synonym"
+msgstr "Yangi maqsad sinonimini qöşiş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, remTargetTerm)
+#: src/glossary/termedit.ui:94
+#, kde-format
+msgid "Remove selected target synonym"
+msgstr "Tanlangan maqsad sinonimini olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: src/glossary/termedit.ui:109
+#, kde-format
+msgid "Subject field:"
+msgstr "Mavzu sohasi:"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, subjectField)
+#: src/glossary/termedit.ui:119
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"When adding a new item, press enter after you have typed its name for "
+"changes to take effect"
+msgstr ""
+"Yangi element qöşayotganda özgarişlar kuçga kirişi uçun uning nomini "
+"kiritgandan söng Enter tugmasini bosing"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: src/glossary/termedit.ui:131
+#, kde-format
+msgid "Definition:"
+msgstr "Taʼrif:"
+
+#: src/languagetool/languagetoolgrammarerror.cpp:26
+#, kde-format
+msgid "Suggestions:"
+msgstr "Takliflar:"
+
+#: src/languagetool/languagetoolparser.cpp:29
+#, kde-format
+msgid "No errors"
+msgstr "Xatolar yöq"
+
+#: src/lokalizemainwindow.cpp:97
+#, kde-format
+msgid ""
+"<html>You do not have to be a software developer to be a member of the KDE "
+"team. You can join the language teams that translate program interfaces. You "
+"can provide graphics, themes, sounds, and improved documentation. You decide!"
+"<br /><br />Visit <a href=\"%1\">%1</a> for information on some projects in "
+"which you can participate.</html>"
+msgstr ""
+"<html>KDE jamoasi aʼzosi böliş uçun dasturçi bölişingiz şart emas. Dastur "
+"interfeyslarini tarjima qiluvçi til jamoalariga qöşilişingiz mumkin. "
+"Şuningdek, grafika, mavzular, tovuşlar va takomillaştirilgan hujjatlarni "
+"taqdim etişingiz mumkin. Qaror öz qölingizda!<br /><br />Qatnaşişingiz "
+"mumkin bölgan ayrim loyihalar haqida maʼlumot oliş uçun <a href=\"%1\">%1</"
+"a> sahifasiga taşrif buyuring.</html>"
+
+#: src/lokalizemainwindow.cpp:114
+#, kde-format
+msgid "&Configure Lokalize…"
+msgstr "Lokalize dasturini &moslaş…"
+
+#: src/lokalizemainwindow.cpp:115 src/lokalizemainwindow.cpp:742
+#: src/project/projecttab.cpp:163
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Project…"
+msgstr "Loyihani oçiş…"
+
+#: src/lokalizemainwindow.cpp:116
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Translate Software…"
+msgstr "Dasturni tarjima qiliş…"
+
+#: src/lokalizemainwindow.cpp:117
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Translate OpenDocument…"
+msgstr "OpenDocument hujjatini tarjima qiliş…"
+
+#: src/lokalizemainwindow.cpp:178
+#, kde-format
+msgctxt "@info"
+msgid "No Qt Sql modules were found. Translation memory will not work."
+msgstr "Qt Sql modullari topilmadi. Tarjima xotirasi işlamaydi."
+
+#: src/lokalizemainwindow.cpp:574 src/project/project.cpp:217
+#, kde-format
+msgid "Translation memory facility requires SQLite Qt module."
+msgstr "Tarjima xotirasi imkoniyati SQLite Qt modulini talab qiladi."
+
+#: src/lokalizemainwindow.cpp:574 src/project/project.cpp:217
+#, kde-format
+msgid "No SQLite module available"
+msgstr "SQLite moduli mavjud emas"
+
+#: src/lokalizemainwindow.cpp:676 src/tm/tmtab.cpp:487
+#, kde-format
+msgctxt "@title actions category"
+msgid "Translation Memory"
+msgstr "Tarjima xotirasi"
+
+#: src/lokalizemainwindow.cpp:677 src/project/projecttab.cpp:160
+#, kde-format
+msgctxt "@title actions category"
+msgid "Project"
+msgstr "Loyiha"
+
+#: src/lokalizemainwindow.cpp:700
+#, kde-format
+msgid "Next Tab"
+msgstr "Keyingi tab"
+
+#: src/lokalizemainwindow.cpp:703
+#, kde-format
+msgid "Previous Tab"
+msgstr "Oldingi tab"
+
+#: src/lokalizemainwindow.cpp:706
+#, kde-format
+msgid "Previously Active Tab"
+msgstr "Avvalgi faol tab"
+
+#: src/lokalizemainwindow.cpp:709
+#, kde-format
+msgid "Close Current Tab"
+msgstr "Joriy tabni yopiş"
+
+#: src/lokalizemainwindow.cpp:715
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Glossary"
+msgstr "Atamalar luğati"
+
+#: src/lokalizemainwindow.cpp:721
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Translation Memory"
+msgstr "Tarjima xotirasi"
+
+#: src/lokalizemainwindow.cpp:725 src/tm/tmtab.cpp:490
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Manage Translation Memories"
+msgstr "Tarjima xotiralarini boşqariş"
+
+#: src/lokalizemainwindow.cpp:729
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Project Overview"
+msgstr "Loyihaning umumiy körinişi"
+
+#: src/lokalizemainwindow.cpp:733
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure Project…"
+msgstr "Loyihani moslaş…"
+
+#: src/lokalizemainwindow.cpp:736
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Create Software Translation Project…"
+msgstr "Dastur tarjimasi loyihasini yaratiş…"
+
+#: src/lokalizemainwindow.cpp:739
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Create OpenDocument Translation Project…"
+msgstr "OpenDocument tarjima loyihasini yaratiş…"
+
+#: src/lokalizemainwindow.cpp:746
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close Project"
+msgstr "Loyihani yopiş"
+
+#: src/lokalizemainwindow.cpp:749
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Recent Project"
+msgstr "Yaqinda oçilgan loyihani oçiş"
+
+#: src/lokalizemainwindow.cpp:759
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Search && Replace"
+msgstr "Qidiriş && Almaştiriş"
+
+#: src/lokalizemainwindow.cpp:762
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Go To Next Search && Replace Entry"
+msgstr "Keyingi Qidiriş && Almaştiriş yozuviga ötiş"
+
+#: src/lokalizemainwindow.cpp:766
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Widget Text Capture"
+msgstr "Vidjet matnini tutib oliş"
+
+#: src/lokalizemainwindow.cpp:777
+#, kde-format
+msgid "&Window Color Scheme"
+msgstr "&Oyna rang sxemasi"
+
+#: src/lokalizemainwindow.cpp:780
+#, kde-format
+msgid "Toggle Menu Bar"
+msgstr "Menyu satrini körsatiş/yaşiriş"
+
+#: src/lokalizemainwindow.cpp:973
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Error opening the following files:\n"
+"\n"
+msgstr ""
+"Quyidagi fayllarni oçişda xato:\n"
+"\n"
+
+#. i18n: ectx: Menu (project)
+#: src/lokalizemainwindowui.rc:20
+#, kde-format
+msgid "&Project"
+msgstr "&Loyiha"
+
+#: src/main.cpp:73
+#, kde-format
+msgctxt "@title"
+msgid "Lokalize"
+msgstr "Lokalize"
+
+#: src/main.cpp:74
+#, kde-format
+msgid ""
+"Computer-aided translation system.\n"
+"Do not translate what had already been translated."
+msgstr ""
+"Kompyuter yordamida tarjima qiliş tizimi.\n"
+"Allaqaçon tarjima qilingan narsani qayta tarjima qilmang."
+
+#: src/main.cpp:76
+#, kde-format
+msgctxt "@info:credit"
+msgid ""
+"(c) 2018-2019 Simon Depiets\n"
+"(c) 2007-2015 Nick Shaforostoff\n"
+"(c) 1999-2006 The KBabel developers"
+msgstr ""
+"(c) 2018-2019 Simon Depiets\n"
+"(c) 2007-2015 Nick Shaforostoff\n"
+"(c) 1999-2006 The KBabel developers"
+
+#: src/main.cpp:77
+#, kde-format
+msgid "Nick Shaforostoff"
+msgstr "Nick Shaforostoff"
+
+#: src/main.cpp:78
+#, kde-format
+msgid "Google Inc."
+msgstr "Google Inc."
+
+#: src/main.cpp:79
+#, kde-format
+msgid "sponsored development as part of Google Summer Of Code program"
+msgstr "Google Summer Of Code dasturi doirasida işlab çiqişga homiylik qilgan"
+
+#: src/main.cpp:82
+#, kde-format
+msgid "NLNet Foundation"
+msgstr "NLNet Foundation"
+
+#: src/main.cpp:82
+#, kde-format
+msgid "sponsored XLIFF-related work"
+msgstr "XLIFF bilan boğliq işlarga homiylik qilgan"
+
+#: src/main.cpp:83
+#, kde-format
+msgid "Translate-toolkit"
+msgstr "Translate-toolkit"
+
+#: src/main.cpp:84
+#, kde-format
+msgid "provided excellent cross-format converting scripts"
+msgstr "formatlararo ajoyib ögiruvçi skriptlarni taqdim etgan"
+
+#: src/main.cpp:87
+#, kde-format
+msgid "LanguageTool"
+msgstr "LanguageTool"
+
+#: src/main.cpp:87
+#, kde-format
+msgid "grammar, style and spell checker"
+msgstr "grammatika, uslub va imlo tekşiruvçisi"
+
+#: src/main.cpp:88
+#, kde-format
+msgid "Viesturs Zarins"
+msgstr "Viesturs Zarins"
+
+#: src/main.cpp:88
+#, kde-format
+msgid "project tree merging translation+templates"
+msgstr "tarjima+şablonlarni birlaştiruvçi loyiha daraxti"
+
+#: src/main.cpp:89
+#, kde-format
+msgid "Stephan Johach"
+msgstr "Stephan Johach"
+
+#: src/main.cpp:89 src/main.cpp:90 src/main.cpp:93
+#, kde-format
+msgid "bug fixing patches"
+msgstr "xatolarni tuzatiş yamalari"
+
+#: src/main.cpp:90
+#, kde-format
+msgid "Chusslove Illich"
+msgstr "Chusslove Illich"
+
+#: src/main.cpp:91
+#, kde-format
+msgid "Jure Repinc"
+msgstr "Jure Repinc"
+
+#: src/main.cpp:91
+#, kde-format
+msgid "testing and bug fixing"
+msgstr "sinovdan ötkaziş va xatolarni tuzatiş"
+
+#: src/main.cpp:92
+#, kde-format
+msgid "Stefan Asserhall"
+msgstr "Stefan Asserhall"
+
+#: src/main.cpp:92
+#, kde-format
+msgid "patches"
+msgstr "yamalar"
+
+#: src/main.cpp:93
+#, kde-format
+msgid "Papp Laszlo"
+msgstr "Papp Laszlo"
+
+#: src/main.cpp:94
+#, kde-format
+msgid "Albert Astals Cid"
+msgstr "Albert Astals Cid"
+
+#: src/main.cpp:94
+#, kde-format
+msgid "XLIFF improvements"
+msgstr "XLIFF takomillaştirişlari"
+
+#: src/main.cpp:95
+#, kde-format
+msgid "Simon Depiets"
+msgstr "Simon Depiets"
+
+#: src/main.cpp:95 src/main.cpp:96 src/main.cpp:97
+#, kde-format
+msgid "bug fixing and improvements"
+msgstr "xatolarni tuzatiş va takomillaştirişlar"
+
+#: src/main.cpp:96
+#, kde-format
+msgid "Karl Ove Hufthammer"
+msgstr "Karl Ove Hufthammer"
+
+#: src/main.cpp:97
+#, kde-format
+msgid "Finley Watson"
+msgstr "Finley Watson"
+
+#: src/main.cpp:101
+#, kde-format
+msgid "Do not scan files of the project."
+msgstr "Loyiha fayllarini skanerlamaslik."
+
+#: src/main.cpp:102
+#, kde-format
+msgid "Load specified project."
+msgstr "Körsatilgan loyihani yuklaş."
+
+#: src/main.cpp:103
+#, kde-format
+msgid "Document to open"
+msgstr "Oçiladigan hujjat"
+
+#: src/mergemode/mergecatalog.cpp:225
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Accept change in translation"
+msgstr "Tarjimadagi özgarişni qabul qiliş"
+
+#: src/mergemode/mergecatalog.cpp:275
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Accept all new translations"
+msgstr "Barça yangi tarjimalarni qabul qiliş"
+
+#: src/mergemode/mergeview.cpp:29 src/mergemode/mergeview.cpp:34
+#, kde-format
+msgctxt ""
+"@title:window that displays difference between current file and 'merge "
+"source'"
+msgid "Primary Sync"
+msgstr "Asosiy sinxronlaş"
+
+#: src/mergemode/mergeview.cpp:30 src/mergemode/mergeview.cpp:35
+#, kde-format
+msgctxt ""
+"@title:window that displays difference between current file and 'merge "
+"source'"
+msgid "Secondary Sync"
+msgstr "Ikkilamçi sinxronlaş"
+
+#: src/mergemode/mergeview.cpp:40
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Drop file to be merged into / synced with the current one here, then see "
+"context menu options"
+msgstr ""
+"Joriy faylga birlaştiriladigan / sinxronlanadigan faylni şu yerga taşlang, "
+"söngra kontekst menyusi parametrlarini körişingiz mumkin"
+
+#: src/mergemode/mergeview.cpp:205
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Error opening the file <filename>%1</filename> for synchronization, error "
+"line: %2"
+msgstr ""
+"Sinxronlaş uçun <filename>%1</filename> faylini oçişda xato, xato qatori: %2"
+
+#: src/mergemode/mergeview.cpp:331
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Different entries: %1\n"
+"Unmatched entries: %2"
+msgstr ""
+"Farqli yozuvlar: %1\n"
+"Mos kelmagan yozuvlar: %2"
+
+#: src/msgctxtview.cpp:34
+#, kde-format
+msgctxt "@title toolview name"
+msgid "Unit Metadata"
+msgstr "Birlik metamaʼlumotlari"
+
+#: src/msgctxtview.cpp:90
+#, kde-format
+msgctxt ""
+"@info notes to translation unit which expire when the catalog is closed"
+msgid "<b>Temporary notes:</b>"
+msgstr "<b>Vaqtinçalik eslatmalar:</b>"
+
+#: src/msgctxtview.cpp:99
+#, kde-format
+msgctxt "@info notes generated by the pology check"
+msgid "<b>Pology notes:</b>"
+msgstr "<b>Pology eslatmalari:</b>"
+
+#: src/msgctxtview.cpp:108
+#, kde-format
+msgctxt "@info notes generated by the languagetool check"
+msgid "<b>LanguageTool notes:</b>"
+msgstr "<b>LanguageTool eslatmalari:</b>"
+
+#: src/msgctxtview.cpp:120
+#, kde-format
+msgctxt "@info translation unit metadata"
+msgid "<b>Phase:</b><br>"
+msgstr "<b>Bosqiç:</b><br>"
+
+#: src/msgctxtview.cpp:144
+#, kde-format
+msgctxt "@info PO comment parsing"
+msgid "<br><b>Files:</b><br>"
+msgstr "<br><b>Fayllar:</b><br>"
+
+#: src/msgctxtview.cpp:152
+#, kde-format
+msgctxt "@info PO comment parsing"
+msgid "<br><b>Context:</b><br>"
+msgstr "<br><b>Kontekst:</b><br>"
+
+#: src/msgctxtview.cpp:223
+#, kde-format
+msgctxt "@info The pology command didn't return anything"
+msgid "(empty)"
+msgstr "(böş)"
+
+#: src/noteeditor.cpp:41
+#, kde-format
+msgctxt "@info:label"
+msgid "From:"
+msgstr "Dan:"
+
+#: src/noteeditor.cpp:45
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Save empty note to remove it"
+msgstr "Eslatmani öçiriş uçun böş eslatmani saqlang"
+
+#: src/noteeditor.cpp:46
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Author of this note"
+msgstr "Uşbu eslatma muallifi"
+
+#: src/noteeditor.cpp:59
+#, kde-format
+msgid "Ctrl+Enter"
+msgstr "Ctrl+Enter"
+
+#: src/noteeditor.cpp:60
+#, kde-format
+msgid "Esc"
+msgstr "Esc"
+
+#: src/noteeditor.cpp:113
+#, kde-format
+msgctxt "@info XLIFF notes representation"
+msgid "<b>Notes:</b>"
+msgstr "<b>Eslatmalar:</b>"
+
+#: src/noteeditor.cpp:125
+#, kde-format
+msgctxt "link to edit note"
+msgid "edit…"
+msgstr "tahrirlaş…"
+
+#: src/noteeditor.cpp:130
+#, kde-format
+msgctxt "link to add a note"
+msgid "Add…"
+msgstr "Qöşiş…"
+
+#: src/noteeditor.cpp:132
+#, kde-format
+msgctxt "link to add a note"
+msgid "Add a note…"
+msgstr "Eslatma qöşiş…"
+
+#: src/phaseswindow.cpp:144
+#, kde-format
+msgctxt "@title:column"
+msgid "Date"
+msgstr "Sana"
+
+#: src/phaseswindow.cpp:146
+#, kde-format
+msgctxt "@title:column"
+msgid "Process"
+msgstr "Jarayon"
+
+#: src/phaseswindow.cpp:148
+#, kde-format
+msgctxt "@title:column"
+msgid "Company"
+msgstr "Kompaniya"
+
+#: src/phaseswindow.cpp:150
+#, kde-format
+msgctxt "@title:column"
+msgid "Person"
+msgstr "Şaxs"
+
+#: src/phaseswindow.cpp:152
+#, kde-format
+msgctxt "@title:column"
+msgid "Tool"
+msgstr "Vosita"
+
+#: src/phaseswindow.cpp:177
+#, kde-format
+msgid "Translation"
+msgstr "Tarjima"
+
+#: src/phaseswindow.cpp:177
+#, kde-format
+msgid "Review"
+msgstr "Tekşiruv"
+
+#: src/phaseswindow.cpp:177
+#, kde-format
+msgid "Approval"
+msgstr "Tasdiqlaş"
+
+#: src/phaseswindow.cpp:181
+#, kde-format
+msgctxt "noun"
+msgid "Process (this will also change your role):"
+msgstr "Jarayon (bu sizning rolingizni ham özgartiradi):"
+
+#: src/phaseswindow.cpp:255
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Edit phases"
+msgstr "Bosqiçlarni tahrirlaş"
+
+#. i18n: ectx: label, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:13
+#, kde-format
+msgid "Translator's name"
+msgstr "Tarjimonning ismi"
+
+#. i18n: ectx: whatsthis, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:14
+#, kde-format
+msgid "Translator's name in English"
+msgstr "Tarjimonning inglizça ismi"
+
+#. i18n: ectx: label, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:20
+#, kde-format
+msgid "Localized name"
+msgstr "Mahalliylaştirilgan ism"
+
+#. i18n: ectx: whatsthis, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:21
+#, kde-format
+msgid "Translator's name in target language"
+msgstr "Tarjimonning maqsad tilidagi ismi"
+
+#. i18n: ectx: label, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:27
+#, kde-format
+msgid "Override Language Team"
+msgstr "Til jamoasini qayta belgilaş"
+
+#. i18n: ectx: whatsthis, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:28
+#, kde-format
+msgid "Use user-provided language team name instead of generating it"
+msgstr ""
+"Til jamoasi nomini avtomatik yaratiş örniga foydalanuvçi kiritgan nomdan "
+"foydalaniş"
+
+#. i18n: ectx: label, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:34
+#, kde-format
+msgid "Language Team"
+msgstr "Til jamoasi"
+
+#. i18n: ectx: whatsthis, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:35
+#, kde-format
+msgid "Translator team's name"
+msgstr "Tarjimonlar jamoasining nomi"
+
+#. i18n: ectx: whatsthis, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:41
+#, kde-format
+msgid "Translator's email"
+msgstr "Tarjimonning elektron poçtasi"
+
+#. i18n: ectx: label, entry, group (Identity)
+#. i18n: ectx: whatsthis, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:47 src/prefs/lokalize.kcfg:48
+#, kde-format
+msgid "Default language code for new projects"
+msgstr "Yangi loyihalar uçun andoza til kodi"
+
+#. i18n: ectx: label, entry, group (Identity)
+#. i18n: ectx: whatsthis, entry, group (Identity)
+#: src/prefs/lokalize.kcfg:54 src/prefs/lokalize.kcfg:55
+#, kde-format
+msgid "Default mailing list for new projects"
+msgstr "Yangi loyihalar uçun andoza tarqatmalar röyxati"
+
+#. i18n: ectx: label, entry (CleverEditing), group (Appearance)
+#. i18n: ectx: label, entry (OnFlySpellCheck), group (Appearance)
+#. i18n: ectx: label, entry (WhitespacePoints), group (Appearance)
+#: src/prefs/lokalize.kcfg:67 src/prefs/lokalize.kcfg:83
+#: src/prefs/lokalize.kcfg:88
+#, kde-format
+msgid ""
+"\n"
+"            "
+msgstr ""
+"\n"
+"            "
+
+#. i18n: ectx: label, entry (MsgFont), group (Appearance)
+#: src/prefs/lokalize.kcfg:73
+#, kde-format
+msgid "Font for Messages"
+msgstr "Xabarlar uçun şrift"
+
+#: src/prefs/prefs.cpp:88
+#, kde-format
+msgctxt "@title:tab"
+msgid "Identity"
+msgstr "Şaxsiyat"
+
+#: src/prefs/prefs.cpp:98
+#, kde-format
+msgid ""
+"The following parameters are available\n"
+"%1 - Path of the source file\n"
+"%2 - Line number"
+msgstr ""
+"Quyidagi parametrlar mavjud\n"
+"%1 - Manba fayl yöli\n"
+"%2 - Qator raqami"
+
+#: src/prefs/prefs.cpp:99 src/prefs/prefs.cpp:206
+#, kde-format
+msgctxt "@title:tab"
+msgid "General"
+msgstr "Umumiy"
+
+#: src/prefs/prefs.cpp:105
+#, kde-format
+msgctxt "@title:tab"
+msgid "Editing"
+msgstr "Tahrirlaş"
+
+#: src/prefs/prefs.cpp:111
+#, kde-format
+msgctxt "@title:tab"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: src/prefs/prefs.cpp:117 src/tm/tmtab.cpp:383
+#, kde-format
+msgctxt "@title:tab"
+msgid "Translation Memory"
+msgstr "Tarjima xotirasi"
+
+#: src/prefs/prefs.cpp:123
+#, kde-format
+msgctxt "@title:tab"
+msgid "Pology"
+msgstr "Pology"
+
+#: src/prefs/prefs.cpp:131
+#, kde-format
+msgctxt "@title:tab"
+msgid "LanguageTool"
+msgstr "LanguageTool"
+
+#: src/prefs/prefs.cpp:145
+#, kde-format
+msgid ""
+"You have accessed a feature that requires a project to be loaded. Do you "
+"want to create a new project or open an existing project?"
+msgstr ""
+"Siz loyiha yuklanişini talab qiladigan funksiyaga murojaat qildingiz. Yangi "
+"loyiha yaratişni yoki mavjud loyihani oçişni istaysizmi?"
+
+#: src/prefs/prefs.cpp:146
+#, kde-format
+msgctxt "@title"
+msgid "Project Required"
+msgstr "Loyiha talab qilinadi"
+
+#: src/prefs/prefs.cpp:147
+#, kde-format
+msgctxt "@action"
+msgid "Create Project…"
+msgstr "Loyiha yaratiş…"
+
+#: src/prefs/prefs.cpp:148
+#, kde-format
+msgctxt "@action"
+msgid "Open Project…"
+msgstr "Loyihani oçiş…"
+
+#: src/prefs/prefs.cpp:160 src/prefs/prefs.cpp:177
+#, kde-format
+msgid "Lokalize translation project (*.lokalize)"
+msgstr "Lokalize tarjima loyihasi (*.lokalize)"
+
+#: src/prefs/prefs.cpp:175
+#, kde-format
+msgctxt "@window:title"
+msgid "Select folder with Gettext .po files to translate"
+msgstr "Tarjima qiliş uçun Gettext .po fayllari joylaşgan jildni tanlang"
+
+#: src/prefs/prefs.cpp:195
+#, kde-format
+msgid "Create software or OpenDocument translation project first."
+msgstr "Avval dastur yoki OpenDocument tarjima loyihasini yarating."
+
+#: src/prefs/prefs.cpp:251
+#, kde-format
+msgctxt "@title:tab"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: src/prefs/prefs.cpp:256
+#, kde-format
+msgctxt "@title:tab"
+msgid "Personal"
+msgstr "Şaxsiy"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/prefs/prefs_appearance.ui:34
+#, kde-format
+msgid "Editor font:"
+msgstr "Tahrirlagiç şrifti:"
+
+#. i18n: ectx: property (toolTip), widget (KFontRequester, kcfg_MsgFont)
+#: src/prefs/prefs_appearance.ui:44
+#, kde-format
+msgid "Change the font for the editor"
+msgstr "Tahrirlagiç şriftini özgartiriş"
+
+#. i18n: ectx: property (whatsThis), widget (KFontRequester, kcfg_MsgFont)
+#: src/prefs/prefs_appearance.ui:47
+#, kde-format
+msgid "Choose a new font for the area where you write the translated message."
+msgstr "Tarjima qilingan xabarni yozadigan hudud uçun yangi şrift tanlang."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Leds)
+#: src/prefs/prefs_appearance.ui:54
+#, kde-format
+msgid "Display LEDS for message status"
+msgstr "Xabar holati uçun LED indikatorlarini körsatiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_Leds)
+#: src/prefs/prefs_appearance.ui:57
+#, kde-format
+msgid ""
+"If checked, LEDS will be shown to display the message status: Fuzzy, "
+"Untranslated or Error. If unchecked, no LEDs will be displayed."
+msgstr ""
+"Agar belgilansa, xabar holatini körsatiş uçun LED indikatorlari körsatiladi: "
+"Noaniq, Tarjima qilinmagan yoki Xato. Belgilanmasa, heç qanday LED "
+"indikatorlari körsatilmaydi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Leds)
+#: src/prefs/prefs_appearance.ui:60
+#, kde-format
+msgid ""
+"LEDs to indicate Fuzzy and Untranslated status as well as cursor column "
+"number"
+msgstr ""
+"Noaniq va Tarjima qilinmagan holatni, şuningdek kursor ustuni raqamini "
+"körsatuvçi LED indikatorlari"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_HighlightSpaces)
+#: src/prefs/prefs_appearance.ui:82
+#, kde-format
+msgid ""
+"Check to see if a string ends in a space (which is often important when "
+"displaying it in the user interface, or when it gets concatenated with "
+"others)."
+msgstr ""
+"Satr böş joy bilan tugaganligini tekşiriş (bu köpinça uni foydalanuvçi "
+"interfeysida körsatişda yoki boşqa satrlar bilan birlaştirişda muhim böladi)."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_HighlightSpaces)
+#: src/prefs/prefs_appearance.ui:85
+#, kde-format
+msgid "Highlight spaces at the end"
+msgstr "Oxiridagi böş joylarni ajratib körsatiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_MouseWheelGo)
+#: src/prefs/prefs_editor.ui:32
+#, kde-format
+msgid ""
+"If set, mouse wheel goes to previous or next unit, otherwise it scrolls text"
+msgstr ""
+"Agar belgilansa, siçqonça ğildiragi oldingi yoki keyingi birlikka ötadi, aks "
+"holda matnni aylantiradi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_MouseWheelGo)
+#: src/prefs/prefs_editor.ui:35
+#, kde-format
+msgid ""
+"<html>When this option is enabled, the mouse wheel is used to go to the "
+"previous or next translation unit (without modifier keys). Modifier keys can "
+"be used to change this behavior. Use:<ul><li><b>Shift</b> to scroll within "
+"the text of the current unit,</li><li><b>Ctrl+Shift</b> to go to previous or "
+"next non-ready unit,</li><li><b>Ctrl</b> to go to previous or next non-ready "
+"not empty unit,</li><li><b>Alt</b> to go to previous or next untranslated "
+"unit.</li></ul>When the option is disabled, the mouse wheel scrolls within "
+"the text of the current translation unit.</html>"
+msgstr ""
+"<html>Bu parametr yoqilganda, siçqonça ğildiragi oldingi yoki keyingi "
+"tarjima birligiga ötiş uçun işlatiladi (modifikator tugmalarisiz). Bu xatti-"
+"harakatni özgartiriş uçun modifikator tugmalaridan foydalaniş mumkin. "
+"Quyidagilardan foydalaning:<ul><li><b>Shift</b> — joriy birlik matni içida "
+"aylantiriş uçun,</li><li><b>Ctrl+Shift</b> — oldingi yoki keyingi tayyor "
+"bölmagan birlikka ötiş uçun,</li><li><b>Ctrl</b> — oldingi yoki keyingi "
+"tayyor bölmagan, böş bölmagan birlikka ötiş uçun,</li><li><b>Alt</b> — "
+"oldingi yoki keyingi tarjima qilinmagan birlikka ötiş uçun.</li></"
+"ul>Parametr öçirilganda, siçqonça ğildiragi joriy tarjima birligining matni "
+"içida aylantiradi.</html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_MouseWheelGo)
+#: src/prefs/prefs_editor.ui:38
+#, kde-format
+msgid "Mouse wheel goes to previous or next translation unit"
+msgstr "Siçqonça ğildiragi oldingi yoki keyingi tarjima birligiga ötadi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoApprove)
+#: src/prefs/prefs_editor.ui:45
+#, kde-format
+msgid "Set 'approved' status automatically when editing started"
+msgstr ""
+"Tahrirlaş boşlanganda avtomatik ravişda 'tasdiqlangan' holatini belgilaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_VisualizeSeparators)
+#: src/prefs/prefs_editor.ui:65
+#, kde-format
+msgid "Visualize separators such as spaces, tabs and new lines in the editor"
+msgstr ""
+"Tahrirlagiçda böş joy, tabulyatsiya va yangi qator kabi ajratuvçilarni "
+"körsatiş"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, l1)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_WordCompletionLength)
+#: src/prefs/prefs_editor.ui:74 src/prefs/prefs_editor.ui:87
+#, kde-format
+msgid "Set to 2 to disable word completion"
+msgstr "Sözni avtomatik tugallaşni öçiriş uçun 2 ga qöying"
+
+#. i18n: ectx: property (text), widget (QLabel, l1)
+#: src/prefs/prefs_editor.ui:77
+#, kde-format
+msgid "Minimum word length for word completion"
+msgstr "Sözni avtomatik tugallaş uçun minimal söz uzunligi"
+
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_WordCompletionLength)
+#: src/prefs/prefs_editor.ui:90
+#, kde-format
+msgid "Disable word completion"
+msgstr "Sözni avtomatik tugallaşni öçiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ConvertXMLChars)
+#: src/prefs/prefs_editor.ui:105
+#, kde-format
+msgid "Automatically convert XML special characters in TS files"
+msgstr "TS fayllarida XML maxsus belgilarini avtomatik ögiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_RestoreRecentFilesOnStartup)
+#: src/prefs/prefs_general.ui:45
+#, kde-format
+msgid "Restore the previously opened files when launching Lokalize"
+msgstr "Lokalize işga tuşirilganda avval oçilgan fayllarni tiklaş"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, l2)
+#: src/prefs/prefs_general.ui:54
+#, kde-format
+msgid "Defines the behavior of the next/previous tab shortcuts"
+msgstr "Keyingi/oldingi tab tezkor tugmalarining xatti-harakatini belgilaydi"
+
+#. i18n: ectx: property (text), widget (QLabel, l2)
+#: src/prefs/prefs_general.ui:57
+#, kde-format
+msgid "Next/previous tab shortcut behavior"
+msgstr "Keyingi/oldingi tab tezkor tugmasi xatti-harakati"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TabSwitch)
+#: src/prefs/prefs_general.ui:68
+#, kde-format
+msgid "According to tab position"
+msgstr "Tab joylaşuviga köra"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TabSwitch)
+#: src/prefs/prefs_general.ui:73
+#, kde-format
+msgid "According to tab activation order"
+msgstr "Tab faollaştiriliş tartibiga köra"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_CustomEditorEnabled)
+#: src/prefs/prefs_general.ui:83
+#, kde-format
+msgid "Use a custom editor to open source files"
+msgstr "Manba fayllarni oçiş uçun maxsus tahrirlagiçdan foydalaniş"
+
+#. i18n: ectx: property (whatsThis), widget (QWidget, prefs_identity)
+#: src/prefs/prefs_identity.ui:14
+#, kde-format
+msgid ""
+"Fill in your identity and information about your translation team. This "
+"information is used when updating the header of a file."
+msgstr ""
+"Şaxsiy maʼlumotlaringizni va tarjima jamoangiz haqidagi maʼlumotlarni "
+"kiriting. Bu maʼlumotlar fayl sarlavhasini yangilaşda işlatiladi."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: src/prefs/prefs_identity.ui:35
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Default language:"
+msgstr "Standart til:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: src/prefs/prefs_identity.ui:48
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&Email:"
+msgstr "&Elektron poçta:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2_2)
+#: src/prefs/prefs_identity.ui:61
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&Name:"
+msgstr "&Nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_authorName)
+#: src/prefs/prefs_identity.ui:74
+#, kde-format
+msgid "Your name, in English"
+msgstr "Ismingiz, ingliz tilida"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, kcfg_authorName)
+#: src/prefs/prefs_identity.ui:77
+#, kde-format
+msgid "Please enter here your name and surname written in English"
+msgstr ""
+"Iltimos, bu yerga ingliz tilida yozilgan ism va familiyangizni kiriting"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/prefs/prefs_identity.ui:84
+#, kde-format
+msgctxt "@label:textbox"
+msgid "&Default mailing list:"
+msgstr "&Andoza tarqatmalar röyxati:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_DefaultMailingList)
+#: src/prefs/prefs_identity.ui:94
+#, kde-format
+msgid "The email of your team mailing list"
+msgstr "Jamoangiz tarqatmalar röyxatining elektron poçtasi"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, kcfg_DefaultMailingList)
+#: src/prefs/prefs_identity.ui:97
+#, kde-format
+msgid "Write the email of your translating team mailing list"
+msgstr ""
+"Tarjimonlar jamoangiz tarqatmalar röyxatining elektron poçtasini yozing"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, DefaultLangCode)
+#: src/prefs/prefs_identity.ui:104
+#, kde-format
+msgid "Language you translate to"
+msgstr "Siz tarjima qilayotgan til"
+
+#. i18n: ectx: property (whatsThis), widget (KComboBox, DefaultLangCode)
+#: src/prefs/prefs_identity.ui:107
+#, kde-format
+msgid "Set the default language you are going to translate to"
+msgstr "Tarjima qilmoqçi bölgan andoza tilni belgilang"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_authorEmail)
+#: src/prefs/prefs_identity.ui:127
+#, kde-format
+msgid "Write your email"
+msgstr "Elektron poçtangizni yozing"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, kcfg_authorEmail)
+#: src/prefs/prefs_identity.ui:130
+#, kde-format
+msgid ""
+"Write your email here so it will appear in the po file header with your name"
+msgstr ""
+"Elektron poçtangizni şu yerga yozing, şunda u po fayli sarlavhasida ismingiz "
+"bilan birga körinadi"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_authorLocalizedName)
+#: src/prefs/prefs_identity.ui:144
+#, kde-format
+msgid "Your name in your own language"
+msgstr "Öz tilingizdagi ismingiz"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, kcfg_authorLocalizedName)
+#: src/prefs/prefs_identity.ui:147
+#, kde-format
+msgid ""
+"Write your name and surname in your language with your language alphabet."
+msgstr "Öz tilingizdagi alifboda ism va familiyangizni yozing."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: src/prefs/prefs_identity.ui:154
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Localized name:"
+msgstr "Mahalliylaştirilgan ism:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_overrideLangTeam)
+#: src/prefs/prefs_identity.ui:164
+#, kde-format
+msgid "Default Language-Team:"
+msgstr "Andoza til jamoasi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_LanguageToolCustom)
+#: src/prefs/prefs_languagetool.ui:16
+#, kde-format
+msgid "Use custom LanguageTool server"
+msgstr "Maxsus LanguageTool serveridan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2_2)
+#: src/prefs/prefs_languagetool.ui:25
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Server Path:"
+msgstr "Server yöli:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_LanguageToolInstancePath)
+#: src/prefs/prefs_languagetool.ui:38
+#, kde-format
+msgid "The path of your custom Language Tool server"
+msgstr "Maxsus LanguageTool serveringiz yöli"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, kcfg_LanguageToolInstancePath)
+#: src/prefs/prefs_languagetool.ui:41
+#, kde-format
+msgid "Please enter the path of your custom Language Tool server, if any"
+msgstr "Agar mavjud bölsa, maxsus LanguageTool serveringiz yölini kiriting"
+
+#. i18n: ectx: property (text), widget (QLabel, l1)
+#: src/prefs/prefs_languagetool.ui:52
+#, kde-format
+msgid ""
+"Delay before automatic checking after you stop typing (in seconds, 0 to "
+"disable)"
+msgstr ""
+"Yozişni töxtatgandan söng avtomatik tekşiruvdan oldingi keçikiş "
+"(soniyalarda, öçiriş uçun 0)"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, l1)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_LanguageToolDelay)
+#: src/prefs/prefs_languagetool.ui:58 src/prefs/prefs_languagetool.ui:65
+#, kde-format
+msgid "Set to 0 to disable auto checking"
+msgstr "Avtomatik tekşiruvni öçiriş uçun 0 ga qöying"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_PologyEnabled)
+#: src/prefs/prefs_pology.ui:21
+#, kde-format
+msgid "Enable Pology verification"
+msgstr "Pology tekşiruvini yoqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_0)
+#: src/prefs/prefs_pology.ui:28
+#, no-c-format, kde-format
+msgctxt "@label:textbox"
+msgid ""
+"The Pology command to run in order to check a single entry. Use the "
+"following placeholders in order to set-up the commands: %u is the entry "
+"number, %f is the file name. For instance: posieve -u %u check-rules %f"
+msgstr ""
+"Bitta yozuvni tekşiriş uçun işga tuşiriladigan Pology buyruği. Buyruqlarni "
+"sozlaş uçun quyidagi örinbosarlardan foydalaning: %u — yozuv raqami, %f — "
+"fayl nomi. Masalan: posieve -u %u check-rules %f"
+
+#. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_PologyCommandEntry)
+#: src/prefs/prefs_pology.ui:44
+#, kde-format
+msgid "The Pology command to run in order to check a single entry."
+msgstr "Bitta yozuvni tekşiriş uçun işga tuşiriladigan Pology buyruği."
+
+#. i18n: ectx: property (whatsThis), widget (QPlainTextEdit, kcfg_PologyCommandEntry)
+#: src/prefs/prefs_pology.ui:47
+#, kde-format
+msgid ""
+"Please enter here the Pology command to be run in order to check a single "
+"entry"
+msgstr ""
+"Bitta yozuvni tekşiriş uçun işga tuşiriladigan Pology buyruğini şu yerga "
+"kiriting"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4_0)
+#: src/prefs/prefs_pology.ui:54
+#, no-c-format, kde-format
+msgctxt "@label:textbox"
+msgid ""
+"The Pology command to run in order to check a whole file. This command "
+"should include \"-s lokalize\", placeholder %f is the file name. For "
+"instance: posieve -s lokalize check-rules %f"
+msgstr ""
+"Butun faylni tekşiriş uçun işga tuşiriladigan Pology buyruği. Bu buyruq \"-s "
+"lokalize\" qismini öz içiga olişi kerak, %f örinbosari — fayl nomi. Masalan: "
+"posieve -s lokalize check-rules %f"
+
+#. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_PologyCommandFile)
+#: src/prefs/prefs_pology.ui:70
+#, kde-format
+msgid "The Pology command to run in order to check a whole file."
+msgstr "Butun faylni tekşiriş uçun işga tuşiriladigan Pology buyruği."
+
+#. i18n: ectx: property (whatsThis), widget (QPlainTextEdit, kcfg_PologyCommandFile)
+#: src/prefs/prefs_pology.ui:73
+#, kde-format
+msgid ""
+"Please enter here the Pology command to be run in order to check a whole file"
+msgstr ""
+"Butun faylni tekşiriş uçun işga tuşiriladigan Pology buyruğini şu yerga "
+"kiriting"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_PrefetchTM)
+#: src/prefs/prefs_tm.ui:45
+#, kde-format
+msgid "If checked, get translation memory suggestions "
+msgstr "Agar belgilansa, tarjima xotirasidan takliflar olinadi "
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_PrefetchTM)
+#: src/prefs/prefs_tm.ui:48
+#, kde-format
+msgid ""
+"If this is checked, the program will fetch translation memories as soon as "
+"you open a file."
+msgstr ""
+"Agar bu belgilansa, dastur faylni oçişingiz bilanoq tarjima xotiralarini "
+"yuklab oladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_PrefetchTM)
+#: src/prefs/prefs_tm.ui:51
+#, kde-format
+msgid "Prefetch translation memory suggestions on file open"
+msgstr "Fayl oçilganda tarjima xotirasi takliflarini oldindan oliş"
+
+#. i18n: ectx: property (text), widget (QLabel, label1)
+#: src/prefs/prefs_tm.ui:60
+#, kde-format
+msgid "Maximum number of suggestions:"
+msgstr "Takliflarning maksimal soni:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_SuggCount)
+#: src/prefs/prefs_tm.ui:70
+#, kde-format
+msgid "Set the maximum number of suggestions"
+msgstr "Takliflarning maksimal sonini belgilaş"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, kcfg_SuggCount)
+#: src/prefs/prefs_tm.ui:73
+#, kde-format
+msgid "You can change the maximum number of suggestions, default is 7."
+msgstr ""
+"Takliflarning maksimal sonini özgartirişingiz mumkin, andoza qiymat — 7."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/prefs/prefs_tm.ui:97
+#, kde-format
+msgid "Minimum score (0-100) of suggestions:"
+msgstr "Takliflarning minimal bali (0-100):"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_SuggScore)
+#: src/prefs/prefs_tm.ui:107
+#, kde-format
+msgid "Set the minimum score (0-100) of suggestions"
+msgstr "Takliflarning minimal balini (0-100) belgilaş"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, kcfg_SuggScore)
+#: src/prefs/prefs_tm.ui:110
+#, kde-format
+msgid ""
+"You can change the minimum score (0-100) required for suggestions, default "
+"is 0."
+msgstr ""
+"Takliflar uçun talab qilinadigan minimal balni (0-100) özgartirişingiz "
+"mumkin, andoza qiymat — 0."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoaddTM)
+#: src/prefs/prefs_tm.ui:138
+#, kde-format
+msgid "Update/Add edited entries to translation memory"
+msgstr "Tahrirlangan yozuvlarni tarjima xotirasiga yangilaş/qöşiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ScanToTMOnOpen)
+#: src/prefs/prefs_tm.ui:145
+#, kde-format
+msgid "Add opened files to translation memory automatically"
+msgstr "Oçilgan fayllarni tarjima xotirasiga avtomatik qöşiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_DeleteFromTMOnMissing)
+#: src/prefs/prefs_tm.ui:152
+#, kde-format
+msgid ""
+"Delete missing files from translation memory on rescan or when right-"
+"clicking on a missing entry"
+msgstr ""
+"Qayta skanerlaşda yoki yöqolgan yozuv ustiga öng tugma bilan bosilganda "
+"yöqolgan fayllarni tarjima xotirasidan öçiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: src/project/prefs_project_advanced.ui:17
+#, kde-format
+msgid "Syntax"
+msgstr "Sintaksis"
+
+#. i18n: ectx: property (text), widget (QLabel, l0)
+#: src/project/prefs_project_advanced.ui:23
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Accelerator:"
+msgstr "Tezkor tugma belgisi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_Accel)
+#: src/project/prefs_project_advanced.ui:33
+#, kde-format
+msgid "Usually '&', but may also be '_' for GTK apps."
+msgstr "Odatda '&', lekin GTK ilovalari uçun '_' ham bölişi mumkin."
+
+#. i18n: ectx: property (text), widget (QLabel, l1)
+#: src/project/prefs_project_advanced.ui:40
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Markup:"
+msgstr "Belgilov:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_Markup)
+#: src/project/prefs_project_advanced.ui:57
+#, kde-format
+msgid ""
+"Regular expression of markup. It is used for translation memory matching and "
+"for 'Insert tag' feature.\n"
+"\n"
+"A default value (suitable for XML-based texts) is: (<[^>]+>)+|(&[A-Za-z_:][A-"
+"Za-z0-9_\\.:-]*;)+\n"
+"\n"
+"It is only used for gettext PO files, as XLIFF format has its own way of "
+"specifying where markup is."
+msgstr ""
+"Belgilovning muntazam ifodasi. U tarjima xotirasida mosliklarni topiş va "
+"'Teg qöyiş' funksiyasi uçun işlatiladi.\n"
+"\n"
+"Andoza qiymat (XML asosidagi matnlar uçun mos): (<[^>]+>)+|(&[A-Za-z_:][A-Za-"
+"z0-9_\\.:-]*;)+\n"
+"\n"
+"U faqat gettext PO fayllari uçun işlatiladi, çunki XLIFF formati belgilov "
+"joyini körsatişning öz usuliga ega."
+
+#. i18n: ectx: property (text), widget (QLabel, l2)
+#: src/project/prefs_project_advanced.ui:64
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Word wrap:"
+msgstr "Sözlarni köçiriş:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_WordWrap)
+#: src/project/prefs_project_advanced.ui:74
+#, kde-format
+msgid ""
+"Width used for the automatic msgfmt-like word wrap. Use the value '0' to "
+"disable the word wrap. Use -1 when translating for KDE PO Summit. 1 to 3 "
+"doesn't change anything."
+msgstr ""
+"msgfmt kabi avtomatik satr köçiriş uçun işlatiladigan kenglik. Satr "
+"köçirişni öçiriş uçun '0' qiymatidan foydalaning. KDE PO Summit uçun tarjima "
+"qilayotganda -1 dan foydalaning. 1 dan 3 gaça bölgan qiymatlar heç narsani "
+"özgartirmaydi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: src/project/prefs_project_advanced.ui:90
+#, kde-format
+msgid "Paths"
+msgstr "Yöllar"
+
+#. i18n: ectx: property (text), widget (QLabel, l3)
+#: src/project/prefs_project_advanced.ui:99
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Template files folder:"
+msgstr "Şablon fayllari jildi:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, potBaseDir)
+#: src/project/prefs_project_advanced.ui:120
+#, kde-format
+msgid ""
+"Usually your translation project will be a subproject of a project for "
+"translating same texts into multiple languages.\n"
+"\n"
+"Set this to path of a folder containing empty translation files (i.e. files "
+"without translation into any language) shared among all subprojects."
+msgstr ""
+"Odatda tarjima loyihangiz bir xil matnlarni bir neçta tillarga tarjima qiliş "
+"loyihasining quyi loyihasi böladi.\n"
+"\n"
+"Buni barça quyi loyihalar örtasida umumiy bölgan böş tarjima fayllari (yaʼni "
+"birorta ham tilga tarjima qilinmagan fayllar) joylaşgan jild yöliga sozlang."
+
+#. i18n: ectx: property (text), widget (QLabel, l4)
+#: src/project/prefs_project_advanced.ui:127
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Branch folder:"
+msgstr "Tarmoq jildi:"
+
+#. i18n: ectx: property (text), widget (QLabel, l5)
+#: src/project/prefs_project_advanced.ui:160
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Branch template files folder:"
+msgstr "Tarmoq şablon fayllari jildi:"
+
+#. i18n: ectx: property (text), widget (QLabel, l6)
+#: src/project/prefs_project_advanced.ui:191
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Alternate translations folder:"
+msgstr "Muqobil tarjimalar jildi:"
+
+#. i18n: ectx: property (text), widget (QLabel, l0)
+#: src/project/prefs_project_local.ui:21
+#, kde-format
+msgid "Role:"
+msgstr "Rol:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_Role)
+#: src/project/prefs_project_local.ui:29
+#, kde-format
+msgid "Translator"
+msgstr "Tarjimon"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_Role)
+#: src/project/prefs_project_local.ui:34
+#, kde-format
+msgid "Reviewer"
+msgstr "Tekşiruvçi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_Role)
+#: src/project/prefs_project_local.ui:39
+#, kde-format
+msgid "Approver"
+msgstr "Tasdiqlovçi"
+
+#. i18n: ectx: property (text), widget (QLabel, l2)
+#: src/project/prefs_projectmain.ui:17
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Glossary:"
+msgstr "Atamalar luğati:"
+
+#. i18n: ectx: property (text), widget (QLabel, l0)
+#: src/project/prefs_projectmain.ui:30
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Target language:"
+msgstr "Maqsad tili:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_ProjectID)
+#: src/project/prefs_projectmain.ui:43
+#, kde-format
+msgid ""
+"Project ID is used to differentiate translation memories of absolutely "
+"different projects and languages. For example, if you have several projects "
+"for translating KDE applications (e.g. they are in different repositories), "
+"use same ID for all of them."
+msgstr ""
+"Loyiha ID si mutlaqo farqli loyihalar va tillarning tarjima xotiralarini "
+"farqlaş uçun işlatiladi. Masalan, agar KDE ilovalarini tarjima qiliş böyiça "
+"bir neçta loyihangiz bölsa (masalan, ular turli omborlarda joylaşgan bölsa), "
+"ularning barçasi uçun bir xil ID dan foydalaning."
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, LangCode)
+#: src/project/prefs_projectmain.ui:56
+#, kde-format
+msgid "Target language of the project."
+msgstr "Loyihaning maqsad tili."
+
+#. i18n: ectx: property (text), widget (QLabel, l4)
+#: src/project/prefs_projectmain.ui:79
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Mailing list:"
+msgstr "Tarqatmalar röyxati:"
+
+#. i18n: ectx: property (text), widget (QLabel, l3)
+#: src/project/prefs_projectmain.ui:89
+#, kde-format
+msgctxt "@label:textbox"
+msgid "ID:"
+msgstr "ID:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, poBaseDir)
+#: src/project/prefs_projectmain.ui:114
+#, kde-format
+msgid ""
+"This is main setting. Set this to path of a folder with translation files "
+"for your project (or a subproject for your target language)."
+msgstr ""
+"Bu asosiy sozlama. Buni loyihangiz (yoki maqsad tilingiz uçun quyi loyiha) "
+"tarjima fayllari joylaşgan jild yöliga sozlang."
+
+#. i18n: ectx: property (text), widget (QLabel, l1)
+#: src/project/prefs_projectmain.ui:137
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Root folder:"
+msgstr "Asosiy jild:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_LanguageSource)
+#: src/project/prefs_projectmain.ui:151
+#, kde-format
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_LanguageSource)
+#: src/project/prefs_projectmain.ui:156
+#, kde-format
+msgid "Application"
+msgstr "Ilova"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_LanguageSource)
+#: src/project/prefs_projectmain.ui:161
+#, kde-format
+msgid "Project"
+msgstr "Loyiha"
+
+#. i18n: ectx: property (text), widget (QLabel, l5)
+#: src/project/prefs_projectmain.ui:176
+#, kde-format
+msgid "Language-Team:"
+msgstr "Til jamoasi:"
+
+#: src/project/project.cpp:371
+#, kde-format
+msgid "Scanning folders with source files"
+msgstr "Manba fayllari joylaşgan jildlarni skanerlaş"
+
+#: src/project/project.cpp:371
+#, kde-format
+msgid "Editor"
+msgstr "Tahrirlovçi"
+
+#: src/project/project.cpp:411
+#, kde-format
+msgctxt "project folder name. %2 is targetLangCode"
+msgid "%1 %2 Translation"
+msgstr "%1 %2 tarjimasi"
+
+#. i18n: ectx: label, entry (LangCode), group (General)
+#: src/project/projectbase.kcfg:17
+#, kde-format
+msgid "Language"
+msgstr "Til"
+
+#. i18n: ectx: label, entry (UserLangTeam), group (General)
+#: src/project/projectbase.kcfg:31
+#, kde-format
+msgid "User Language Team in Lokalize settings"
+msgstr "Lokalize sozlamalaridagi foydalanuvçi til jamoasi"
+
+#. i18n: ectx: label, entry (OverrideLangTeam), group (General)
+#: src/project/projectbase.kcfg:37
+#, kde-format
+msgid "Override Lokalize Language Team"
+msgstr "Lokalize til jamoasini qayta belgilaş"
+
+#. i18n: ectx: label, entry (ProjLangTeam), group (General)
+#: src/project/projectbase.kcfg:43
+#, kde-format
+msgid "Project Language Team"
+msgstr "Loyiha til jamoasi"
+
+#. i18n: ectx: label, entry (PoBaseDir), group (General)
+#: src/project/projectbase.kcfg:58
+#, kde-format
+msgid "The base directory for PO files (translations)"
+msgstr "PO fayllari (tarjimalar) uçun asosiy katalog"
+
+#. i18n: ectx: label, entry (PotBaseDir), group (General)
+#: src/project/projectbase.kcfg:64
+#, kde-format
+msgid "The base directory for POT files (templates to be translated)"
+msgstr "POT fayllari (tarjima qilinadigan şablonlar) uçun asosiy katalog"
+
+#. i18n: ectx: label, entry (GlossaryTbx), group (General)
+#: src/project/projectbase.kcfg:73
+#, kde-format
+msgid "Project's glossary"
+msgstr "Loyihaning atamalar luğati"
+
+#: src/project/projectmodel.cpp:467
+#, kde-format
+msgctxt "@title:column File name"
+msgid "Name"
+msgstr "Nomi"
+
+#: src/project/projectmodel.cpp:469
+#, kde-format
+msgctxt ""
+"@title:column Graphical representation of Translated/Fuzzy/Untranslated "
+"counts"
+msgid "Graph"
+msgstr "Grafik"
+
+#: src/project/projectmodel.cpp:471
+#, kde-format
+msgctxt "@title:column Number of entries"
+msgid "Total"
+msgstr "Jami"
+
+#: src/project/projectmodel.cpp:473
+#, kde-format
+msgctxt "@title:column Number of entries"
+msgid "Translated"
+msgstr "Tarjima qilingan"
+
+#: src/project/projectmodel.cpp:475
+#, kde-format
+msgctxt "@title:column Number of entries"
+msgid "Not Ready"
+msgstr "Tayyor emas"
+
+#: src/project/projectmodel.cpp:477
+#, kde-format
+msgctxt "@title:column Number of entries"
+msgid "Untranslated"
+msgstr "Tarjima qilinmagan"
+
+#: src/project/projectmodel.cpp:479
+#, kde-format
+msgctxt "@title:column Number of fuzzy or untranslated entries"
+msgid "Incomplete"
+msgstr "Tugallanmagan"
+
+#: src/project/projectmodel.cpp:481
+#, kde-format
+msgctxt "@title:column"
+msgid "Last Translation"
+msgstr "Oxirgi tarjima"
+
+#: src/project/projectmodel.cpp:483
+#, kde-format
+msgctxt "@title:column"
+msgid "Comment"
+msgstr "Izoh"
+
+#: src/project/projectmodel.cpp:485
+#, kde-format
+msgctxt "@title:column"
+msgid "Template Revision"
+msgstr "Şablon talqini"
+
+#: src/project/projectmodel.cpp:487
+#, kde-format
+msgctxt "@title:column"
+msgid "Last Translator"
+msgstr "Oxirgi tarjimon"
+
+#: src/project/projecttab.cpp:53
+#, kde-format
+msgctxt "@title:tab"
+msgid "Project Overview"
+msgstr "Loyihaning umumiy körinişi"
+
+#: src/project/projecttab.cpp:123
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Previous Template Only"
+msgstr "Faqat oldingi şablon"
+
+#: src/project/projecttab.cpp:129
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Next Template Only"
+msgstr "Faqat keyingi şablon"
+
+#: src/project/projecttab.cpp:134
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Previous Translation Only"
+msgstr "Faqat oldingi tarjima"
+
+#: src/project/projecttab.cpp:137
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Next Translation Only"
+msgstr "Faqat keyingi tarjima"
+
+#: src/project/projecttab.cpp:141
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide Completed Items"
+msgstr "Yakunlangan elementlarni yaşiriş"
+
+#: src/project/projecttab.cpp:142
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Hide fully translated files and folders"
+msgstr "Töliq tarjima qilingan fayl va jildlarni yaşiriş"
+
+#: src/project/projecttab.cpp:150
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Expand Untranslated Folders"
+msgstr "Tarjima qilinmagan jildlarni yoyiş"
+
+#: src/project/projecttab.cpp:151
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open the directory tree to untranslated files"
+msgstr "Tarjima qilinmagan fayllargaça katalog daraxtini oçiş"
+
+#: src/project/projecttab.cpp:193
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open selected files"
+msgstr "Tanlangan fayllarni oçiş"
+
+#: src/project/projecttab.cpp:196
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open"
+msgstr "Oçiş"
+
+#: src/project/projecttab.cpp:199
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add to translation memory"
+msgstr "Tarjima xotirasiga qöşiş"
+
+#: src/project/projecttab.cpp:201
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Search in files"
+msgstr "Fayllar içidan qidiriş"
+
+#: src/project/projecttab.cpp:202
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add a comment"
+msgstr "Izoh qöşiş"
+
+#: src/project/projecttab.cpp:204
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Launch Pology on files"
+msgstr "Fayllarda Pology ni işga tuşiriş"
+
+#: src/project/projecttab.cpp:207
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Search in files (including templates)"
+msgstr "Fayllar içidan qidiriş (şablonlar bilan birga)"
+
+#: src/project/projecttab.cpp:234
+#, kde-format
+msgid "Project file comment"
+msgstr "Loyiha fayli izohi"
+
+#: src/project/projecttab.cpp:234
+#, kde-format
+msgid "Input a comment for this project file:"
+msgstr "Uşbu loyiha fayli uçun izoh kiriting:"
+
+#: src/project/projecttab.cpp:300
+#, kde-format
+msgid "The Pology check has succeeded"
+msgstr "Pology tekşiruvi muvaffaqiyatli yakunlandi"
+
+#: src/project/projecttab.cpp:319
+#, kde-format
+msgid "You are about to open %1 file"
+msgid_plural "You are about to open %1 files"
+msgstr[0] "%1 ta faylni oçmoqçisiz"
+msgstr[1] "%1 ta faylni oçmoqçisiz"
+
+#: src/project/projecttab.cpp:320
+#, kde-format
+msgid ""
+"Opening a large number of files at the same time can make Lokalize "
+"unresponsive."
+msgstr ""
+"Bir vaqtning özida köp sonli fayllarni oçiş Lokalize dasturining javob "
+"bermay qolişiga olib kelişi mumkin."
+
+#: src/project/projecttab.cpp:321
+#, kde-format
+msgid "Are you sure you want to open this many files?"
+msgstr "Haqiqatan ham şunca köp faylni oçmoqçimisiz?"
+
+#: src/project/projecttab.cpp:322
+#, kde-format
+msgid "&Open %1 File"
+msgid_plural "&Open %1 Files"
+msgstr[0] "%1 ta faylni &oçiş"
+msgstr[1] "%1 ta faylni &oçiş"
+
+#: src/statusbar.cpp:53
+#, kde-format
+msgctxt "@info:status"
+msgid "Current: %1"
+msgstr "Joriy: %1"
+
+#: src/statusbar.cpp:67
+#, kde-format
+msgctxt "@info:status message entries"
+msgid "Total: %1"
+msgstr "Jami: %1"
+
+#: src/statusbar.cpp:79
+#, kde-format
+msgctxt ""
+"@info:status message entries\n"
+"'fuzzy' in gettext terminology"
+msgid "Not ready: %1"
+msgstr "Tayyor emas: %1"
+
+#: src/statusbar.cpp:81 src/statusbar.cpp:96
+#, kde-format
+msgctxt "percentages in statusbar"
+msgid " (%1%)"
+msgstr " (%1%)"
+
+#: src/statusbar.cpp:94
+#, kde-format
+msgctxt "@info:status message entries"
+msgid "Untranslated: %1"
+msgstr "Tarjima qilinmagan: %1"
+
+#: src/tm/dbfilesmodel.cpp:95
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nomi"
+
+#: src/tm/dbfilesmodel.cpp:96
+#, kde-format
+msgctxt "@title:column"
+msgid "Source language"
+msgstr "Manba tili"
+
+#: src/tm/dbfilesmodel.cpp:97
+#, kde-format
+msgctxt "@title:column"
+msgid "Target language"
+msgstr "Maqsad tili"
+
+#: src/tm/dbfilesmodel.cpp:98
+#, kde-format
+msgctxt "@title:column"
+msgid "Pairs"
+msgstr "Juftliklar"
+
+#: src/tm/dbfilesmodel.cpp:99
+#, kde-format
+msgctxt "@title:column"
+msgid "Unique original entries"
+msgstr "Yagona asl yozuvlar"
+
+#: src/tm/dbfilesmodel.cpp:100
+#, kde-format
+msgctxt "@title:column"
+msgid "Unique translations"
+msgstr "Yagona tarjimalar"
+
+#. i18n: ectx: property (title), widget (QGroupBox, connectionBox)
+#: src/tm/dbparams.ui:23
+#, kde-format
+msgid "Connection"
+msgstr "Ulaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: src/tm/dbparams.ui:32
+#, kde-format
+msgid "Database name:"
+msgstr "Maʼlumotlar bazasi nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: src/tm/dbparams.ui:45
+#, kde-format
+msgid "Host:"
+msgstr "Xost:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: src/tm/dbparams.ui:62
+#, kde-format
+msgid "User:"
+msgstr "Foydalanuvçi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: src/tm/dbparams.ui:75
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, dbType)
+#: src/tm/dbparams.ui:96
+#, kde-format
+msgid "Local"
+msgstr "Mahalliy"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/tm/dbparams.ui:104
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: src/tm/dbparams.ui:114
+#, kde-format
+msgid "Database type:"
+msgstr "Maʼlumotlar bazasi turi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, contentBox)
+#: src/tm/dbparams.ui:124
+#, kde-format
+msgid "Content"
+msgstr "Tarkib"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: src/tm/dbparams.ui:133
+#, kde-format
+msgid "Source language:"
+msgstr "Manba tili:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: src/tm/dbparams.ui:162
+#, kde-format
+msgid "Markup regex:"
+msgstr "Belgilov muntazam ifodasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: src/tm/dbparams.ui:175
+#, kde-format
+msgid "Accelerator:"
+msgstr "Tezkor tugma belgisi:"
+
+#. i18n: ectx: property (text), widget (QPushButton, create)
+#: src/tm/managedatabases.ui:19
+#, kde-format
+msgid "Create"
+msgstr "Yaratiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, addData)
+#: src/tm/managedatabases.ui:26
+#, kde-format
+msgid "Add Data"
+msgstr "Maʼlumot qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, importTMX)
+#: src/tm/managedatabases.ui:33
+#, kde-format
+msgid "Add Data from TMX…"
+msgstr "TMX dan maʼlumot qöşiş…"
+
+#. i18n: ectx: property (text), widget (QPushButton, exportTMX)
+#: src/tm/managedatabases.ui:40
+#, kde-format
+msgid "Export to TMX…"
+msgstr "TMX ga eksport qiliş…"
+
+#: src/tm/qamodel.cpp:97
+#, kde-format
+msgctxt "@title:column Translator's false friend"
+msgid "False Friend"
+msgstr "Soxta döst"
+
+#: src/tm/qaview.cpp:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Quality Assurance"
+msgstr "Sifat nazorati"
+
+#: src/tm/qaview.cpp:35
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: src/tm/qaview.cpp:39
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/tm/queryoptions.ui:32
+#, kde-format
+msgid "Translation Memory:"
+msgstr "Tarjima xotirasi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, querySource)
+#: src/tm/queryoptions.ui:70
+#, kde-format
+msgid ""
+"Search expression for source language part.\n"
+"Press Enter to start the search.\n"
+"Press Ctrl+L to go to this control."
+msgstr ""
+"Manba tili qismi uçun qidiriş ifodasi.\n"
+"Qidirişni boşlaş uçun Enter tugmasini bosing.\n"
+"Bu boşqaruv elementiga ötiş uçun Ctrl+L tugmasini bosing."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, invertTarget)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, invertSource)
+#: src/tm/queryoptions.ui:105 src/tm/queryoptions.ui:115
+#, kde-format
+msgid "Show results that do not match search expression"
+msgstr "Qidiriş ifodasiga mos kelmaydigan natijalarni körsatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: src/tm/queryoptions.ui:139
+#, kde-format
+msgid "File Mask:"
+msgstr "Fayl niqobi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, filemask)
+#: src/tm/queryoptions.ui:155
+#, kde-format
+msgid "Show only results from files with path matching specified mask"
+msgstr ""
+"Faqat yöli körsatilgan niqobga mos keladigan fayllardan olingan natijalarni "
+"körsatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_s)
+#: src/tm/queryoptions.ui:162
+#, kde-format
+msgid "Query Syntax:"
+msgstr "Sörov sintaksisi:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, doUpdateTM)
+#: src/tm/queryoptions.ui:197
+#, kde-format
+msgid ""
+"Reads all project files into translation memory, updating old entries. The "
+"scanning will work in background."
+msgstr ""
+"Eski yozuvlarni yangilagan holda barça loyiha fayllarini tarjima xotirasiga "
+"öqiydi. Skanerlaş fon rejimida işlaydi."
+
+#. i18n: ectx: property (text), widget (QPushButton, doUpdateTM)
+#: src/tm/queryoptions.ui:200
+#, kde-format
+msgid "&Rescan Project"
+msgstr "Loyihani &qayta skanerlaş"
+
+#: src/tm/tmmanager.cpp:34
+#, kde-format
+msgctxt "@title:window"
+msgid "Translation Memories"
+msgstr "Tarjima xotiralari"
+
+#: src/tm/tmmanager.cpp:68
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Directory to be scanned"
+msgstr "Skanerlanadigan katalogni tanlaş"
+
+#: src/tm/tmmanager.cpp:77
+#, kde-format
+msgctxt "@title:window"
+msgid "New Translation Memory"
+msgstr "Yangi tarjima xotirasi"
+
+#: src/tm/tmmanager.cpp:77
+#, kde-format
+msgctxt "@title:window"
+msgid "Translation Memory Properties"
+msgstr "Tarjima xotirasi xossalari"
+
+#: src/tm/tmmanager.cpp:212
+#, kde-format
+msgctxt "@title:window"
+msgid "Select TMX file to be imported into selected database"
+msgstr "Tanlangan maʼlumotlar bazasiga import qilinadigan TMX faylni tanlaş"
+
+#: src/tm/tmmanager.cpp:214 src/tm/tmmanager.cpp:235
+#, kde-format
+msgid "TMX files (*.tmx *.xml)"
+msgstr "TMX fayllari (*.tmx *.xml)"
+
+#: src/tm/tmmanager.cpp:233
+#, kde-format
+msgctxt "@title:window"
+msgid "Select TMX file to export selected database to"
+msgstr "Tanlangan maʼlumotlar bazasini eksport qiliş uçun TMX faylni tanlaş"
+
+#: src/tm/tmscanapi.cpp:79
+#, kde-format
+msgid "Adding files to Lokalize translation memory"
+msgstr "Fayllarni Lokalize tarjima xotirasiga qöşiş"
+
+#: src/tm/tmscanapi.cpp:79
+#, kde-format
+msgid "TM"
+msgstr "TX"
+
+#: src/tm/tmtab.cpp:80
+#, kde-format
+msgctxt "@title:column Original text"
+msgid "Source: %1"
+msgstr "Manba: %1"
+
+#: src/tm/tmtab.cpp:85
+#, kde-format
+msgctxt "@title:column Text in target language"
+msgid "Target: %1"
+msgstr "Maqsad: %1"
+
+#: src/tm/tmtab.cpp:364
+#, kde-format
+msgid "Substring"
+msgstr "Qism satr"
+
+#: src/tm/tmtab.cpp:364
+#, kde-format
+msgid "Google-like"
+msgstr "Google kabi"
+
+#: src/tm/tmtab.cpp:364
+#, kde-format
+msgid "Wildcard"
+msgstr "Andoza belgisi"
+
+#: src/tm/tmtab.cpp:371
+#, kde-format
+msgid "Space is AND operator. Case insensitive."
+msgstr "Böş joy — AND operatori. Katta-kiçik harfga sezgir emas."
+
+#: src/tm/tmtab.cpp:372
+#, kde-format
+msgid "Shell globs (* and ?). Case sensitive."
+msgstr "Qobiq şablonlari (* va ?). Katta-kiçik harfni inobatga oladi."
+
+#: src/tm/tmtab.cpp:516
+#, kde-format
+msgid ""
+"Rescanning files is only possible while a project is open. Please open a "
+"project and try again."
+msgstr ""
+"Fayllarni qayta skanerlaş faqat loyiha oçiq bölganida mumkin. Iltimos, "
+"loyihani oçing va qayta urinib köring."
+
+#: src/tm/tmtab.cpp:517
+#, kde-format
+msgid "Rescan not possible"
+msgstr "Qayta skanerlaş imkonsiz"
+
+#: src/tm/tmtab.cpp:616 src/tm/tmview.cpp:621
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The file %1 does not exist, it has been removed from the translation memory."
+msgstr "%1 fayli mavjud emas, u tarjima xotirasidan olib taşlandi."
+
+#: src/tm/tmview.cpp:185 src/tm/tmview.cpp:190
+#, kde-format
+msgctxt "@title:window"
+msgid "Translation Memory"
+msgstr "Tarjima xotirasi"
+
+#: src/tm/tmview.cpp:225
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Double-click any word to insert it into translation"
+msgstr "Tarjimaga qöşiş uçun istalgan sözga ikki marta bosing"
+
+#: src/tm/tmview.cpp:330
+#, kde-format
+msgctxt "@item Undo action"
+msgid "Batch translation memory filling"
+msgstr "Tarjima xotirasidan ommaviy töldiriş"
+
+#: src/tm/tmview.cpp:333
+#, kde-format
+msgctxt "@info"
+msgid "Batch translation has been completed."
+msgstr "Ommaviy tarjima yakunlandi."
+
+#: src/tm/tmview.cpp:339
+#, kde-format
+msgctxt "@info"
+msgid "No suggestions with exact matches were found."
+msgstr "Aniq mos keladigan takliflar topilmadi."
+
+#: src/tm/tmview.cpp:359 src/tm/tmview.cpp:374
+#, kde-format
+msgctxt "@info"
+msgid "Batch translation has been scheduled."
+msgstr "Ommaviy tarjima rejalaştirildi."
+
+#: src/tm/tmview.cpp:495
+#, kde-format
+msgctxt ""
+"A perfect match between a Translation Memory source string and the source "
+"string being translated."
+msgid "100% (perfect match)"
+msgstr "100% (mukammal moslik)"
+
+#: src/tm/tmview.cpp:500
+#, kde-format
+msgctxt ""
+"The similarity between a Translation Memory source string and the source "
+"string being translated, %1 is 0 to 99 (percent)."
+msgid "%1%"
+msgstr "%1%"
+
+#: src/tm/tmview.cpp:506
+#, kde-format
+msgctxt ""
+"The number of times a Translation Memory entry exists in the database, %1 is "
+"the number."
+msgid "Occurred %1 time"
+msgid_plural "Occurred %1 times"
+msgstr[0] "%1 marta uçradi"
+msgstr[1] "%1 marta uçradi"
+
+#: src/tm/tmview.cpp:516
+#, kde-format
+msgctxt ""
+"Percentage match (%1), number of occurrences (%2), and keyboard shortcut "
+"(%3). Bullet point is a separator between the data and can be translated."
+msgid "%1 • %2 • %3"
+msgstr "%1 • %2 • %3"
+
+#: src/tm/tmview.cpp:524
+#, kde-format
+msgctxt ""
+"Percentage match (%1) and number of occurrences (%2). Bullet point is a "
+"separator between the data and can be translated."
+msgid "%1 • %2"
+msgstr "%1 • %2"
+
+#: src/tm/tmview.cpp:576
+#, kde-format
+msgctxt "File argument in tooltip, when file is current file"
+msgid "this"
+msgstr "uşbu"
+
+#: src/tm/tmview.cpp:577
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "File: %1<br />Addition date: %2"
+msgstr "Fayl: %1<br />Qöşilgan sana: %2"
+
+#: src/tm/tmview.cpp:580
+#, kde-format
+msgctxt "@info:tooltip on translation memory entry continues"
+msgid "<br />Last change date: %1"
+msgstr "<br />Oxirgi özgariş sanasi: %1"
+
+#: src/tm/tmview.cpp:582
+#, kde-format
+msgctxt "@info:tooltip on translation memory entry continues"
+msgid "<br />Last change author: %1"
+msgstr "<br />Oxirgi özgariş muallifi: %1"
+
+#: src/tm/tmview.cpp:583
+#, kde-format
+msgctxt "@info:tooltip on translation memory entry continues"
+msgid "<br />Translation memory: %1"
+msgstr "<br />Tarjima xotirasi: %1"
+
+#: src/tm/tmview.cpp:585
+#, kde-format
+msgctxt "@info:tooltip on translation memory entry continues"
+msgid "<br />Is not present in the file anymore"
+msgstr "<br />Endi faylda mavjud emas"
+
+#: src/tm/tmview.cpp:600
+#, kde-format
+msgid ""
+"<html>Do you really want to remove this entry:<br/><i>%1</i><br/>from "
+"translation memory %2?</html>"
+msgstr ""
+"<html>Haqiqatan ham uşbu yozuvni:<br/><i>%1</i><br/>%2 tarjima xotirasidan "
+"olib taşlamoqçimisiz?</html>"
+
+#: src/tm/tmview.cpp:603
+#, kde-format
+msgctxt "@title:window"
+msgid "Translation Memory Entry Removal"
+msgstr "Tarjima xotirasi yozuvini olib taşlaş"
+
+#: src/tm/tmview.cpp:648
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove this entry"
+msgstr "Uşbu yozuvni olib taşlaş"
+
+#: src/tm/tmview.cpp:651
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open file containing this entry"
+msgstr "Uşbu yozuv mavjud bölgan faylni oçiş"
+
+#: src/tm/tmview.cpp:661
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove this missing file from the translation memory"
+msgstr "Uşbu yöqolgan faylni tarjima xotirasidan olib taşlaş"
+
+#: src/tm/tmview.cpp:675
+#, kde-format
+msgid ""
+"<html>Do you really want to remove this missing file:<br/><i>%1</i><br/>from "
+"translation memory %2?</html>"
+msgstr ""
+"<html>Haqiqatan ham uşbu yöqolgan faylni:<br/><i>%1</i><br/>%2 tarjima "
+"xotirasidan olib taşlamoqçimisiz?</html>"
+
+#: src/tm/tmview.cpp:679
+#, kde-format
+msgctxt "@title:window"
+msgid "Translation Memory Missing File Removal"
+msgstr "Yöqolgan faylni tarjima xotirasidan olib taşlaş"
+
+#: src/tm/tmview.cpp:962
+#, kde-format
+msgctxt "@item Undo action"
+msgid "Use translation memory suggestion"
+msgstr "Tarjima xotirasi taklifidan foydalaniş"
+
+#: src/tools/widgettextcaptureconfig.cpp:24
+#, kde-format
+msgctxt "@title"
+msgid "Widget Text Capture"
+msgstr "Vidjet matnini tutib oliş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/tools/widgettextcaptureconfig.ui:26
+#, kde-format
+msgid ""
+"<html>\n"
+"<p align=\"justify\">To facilitate KDE translation, Lokalize can capture "
+"text from applications' user interfaces and search for translation files "
+"containing the text.</p>\n"
+"<p align=\"justify\">When enabled, the capture can be initiated by middle "
+"mouse clicking on any non-editable GUI element (widget). After that, switch "
+"to the Lokalize window and choose the entry with this text. Even if several "
+"files contain the same string, the right one will be chosen in most cases.</"
+"p>\n"
+"<p align=\"justify\">Remember that you need to have an up-to-date actual "
+"translation memory with all translation files indexed for this feature to "
+"work.</p></html>"
+msgstr ""
+"<html>\n"
+"<p align=\"justify\">KDE tarjimasini osonlaştiriş uçun Lokalize ilovalarning "
+"foydalanuvçi interfeysidan matnni tutib olişi va bu matnni öz içiga olgan "
+"tarjima fayllarini qidirişi mumkin.</p>\n"
+"<p align=\"justify\">Yoqilganda, tutib olişni tahrirlab bölmaydigan istalgan "
+"grafik interfeys elementiga (vidjetga) siçqonçaning örta tugmasi bilan bosiş "
+"orqali boşlaş mumkin. Şundan söng Lokalize oynasiga öting va uşbu matnli "
+"yozuvni tanlang. Agar bir xil satr bir neçta faylda mavjud bölsa ham, "
+"köpinça kerakli fayl tanlanadi.</p>\n"
+"<p align=\"justify\">Bu funksiya işlaşi uçun barça tarjima fayllari "
+"indekslangan dolzarb tarjima xotirasiga ega bölişingiz kerakligini unutmang."
+"</p></html>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: src/tools/widgettextcaptureconfig.ui:42
+#, kde-format
+msgid "Middle Mouse Button Click Reaction"
+msgstr "Siçqonçaning örta tugmasini bosişga reaksiya"
+
+#. i18n: ectx: property (text), widget (QRadioButton, none)
+#: src/tools/widgettextcaptureconfig.ui:48
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#. i18n: ectx: property (text), widget (QRadioButton, search)
+#: src/tools/widgettextcaptureconfig.ui:58
+#, kde-format
+msgid "Search GUI element text in translation memory"
+msgstr "Grafik interfeys elementi matnini tarjima xotirasidan qidiriş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, clipboard)
+#: src/tools/widgettextcaptureconfig.ui:65
+#, kde-format
+msgid "Copy GUI element text to clipboard"
+msgstr "Grafik interfeys elementi matnini almaşiş buferiga nusxalaş"
+
+#: src/xlifftextedit.cpp:876
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Lookup selected text in translation memory"
+msgstr "Tanlangan matnni tarjima xotirasidan qidiriş"
+
+#: src/xlifftextedit.cpp:956
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Replace text"
+msgstr "Matnni almaştiriş"
+
+#: src/xlifftextedit.cpp:995
+#, kde-format
+msgid "no spellcheck available"
+msgstr "imlo tekşiruvi mavjud emas"
+
+#: src/xlifftextedit.cpp:1011
+#, kde-format
+msgid "An error was reported: %1"
+msgstr "Xato haqida xabar berildi: %1"
+
+#: src/xlifftextedit.cpp:1171
+#, kde-format
+msgctxt "@item Undo action item"
+msgid "Copy source to target"
+msgstr "Manbani maqsadga nusxalaş"
