@@ -140,14 +140,14 @@
 >birimler</emphasis
 > adı verilen birden çok İngilizce girdi eşinden oluşur. Bir <emphasis
 >birim</emphasis
->, genelde kullanıcı arayüzündeki bir diziye veya belgelendirmedeki bir paragrafa denk gelir. İlk çoklu satır düzenlemesinin amacı, eşin özgün kısmını görüntülemektir. İkinci çoklu satır düzenlemesinin amacı ise çeviriyi görüntülemektir. <emphasis
+>, genelde kullanıcı arayüzündeki bir dizgeye veya belgelendirmedeki bir paragrafa denk gelir. İlk çoklu satır düzenlemesinin amacı, eşin özgün kısmını görüntülemektir. İkinci çoklu satır düzenlemesinin amacı ise çeviriyi görüntülemektir. <emphasis
 >Birimler</emphasis
 > arasında <guilabel
 >Çeviri Birimleri</guilabel
 > görünümü ile veya <keycap
->Page Down</keycap
+>Sayfa Aşağı</keycap
 > ve <keycap
->Page Up</keycap
+>Sayfa Yukarı</keycap
 > düğmeleriyle dolaşabilirsiniz. </para>
 <para
 >Bir birim,<emphasis
@@ -162,10 +162,10 @@
 >bulanık</emphasis
 > çeviri de denir). Birim hazır değilse çevirisi yatık metinle gösterilir. &lokalize;, dosyada çeviri durumlarına göre kolayca dolaşmanıza izin verir. Kısayollar için <guilabel
 >Git</guilabel
-> menüsüne bir göz atın. Pencerenin altındaki durum çubuğu, sırasıyla geçerli dizi numarasını, toplam çevrilmemiş dizi sayısını, toplam hazır olmayan dizi sayısını ve geçerli dizinin durumunu gösterir. Dolaşırken, çevrilmemiş diziler hazır değil olarak varsayılır. Ayrıca, <guilabel
+> menüsüne bir göz atın. Pencerenin altındaki durum çubuğu, sırasıyla geçerli dizge numarasını, toplam çevrilmemiş dizge sayısını, toplam hazır olmayan dizge sayısını ve geçerli dizgenin durumunu gösterir. Dolaşırken, çevrilmemiş dizgeler hazır değil olarak varsayılır. Ayrıca, <guilabel
 >Çeviri Birimleri</guilabel
 > araç görünümünün süzme özelliğini kullanabilirsiniz. <keycap
->Page Down</keycap
+>Sayfa Aşağı</keycap
 > düğmesine basmak, sizi bu araç görünümündeki bir sonraki süzülmüş/sıralanmış birime götürür. </para>
 <para
 >İletilerdeki boşlukların önemli olduğu konsol uygulamalarının çevirisini kolaylaştırmak için <menuchoice
@@ -627,7 +627,7 @@
 >Dal klasörü</guilabel
 > yolunu dalın temel klasörüne karşılık gelen yol olarak ayarlayın ve <guilabel
 >İkincil Eşzamanlama</guilabel
-> görünümü kendiliğinden daldaki dosyaları açacaktır. Daha sonra, ana dalınızdaki dosyalarda her değişiklik yaptığınızda, bunlar kendiliğinden dala kopyalanacaktır (tabii ki aynı İngilizce diziyi içeriyorsa). </para>
+> görünümü kendiliğinden daldaki dosyaları açacaktır. Daha sonra, ana dalınızdaki dosyalarda her değişiklik yaptığınızda, bunlar kendiliğinden dala kopyalanacaktır (tabii ki aynı İngilizce dizgeyi içeriyorsa). </para>
 <para
 >Örneğin, &kde; çevirileri üzerinde çalışıyorsanız trunk’ı <filename class="directory"
 >/home/xx/hacking/kde/trunk/l10n-kf5/DİL_ADI</filename
@@ -648,7 +648,7 @@
 <para
 >Her birim, kendisiyle ilişkili birkaç <emphasis
 >alternatif çeviriye</emphasis
-> sahip olabilir. Bu tür çeviriler dosya güncellemesi sırasında, kaynak dizisi biraz değiştiğinde ortaya çıkabilir. Bu durumda, eski çeviri (eski) kaynağıyla birlikte alternatif çeviriler listesine taşınır, böylece kaybolmazlar. </para>
+> sahip olabilir. Bu tür çeviriler dosya güncellemesi sırasında, kaynak dizgesi biraz değiştiğinde ortaya çıkabilir. Bu durumda, eski çeviri (eski) kaynağıyla birlikte alternatif çeviriler listesine taşınır, böylece kaybolmazlar. </para>
 <para
 >Yazılım çevirisi yaparken, çeviri dosyalarını hazırlamak için genellikle gettext araçları kullanılır. Özgün metin değiştiğinde, gettext araçları çeviri dosyalarını günceller ve değiştirilmiş özgün metne sahip girişleri <emphasis
 >bulanık</emphasis
