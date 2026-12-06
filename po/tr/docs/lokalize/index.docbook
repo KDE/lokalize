@@ -103,7 +103,7 @@
 >POT</acronym
 >, <quote
 >Portable Object Template</quote
-> (Taşınabilir Nesne Şablonu) ifadesinin baş harflerinden oluşan bir kısaltmadır. &lokalize;, gelişmiş ve kullanımı kolay bir PO dosyası (&GNU; gettext ileti kataloğu) düzenleyicisidir. &kde; Platform 4 çatısı kullanılarak sıfırdan yazılmıştır ve çevirmenler için gelişmiş bir bilgisayar destekli çeviri ortamı sunar. PO dosyalarının temel düzenlemesi yanında; kavram dizini, çeviri belleği, kalite önceliği için diff düğümleri, proje yönetimi vb. için destek içerir. Tam dolaşım yeteneği, gelişmiş düzenleme işlevselliği, arama işlevleri, sözdizim denetimi ve istatistik işlevleri gibi birçok özelliği vardır. </para>
+> (Taşınabilir Nesne Şablonu) ifadesinin baş harflerinden oluşan bir kısaltmadır. &lokalize;, gelişmiş ve kullanımı kolay bir PO dosyası (&GNU; gettext ileti kataloğu) düzenleyicisidir. &kde; Platform 4 çatısı kullanılarak sıfırdan yazılmıştır ve çevirmenler için gelişmiş bir bilgisayar destekli çeviri ortamı sunar. PO dosyalarının temel düzenlemesi yanında; kavram dizini, çeviri belleği, kalite önceliği için diff düğümleri, proje yönetimi vb. için destek içerir. Tam dolaşım yeteneği, gelişmiş düzenleme işlevselliği, arama işlevleri, söz dizimi denetimi ve istatistik işlevleri gibi birçok özelliği vardır. </para>
 <para
 >Portable Object (.po) dosyaları: Her bir çevirmen, bu POT şablonlarından birini alır ve boşlukları doldurmaya başlar; her bir ileti, istenen dile çevrilir. Çeviri metnini içeren dosya, artık bir PO (Portable Object) dosyası olarak anılır. </para>
 
