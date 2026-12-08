@@ -116,7 +116,7 @@
 <title
 >Ana Pencere</title>
 <para
->Varsayılan olarak, ana pencere altı bölümden oluştur. Sağ üst kutu saltokunurdur ve yalnızca açılmış PO/POT dosyasından alınan msgid’yi (kaynak metin) içerir. Bu kutunun altında bulunan düzenleme kutusu ise msgstr’yi (hedef metin) belirtir. Buraya metin girebilir veya girilen metni değiştirebilirsiniz. </para>
+>Varsayılan olarak, ana pencere altı bölümden oluştur. Sağ üst kutu salt okunurdur ve yalnızca açılmış PO/POT dosyasından alınan msgid’yi (kaynak metin) içerir. Bu kutunun altında bulunan düzenleme kutusu ise msgstr’yi (hedef metin) belirtir. Buraya metin girebilir veya girilen metni değiştirebilirsiniz. </para>
 <screenshot>
 <screeninfo
 >Varsayılan ana &lokalize; penceresi</screeninfo>
