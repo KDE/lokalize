@@ -4,19 +4,20 @@
 # This file is distributed under the same license as the kdesdk package.
 # FIRST AUTHOR <EMAIL@ADDRESS>, 2010.
 #
+# SPDX-FileCopyrightText: 2026 Bolja škola <boljaskola@proton.me>
 msgid ""
 msgstr ""
 "Project-Id-Version: lokalize\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-09 01:10+0000\n"
-"PO-Revision-Date: 2015-01-30 12:28+0100\n"
-"Last-Translator: Samir Ribic <samir.ribic@etf.unsa.ba>\n"
-"Language-Team: <bs@li.org>\n"
+"PO-Revision-Date: 2026-12-09 13:41+0100\n"
+"Last-Translator: Bolja škola <boljaskola@proton.me>\n"
+"Language-Team: Bosnian <kde-i18n-doc@kde.org>\n"
 "Language: bs\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Launchpad (build 17341)\n"
+"X-Generator: Lokalize 26.08.3\n"
 "X-Launchpad-Export-Date: 2015-02-15 06:04+0000\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && n"
 "%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
@@ -24,41 +25,39 @@ msgstr ""
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Dino Kraljušić,Samir Ribić"
+msgstr "Dino Kraljušić,Samir Ribić,Bolja škola"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "Dk@et.ba,samir.ribic@etf.unsa.ba"
+msgstr "Dk@et.ba,samir.ribic@etf.unsa.ba,boljaskola@proton.me"
 
 #, kde-format
 msgid "default"
-msgstr ""
+msgstr "zadano"
 
 #: src/alttransview.cpp:38 src/alttransview.cpp:41
 #, kde-format
 msgctxt "@title:window"
 msgid "Alternate Translations"
-msgstr "Alternativni prevodi"
+msgstr "Alternativni prijevodi"
 
 #: src/alttransview.cpp:163
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Alternate translations folder:"
+#, kde-format
 msgid "From alternate translations folder"
-msgstr "Direktorij sa alternativnim prevodima:"
+msgstr "Iz fascikle alternativnih prijevoda."
 
 #: src/alttransview.cpp:186
 #, kde-format
 msgctxt "Title for an alternate translation entry context diff."
 msgid "Comparison with previous context:"
-msgstr ""
+msgstr "Poređenje sa prethodnim kontekstom:"
 
 #: src/alttransview.cpp:201
 #, kde-format
 msgctxt "Title for alternate translation source diff."
 msgid "Comparison with previous source:"
-msgstr ""
+msgstr "Poređenje sa prethodnim izvorom:"
 
 #: src/alttransview.cpp:259
 #, kde-format
@@ -71,19 +70,25 @@ msgid ""
 "\n"
 "Do you want to show the view with the data?"
 msgstr ""
+"Dostupni su korisni podaci u prikazu Alternativni prijevodi.\n"
+"\n"
+"Za Gettext PO datoteke prikazuje se razlika između trenutnog izvornog teksta "
+"i izvornog teksta koji odgovara nejasnom prijevodu (fuzzy) pronađenom pomoću "
+"alata 'msgmerge' prilikom ažuriranja PO datoteke na osnovu POT predloška.\n"
+"\n"
+"Želite li prikazati ovaj prikaz s dostupnim podacima?"
 
 #: src/alttransview.cpp:264
-#, fuzzy, kde-format
-#| msgid "Alternative Translations"
+#, kde-format
 msgctxt "@title"
 msgid "Alternative Translations Available"
-msgstr "Alternativni prijevodi"
+msgstr "Dostupni alternativni prijevodi"
 
 #: src/alttransview.cpp:265
 #, kde-format
 msgctxt "@action"
 msgid "Show Data View"
-msgstr ""
+msgstr "Prikaži prikaz podataka"
 
 #: src/alttransview.cpp:284
 #, kde-format
@@ -92,20 +97,7 @@ msgid "Origin: %1"
 msgstr "Porijeklo: %1"
 
 #: src/alttransview.cpp:291
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "<p>Sometimes, if source text is changed, its translation becomes "
-#| "deprecated and is either marked as <emphasis>needing&nbsp;review</"
-#| "emphasis> (i.e. looses approval status), or (only in case of XLIFF file) "
-#| "moved to the <emphasis>alternate&nbsp;translations</emphasis> section "
-#| "accompanying the unit.</p><p>This toolview also shows the difference "
-#| "between current source string and the previous source string, so that you "
-#| "can easily see which changes should be applied to existing translation to "
-#| "make it reflect current source.</p><p>Double-clicking any word in this "
-#| "toolview inserts it into translation.</p><p>Drop translation file onto "
-#| "this toolview to use it as a source for additional alternate translations."
-#| "</p>"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Sometimes, if source text is changed, its translation becomes deprecated and "
@@ -118,16 +110,16 @@ msgid ""
 "into translation. Drop translation file onto this toolview to use it as a "
 "source for additional alternate translations."
 msgstr ""
-"<p>Ponekad, ako se promijeni izvorni tekst, njegovi prevodi postaju "
-"zastarjeli i markirani s  <emphasis>treba&nbsp;pregled</emphasis> (tj. gubi "
-"status potvrde), ili (samo u slučaju XLIFF datoteke) premješten "
-"u<emphasis>alternativne&nbsp;prijevode</emphasis> sekciju iza jedinice.</"
-"p><p>Ovaj alat također prikazuje razlike između trenutne i prethodne linije "
-"izvornog koda,tako da možete vidjeti koje razlike traba uraditi na "
-"postojećim prijevodima da se reflektuju na trenutni izvorni kod.</"
-"p><p>Dvostruki klik na riječ u alatu ubacuje ga u prijevod</p><p>Ispustite "
-"prijevode u alat da biste ga koristili kao izvor za dodatne alternativne "
-"prijevode.</p>"
+"Ponekad, ako se izvorni tekst promijeni, njegov prijevod zastarijeva i ili "
+"se označava kao prijevod koji treba pregledati (tj. gubi status odobrenog "
+"prijevoda) ili se (samo u slučaju XLIFF datoteke) premješta u odjeljak "
+"alternativnih prijevoda koji prati odgovarajuću jedinicu. Ovaj prikaz "
+"također pokazuje razliku između trenutnog izvornog niza i prethodnog "
+"izvornog niza, tako da možete lahko vidjeti koje promjene treba primijeniti "
+"na postojeći prijevod kako bi odgovarao trenutnom izvorniku. Dvostrukim "
+"klikom na bilo koju riječ u ovom prikazu umećete je u prijevod. Prevucite "
+"datoteku prijevoda u ovaj prikaz da biste je koristili kao izvor dodatnih "
+"alternativnih prijevoda."
 
 #: src/alttransview.cpp:323
 #, kde-format
@@ -155,7 +147,7 @@ msgstr "Izvor"
 #, kde-format
 msgctxt "@title:column"
 msgid "Target"
-msgstr "Odredište"
+msgstr "Cilj"
 
 #: src/binunitsview.cpp:133
 #, kde-format
@@ -184,32 +176,32 @@ msgstr "Koristi izvornu datoteku"
 #: src/catalog/catalog.cpp:41
 #, kde-format
 msgid "All supported files (*.po *.pot *.xlf *.xliff *.ts)"
-msgstr ""
+msgstr "Sve podržane datoteke (*.po *.pot *.xlf *.xliff *.ts)"
 
 #: src/catalog/catalog.cpp:42
 #, kde-format
 msgid "Gettext (*.po *.pot)"
-msgstr ""
+msgstr "Gettext (*.po *.pot)"
 
 #: src/catalog/catalog.cpp:44
 #, kde-format
 msgid "All supported files (*.po *.xlf *.xliff *.ts)"
-msgstr ""
+msgstr "Sve podržane datoteke (*.po *.xlf *.xliff *.ts)"
 
 #: src/catalog/catalog.cpp:45
 #, kde-format
 msgid "Gettext (*.po)"
-msgstr ""
+msgstr "Gettext (*.po)"
 
 #: src/catalog/catalog.cpp:47
 #, kde-format
 msgid "XLIFF (*.xlf *.xliff)"
-msgstr ""
+msgstr "XLIFF (*.xlf *.xliff)"
 
 #: src/catalog/catalog.cpp:48
 #, kde-format
 msgid "Linguist (*.ts)"
-msgstr ""
+msgstr "Linguist (*.ts)"
 
 #: src/catalog/catalog.cpp:57
 #, kde-format
@@ -736,23 +728,23 @@ msgstr ""
 #, kde-format
 msgctxt "@window:title"
 msgid "Author Name Missing"
-msgstr ""
+msgstr "Nedostaje ime autora"
 
 #: src/catalog/gettextheader.cpp:458
-#, fuzzy, kde-format
+#, kde-format
 msgid "Your name:"
-msgstr "Dino Kraljušić,Samir Ribić"
+msgstr "Dino Kraljušić,Samir Ribić,Bolja škola"
 
 #: src/catalog/gettextheader.cpp:469
 #, kde-format
 msgctxt "@window:title"
 msgid "Author Email Missing"
-msgstr ""
+msgstr "Nedostaje e-mail autora"
 
 #: src/catalog/gettextheader.cpp:470
-#, fuzzy, kde-format
+#, kde-format
 msgid "Your email:"
-msgstr "Dk@et.ba,samir.ribic@etf.unsa.ba"
+msgstr "Dk@et.ba,samir.ribic@etf.unsa.ba,boljaskola@proton.me"
 
 #: src/catalog/ts/tsstorage.cpp:440
 #, kde-format
@@ -767,25 +759,21 @@ msgstr "Jedinice prevoda"
 
 #: src/cataloglistview/cataloglistview.cpp:82 src/glossary/glossarytab.cpp:123
 #: src/project/projecttab.cpp:58
-#, fuzzy, kde-format
-#| msgid "&Search"
+#, kde-format
 msgid "Search"
-msgstr "&Traži"
+msgstr "Traži"
 
 #: src/cataloglistview/cataloglistview.cpp:83 src/glossary/glossarytab.cpp:125
 #: src/project/projecttab.cpp:59
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Accepts regular expressions"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Activated by Ctrl+L. Accepts regular expressions"
-msgstr "Prihvata uobičajene izraze"
+msgstr "Aktivira se pomoću Ctrl+L. Prihvata regularne izraze"
 
 #: src/cataloglistview/cataloglistview.cpp:90
-#, fuzzy, kde-format
-#| msgid "options"
+#, kde-format
 msgid "Options"
-msgstr "opcije"
+msgstr "Opcije"
 
 #: src/cataloglistview/cataloglistview.cpp:211
 #, kde-format
@@ -851,12 +839,12 @@ msgstr "Nije u sinhronizacijskoj datoteci"
 #: src/cataloglistview/cataloglistview.cpp:227
 #, kde-format
 msgid "Plural"
-msgstr ""
+msgstr "Množina"
 
 #: src/cataloglistview/cataloglistview.cpp:228
-#, fuzzy, kde-format
+#, kde-format
 msgid "Non-plural"
-msgstr "Nespremno"
+msgstr "Nije množina"
 
 #: src/cataloglistview/cataloglistview.cpp:233
 #, kde-format
@@ -871,18 +859,16 @@ msgid "States"
 msgstr "Stanja"
 
 #: src/cataloglistview/cataloglistview.cpp:236
-#, fuzzy, kde-format
-#| msgctxt "@title:inmenu"
-#| msgid "Searchable column"
+#, kde-format
 msgctxt "@title:inmenu user selects a column to search within from a menu"
 msgid "Search Column"
-msgstr "Pretraživa kolona"
+msgstr "Kolona za pretragu"
 
 #: src/cataloglistview/cataloglistview.cpp:240
 #, kde-format
 msgctxt "@title:inmenu"
 msgid "Re-sort and refilter on content change"
-msgstr ""
+msgstr "Ponovno sortirajte i filtrirajte nakon promjene sadržaja"
 
 #: src/cataloglistview/cataloglistview.cpp:260
 #, kde-format
@@ -908,7 +894,7 @@ msgstr "Izvor"
 #, kde-format
 msgctxt "@title:column Text in target language"
 msgid "Target"
-msgstr "Odredište"
+msgstr "Cilj"
 
 #: src/cataloglistview/catalogmodel.cpp:97
 #, kde-format
@@ -923,40 +909,35 @@ msgid "Context"
 msgstr "Kontekst"
 
 #: src/cataloglistview/catalogmodel.cpp:101
-#, fuzzy, kde-format
-#| msgid "File"
+#, kde-format
 msgctxt "@title:column"
 msgid "Files"
-msgstr "Datoteka"
+msgstr "Datoteke"
 
 #: src/cataloglistview/catalogmodel.cpp:103
 #: src/filesearch/filesearchtab.cpp:357 src/tm/tmtab.cpp:71
 #, kde-format
 msgctxt "@title:column"
 msgid "Translation Status"
-msgstr "Status prevoda"
+msgstr "Status prijevoda"
 
 #: src/cataloglistview/catalogmodel.cpp:105
 #, kde-format
 msgctxt "@title:column"
 msgid "Modified"
-msgstr ""
+msgstr "Izmijenjeno"
 
 #: src/cataloglistview/catalogmodel.cpp:107
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Source language"
+#, kde-format
 msgctxt "@title:column Length of the original text"
 msgid "Source Length"
-msgstr "Izvorni jezik"
+msgstr "Dužina izvora"
 
 #: src/cataloglistview/catalogmodel.cpp:109
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Target language"
+#, kde-format
 msgctxt "@title:column Length of the text in target language"
 msgid "Target Length"
-msgstr "Odredišni jezik"
+msgstr "Dužina cilja"
 
 #: src/cataloglistview/catalogmodel.cpp:145 src/editortab.cpp:1214
 #: src/editortab.cpp:1419 src/tm/tmtab.cpp:234
@@ -966,12 +947,10 @@ msgid "Ready"
 msgstr "Spreman"
 
 #: src/cataloglistview/catalogmodel.cpp:147
-#, fuzzy, kde-format
-#| msgctxt "@info:status 'fuzzy' in gettext terminology"
-#| msgid "Needs review"
+#, kde-format
 msgctxt "@info:status 'fuzzy' in gettext terminology"
 msgid "Needs Review"
-msgstr "Treba pregled"
+msgstr "Potreban pregled"
 
 #: src/cataloglistview/catalogmodel.cpp:149 src/editortab.cpp:1212
 #: src/tm/tmtab.cpp:236
@@ -981,26 +960,22 @@ msgid "Untranslated"
 msgstr "Neprevedeno"
 
 #: src/cataloglistview/catalogmodel.cpp:208
-#, fuzzy, kde-format
-#| msgid "yes"
+#, kde-format
 msgctxt "@info:status"
 msgid "Yes"
-msgstr "da"
+msgstr "Da"
 
 #: src/cataloglistview/catalogmodel.cpp:208
-#, fuzzy, kde-format
-#| msgid "None"
+#, kde-format
 msgctxt "@info:status"
 msgid "No"
-msgstr "Nijedan"
+msgstr "Ne"
 
 #: src/common/languagelistmodel.cpp:74
-#, fuzzy, kde-format
-#| msgctxt "@info:status message entries"
-#| msgid "Total: %1 (%2)"
+#, kde-format
 msgctxt "%1 is a language name, e.g. Irish, %2 is language code, e.g. ga"
 msgid "%1 (%2)"
-msgstr "Total: %1 (%2)"
+msgstr "%1 (%2)"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: src/common/languagelistmodel.cpp:114 src/tm/dbparams.ui:146
@@ -1054,118 +1029,100 @@ msgid "Glossary"
 msgstr "Rječnik"
 
 #: src/editortab.cpp:215
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Insert alternate translation #%1"
-msgstr "Umetnite alternativni prevod # %1"
+msgstr "Umetni alternativni prijevod #%1"
 
 #: src/editortab.cpp:219
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Alternate Translations"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach Alternate Translation File…"
-msgstr "Alternativni prevodi"
+msgstr "Priložite datoteku alternativnog prijevoda…"
 
 #: src/editortab.cpp:285
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Add a note"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add Note"
-msgstr "Dodati bilješku"
+msgstr "Dodaj napomenu"
 
 #: src/editortab.cpp:294
-#, fuzzy, kde-format
-#| msgctxt "@item Undo action"
-#| msgid "Use translation memory suggestion"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Insert translation memory suggestion #%1"
-msgstr "Koristi prijedloge iz memorije prevoda"
+msgstr "Umetni prijedlog iz prevodilačke memorije  #%1"
 
 #: src/editortab.cpp:299
-#, fuzzy, kde-format
-#| msgctxt "@item Undo action"
-#| msgid "Use translation memory suggestion"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove translation memory suggestion #%1"
-msgstr "Koristi prijedloge iz memorije prevoda"
+msgstr "Ukloni prijedlog iz prevodilačke memorije #%1"
 
 #: src/editortab.cpp:352
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Insert term translation #%1"
-msgstr "Umetnite alternativni prevod # %1"
+msgstr "Umetni prijevod termina #%1"
 
 #: src/editortab.cpp:365
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Define new term"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Define New Term"
-msgstr "Definiši novi izraz"
+msgstr "Definiši novi termin"
 
 #: src/editortab.cpp:388
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Save All"
-msgstr ""
+msgstr "Sačuvaj sve"
 
 #: src/editortab.cpp:394
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Revert All"
-msgstr ""
+msgstr "Vrati sve"
 
 #: src/editortab.cpp:402
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All"
-msgstr ""
+msgstr "Zatvori sve"
 
 #: src/editortab.cpp:417
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Phases..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Phases…"
 msgstr "Faze..."
 
 #: src/editortab.cpp:420
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Word Count"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Word Count"
 msgstr "Broj riječi"
 
 #: src/editortab.cpp:423
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Manage translation memories"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Clear Translated Entries"
-msgstr "Upravljanje memorijama prevoda"
+msgstr "Obriši prevedene unose"
 
 #: src/editortab.cpp:426
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Launch the Pology command on this file"
-msgstr ""
+msgstr "Pokreni naredbu Pology nad ovom datotekom"
 
 #: src/editortab.cpp:430
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Merge translation into OpenDocument"
-msgstr "Generiše prevedenu verziju ODF dokumenta"
+msgstr "Spoji prijevod u OpenDocument"
 
 #: src/editortab.cpp:454
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Change searching direction"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Change Searching Direction"
-msgstr "Promijeni pravac traženja"
+msgstr "Promijeni smjer pretrage."
 
 #: src/editortab.cpp:463
 #, kde-format
@@ -1176,66 +1133,52 @@ msgid "Approved"
 msgstr "Odobreno"
 
 #: src/editortab.cpp:483
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Approve and go to next"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Approve and Go Next"
-msgstr "Odobri i idi na slijedeći"
+msgstr "Odobri i idi na sljedeći."
 
 #: src/editortab.cpp:490
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Equivalent translation"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Equivalent Translation"
-msgstr "Ekvivalentni prevod"
+msgstr "Ekvivalentan prijevod"
 
 #: src/editortab.cpp:501
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Copy source to target"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Source to Target"
-msgstr "Kopiraj izvor u odredište"
+msgstr "Kopiraj izvor u cilj"
 
 #: src/editortab.cpp:505
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Source"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Source"
-msgstr "Izvor"
+msgstr "Kopiraj izvor"
 
 #: src/editortab.cpp:506
-#, fuzzy, kde-format
-#| msgid "Copy source to clipboard"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy source message to clipboard"
-msgstr "Kopiraj izvor u clipboard"
+msgstr "Kopirajte izvornu poruku u međuspremnik"
 
 #: src/editortab.cpp:515
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Target"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Target"
-msgstr "Odredište"
+msgstr "Kopiraj cilj"
 
 #: src/editortab.cpp:516
-#, fuzzy, kde-format
-#| msgid "Copy target to clipboard"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy target message to clipboard"
-msgstr "Kopiraj odredište u clipboard"
+msgstr "Kopiraj ciljnu poruku u međuspremnik"
 
 #: src/editortab.cpp:524
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Unwrap target"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Unwrap Target"
-msgstr "Odmotati odredište"
+msgstr "Razmotaj cilj"
 
 #: src/editortab.cpp:531 src/filesearch/filesearchtab.cpp:137
 #, kde-format
@@ -1253,7 +1196,7 @@ msgstr "Umetnite oznaku"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Check this unit using LanguageTool"
-msgstr ""
+msgstr "Provjeri jedinicu u LanguageTool-u."
 
 #: src/editortab.cpp:543
 #, kde-format
@@ -1265,7 +1208,7 @@ msgstr "Umetnite slijedeću oznaku"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Skip to next non-tag text"
-msgstr ""
+msgstr "Preskoči na sljedeći tekst bez oznake"
 
 #: src/editortab.cpp:551
 #, kde-format
@@ -1304,9 +1247,7 @@ msgid "&Last Entry"
 msgstr "&Posljednji unos"
 
 #: src/editortab.cpp:583
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Entry by number"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Entry by Number"
 msgstr "Unos po broju"
@@ -1317,7 +1258,7 @@ msgctxt ""
 "@action:inmenu\n"
 "'not ready' means 'fuzzy' in gettext terminology"
 msgid "Previous non-empty but not ready"
-msgstr "Prethodni ne-prazan ali nije spreman"
+msgstr "Prethodni nije prazan, ali nije spreman"
 
 #: src/editortab.cpp:594 src/project/projecttab.cpp:105
 #, kde-format
@@ -1325,30 +1266,22 @@ msgctxt ""
 "@action:inmenu\n"
 "'not ready' means 'fuzzy' in gettext terminology"
 msgid "Next non-empty but not ready"
-msgstr "Sljedeći ne-prazan ali nije spreman"
+msgstr "Sljedeći nije prazan, ali nije spreman"
 
 #: src/editortab.cpp:601 src/project/projecttab.cpp:111
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Previous untranslated"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Previous Untranslated"
 msgstr "Prethodni neprevedeni"
 
 #: src/editortab.cpp:606 src/project/projecttab.cpp:117
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Next untranslated"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Next Untranslated"
 msgstr "Sljedeći neprevedeni"
 
 #: src/editortab.cpp:612 src/project/projecttab.cpp:87
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:inmenu\n"
-#| "'not ready' means 'fuzzy' in gettext terminology"
-#| msgid "Previous not ready"
+#, kde-format
 msgctxt ""
 "@action:inmenu\n"
 "'not ready' means 'fuzzy' in gettext terminology"
@@ -1356,11 +1289,7 @@ msgid "Previous Not Ready"
 msgstr "Prethodni nije spreman"
 
 #: src/editortab.cpp:624 src/project/projecttab.cpp:93
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@action:inmenu\n"
-#| "'not ready' means 'fuzzy' in gettext terminology"
-#| msgid "Next not ready"
+#, kde-format
 msgctxt ""
 "@action:inmenu\n"
 "'not ready' means 'fuzzy' in gettext terminology"
@@ -1374,28 +1303,22 @@ msgid "Focus the search line of Translation Units view"
 msgstr "Fokusiraj liniju za traženje u pogled prevodne jedinice"
 
 #: src/editortab.cpp:637
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Bookmark message"
+#, kde-format
 msgctxt "@option:check"
 msgid "Bookmark Message"
-msgstr "Poruka zabilješke"
+msgstr "Označi poruku"
 
 #: src/editortab.cpp:642
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Previous bookmark"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Previous Bookmark"
-msgstr "Prethodna zabilješka"
+msgstr "Prethodna oznaka."
 
 #: src/editortab.cpp:646
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Next bookmark"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Next Bookmark"
-msgstr "Sljedeća zabilješka"
+msgstr "Sljedeća oznaka"
 
 #: src/editortab.cpp:656
 #, no-c-format, kde-format
@@ -1424,9 +1347,7 @@ msgid ""
 msgstr "Otvori katalog da spoji u trenutni / kopira promjene bazne datoteke u"
 
 #: src/editortab.cpp:676 src/editortab.cpp:735
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Previous different"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Previous Different"
 msgstr "Prethodno različito"
@@ -1442,12 +1363,10 @@ msgstr ""
 "uključujući prazne prevode u izvoru spajanja"
 
 #: src/editortab.cpp:687 src/editortab.cpp:744
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Next different"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Next Different"
-msgstr "Sljedeći različit"
+msgstr "Sljedeće različito"
 
 #: src/editortab.cpp:689 src/editortab.cpp:746
 #, kde-format
@@ -1460,12 +1379,10 @@ msgstr ""
 "uključujući prazne prevode u izvoru spajanja"
 
 #: src/editortab.cpp:697
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Next different approved"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Next Different Approved"
-msgstr "Sljedeća razlika potvrđena"
+msgstr "Sljedeće različito potvrđeno"
 
 #: src/editortab.cpp:703 src/editortab.cpp:753
 #, kde-format
@@ -1504,12 +1421,10 @@ msgid "This changes only empty entries"
 msgstr "Ovo mijenja samo prazne unose"
 
 #: src/editortab.cpp:792
-#, fuzzy, kde-format
-#| msgctxt "editor tab name"
-#| msgid "(recovered)"
+#, kde-format
 msgctxt "editor tab title addition"
 msgid " (recovered)"
-msgstr "(vraćeno)"
+msgstr "(obnovljen)"
 
 #: src/editortab.cpp:838 src/lokalizemainwindow.cpp:1200
 #, kde-format
@@ -1528,40 +1443,38 @@ msgid "Warning"
 msgstr "Upozorenje"
 
 #: src/editortab.cpp:860 src/mergemode/mergeview.cpp:166
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:window"
 msgid "Select translation file"
-msgstr "Samo slijedeći prevod"
+msgstr "Odaberite datoteku prijevoda"
 
 #: src/editortab.cpp:950
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info"
 msgid "Error opening the file %1, line: %2"
-msgstr "Greška pri otvaranju datoteke <filename>%1</filename>, line: %2"
+msgstr "Greška pri otvaranju datoteke %1, red: %2"
 
 #: src/editortab.cpp:952
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info"
 msgid "Error opening the file %1"
-msgstr ""
-"Greška pri otvaranju sljedećih datoteka:\n"
-"\n"
+msgstr "Greška pri otvaranju datoteke %1"
 
 #: src/editortab.cpp:960
 #, kde-format
 msgctxt "@title:window"
 msgid "Save File As"
-msgstr ""
+msgstr "Sačuvaj datoteku kao"
 
 #: src/editortab.cpp:995
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Error saving the file %1\n"
 "Do you want to save to another file or cancel?"
 msgstr ""
-"Greška pri spremanju datoteke <filename>%1</filename>\n"
-"Da li želite spremiti u drugu datoteku ili prekinuti?"
+"Greška pri spremanju datoteke %1\n"
+"Želite li spremiti u drugu datoteku ili odustati?"
 
 #: src/editortab.cpp:998
 #, kde-format
@@ -1570,14 +1483,14 @@ msgid "Error"
 msgstr "Greška"
 
 #: src/editortab.cpp:1009
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Could not perform file autosaving.\n"
 "The target file was %1."
 msgstr ""
-"Ne mogu izvršiti automatsko spremanje.\n"
-"Odredišna datoteka je <filename>%1</filename>."
+"Nije bilo moguće izvršiti automatsko spremanje datoteke.Ciljna datoteka bila "
+"je %1."
 
 #: src/editortab.cpp:1021
 #, kde-kuit-format
@@ -1587,18 +1500,19 @@ msgid ""
 "you save now, any changes made in the other program will be lost. Are you "
 "sure you want to continue?"
 msgstr ""
+"Datoteku <filename>%1</filename> je izmijenio drugi program. Ako je sada "
+"sačuvate, sve izmjene napravljene u tom drugom programu bit će izgubljene. "
+"Jeste li sigurni da želite nastaviti?"
 
 #: src/editortab.cpp:1024
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Warning"
+#, kde-format
 msgid "Save - Warning"
-msgstr "Upozorenje"
+msgstr "Sačuvaj – Upozorenje"
 
 #: src/editortab.cpp:1026
 #, kde-format
 msgid "Save a Copy Elsewhere"
-msgstr ""
+msgstr "Sačuvajte kopiju na drugom mjestu"
 
 #: src/editortab.cpp:1119
 #, kde-format
@@ -1616,7 +1530,7 @@ msgstr "Broj unosa:"
 #, kde-format
 msgctxt "@info:status 'fuzzy' in gettext terminology"
 msgid "Needs review"
-msgstr "Treba pregled"
+msgstr "Potreban pregled"
 
 #: src/editortab.cpp:1395
 #, kde-format
@@ -1640,13 +1554,13 @@ msgstr "Odobreno"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Translation is done (although still may need a review)"
-msgstr "Prevod je završen (iako možda još treba pregledat)"
+msgstr "Prevod je završen (iako će možda trebati pregled)"
 
 #: src/editortab.cpp:1399
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Translation has received positive review"
-msgstr "Prevod je dobio pozitivnu ocjenu"
+msgstr "Prijevod je dobio pozitivnu ocjenu"
 
 #: src/editortab.cpp:1400
 #, kde-format
@@ -1658,46 +1572,43 @@ msgstr "Unos je potpuno lokaliziran"
 #, kde-format
 msgctxt "@info"
 msgid "There are no bookmarked entries."
-msgstr ""
+msgstr "Nema označenih unosa."
 
 #: src/editortab.cpp:1494
-#, fuzzy, kde-format
-#| msgid "&Bookmarks"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit Bookmarks"
-msgstr "&Zabilješke"
+msgstr "Uredi oznake"
 
 #: src/editortab.cpp:1501
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uncheck to remove this bookmark."
-msgstr ""
+msgstr "Poništite odabir da biste uklonili ovu oznaku."
 
 #: src/editortab.cpp:1517
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Entry %1: %2"
-msgstr ""
+msgstr "Zapis %1: %2"
 
 #: src/editortab.cpp:1545
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Clear"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clear All"
-msgstr "Obriši"
+msgstr "Obriši sve"
 
 #: src/editortab.cpp:1589 src/project/projecttab.cpp:289
 #, kde-format
 msgid "A Pology check is already in progress."
-msgstr ""
+msgstr "Provjera putem Pology-a je već u toku."
 
 #: src/editortab.cpp:1589 src/editortab.cpp:1598 src/editortab.cpp:1602
 #: src/project/projecttab.cpp:289 src/project/projecttab.cpp:298
 #: src/project/projecttab.cpp:302
 #, kde-format
 msgid "Pology error"
-msgstr ""
+msgstr "Pology greška"
 
 #: src/editortab.cpp:1598 src/project/projecttab.cpp:298
 #, kde-format
@@ -1705,16 +1616,18 @@ msgid ""
 "The Pology check has crashed unexpectedly:\n"
 "%1"
 msgstr ""
+"Pology provjera se neočekivano srušila:\n"
+"%1"
 
 #: src/editortab.cpp:1600 src/project/projecttab.cpp:300
 #, kde-format
 msgid "Pology success"
-msgstr ""
+msgstr "Pology uspjeh"
 
 #: src/editortab.cpp:1600
 #, kde-format
 msgid "The Pology check has succeeded."
-msgstr ""
+msgstr "Provjera Pology-a je uspješno završena."
 
 #: src/editortab.cpp:1602 src/project/projecttab.cpp:302
 #, kde-format
@@ -1722,6 +1635,8 @@ msgid ""
 "The Pology check has returned an error:\n"
 "%1"
 msgstr ""
+"Pology provjera je vratila grešku:\n"
+"%1"
 
 #: src/editortab.cpp:1612
 #, kde-format
@@ -1730,6 +1645,8 @@ msgid ""
 "This will delete all the translations from the file.\n"
 "Do you really want to clear all translated entries?"
 msgstr ""
+"Ovo će izbrisati sve prijevode iz datoteke.\n"
+"Da li zaista želite da obrišete sve prevedene unose?"
 
 #: src/editortab.cpp:1651
 #, kde-format
@@ -1744,12 +1661,10 @@ msgid "Word Count"
 msgstr "Broj riječi"
 
 #: src/editortab.cpp:1658
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Alternate Translations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Attach Alternate Translation File"
-msgstr "Alternativni prevodi"
+msgstr "Priloži datoteku alternativnog prijevoda"
 
 #: src/editortab.cpp:1760
 #, kde-format
@@ -1758,34 +1673,31 @@ msgid ""
 "Would you like to search for the source file locally or via codesearch.kde."
 "org?"
 msgstr ""
+"Želite li tražiti izvornu datoteku lokalno ili putem stranice codesearch.kde."
+"org?"
 
 #: src/editortab.cpp:1761
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Use source file"
+#, kde-format
 msgctxt "@title"
 msgid "Source file lookup"
-msgstr "Koristi izvornu datoteku"
+msgstr "Pronalaženje izvorne datoteke"
 
 #: src/editortab.cpp:1762
-#, fuzzy, kde-format
-#| msgid "Local"
+#, kde-format
 msgctxt "@action"
 msgid "Search Locally"
-msgstr "Lokalno"
+msgstr "Pretraži lokalno"
 
 #: src/editortab.cpp:1763 src/editortab.cpp:1807
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Search in files"
+#, kde-format
 msgctxt "@action"
 msgid "Search on codesearch.kde.org"
-msgstr "Traži u datotekama"
+msgstr "Pretraži na codesearch.kde.org"
 
 #: src/editortab.cpp:1766 src/editortab.cpp:1811
 #, kde-format
 msgid "Select project's base folder for source file lookup"
-msgstr ""
+msgstr "Odaberite osnovnu mapu projekta za pretragu izvornih datoteka"
 
 #: src/editortab.cpp:1803
 #, kde-format
@@ -1794,29 +1706,23 @@ msgid ""
 "Could not find source file in the folder specified.\n"
 "Do you want to change source files folder?"
 msgstr ""
+"Nije moguće pronaći izvornu datoteku u navedenoj fascikli.\n"
+"Želite li promijeniti fasciklu s izvornim datotekama?"
 
 #: src/editortab.cpp:1805
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Use source file"
+#, kde-format
 msgctxt "@title:window"
 msgid "Source file lookup"
-msgstr "Koristi izvornu datoteku"
+msgstr "Pronalaženje izvorne datoteke"
 
 #: src/editortab.cpp:1806
-#, fuzzy, kde-format
-#| msgid "Select a folder:"
+#, kde-format
 msgctxt "@action"
 msgid "Select Folder"
-msgstr "Odabir direktorija:"
+msgstr "Odaberi fasciklu"
 
 #: src/editortab.cpp:1848
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Cannot open source files: no scripts to do so are currently loaded. Refer "
-#| "to the Lokalize handbook for script examples and how to plug them into "
-#| "your project."
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Cannot open the target source file: The target source file is not relative "
@@ -1824,41 +1730,44 @@ msgid ""
 "to handle opening source files in custom paths. Refer to the Lokalize "
 "handbook for script examples and how to plug them into your project."
 msgstr ""
-"Ne mogu otvoriti izvornu datoteku: nema trenutno učitanih skripti. "
-"Pogledajte u priručniku za Lokalize za primjere skripti i kako ih uključiti "
-"u vaš projekat."
+"Nije moguće otvoriti ciljnu izvornu datoteku: Ciljna izvorna datoteka nije "
+"relativna u odnosu na trenutnu datoteku prijevoda, a trenutno nisu učitane "
+"nikakve skripte za rukovanje otvaranjem izvornih datoteka na prilagođenim "
+"putanjama. U priručniku za Lokalize potražite primjere skripti i upute o "
+"tome kako ih uključiti u svoj projekat."
 
 #: src/editortab.cpp:1862 src/project/project.cpp:394
 #: src/project/project.cpp:399
 #, kde-format
 msgid "Install translate-toolkit package and retry"
-msgstr ""
+msgstr "Instalirajte paket 'translate-toolkit' i pokušajte ponovo"
 
 #: src/editortab.cpp:1867
 #, kde-format
 msgid "Install translate-toolkit package and retry."
-msgstr ""
+msgstr "Instalirajte paket 'translate-toolkit' i pokušajte ponovo."
 
 #: src/editortab.cpp:1875
 #, kde-format
 msgid "Select original OpenDocument on which current XLIFF file is based"
 msgstr ""
+"Odaberite izvorni OpenDocument na kojem se temelji trenutna XLIFF datoteka"
 
 #: src/editortab.cpp:1877 src/project/project.cpp:404
 #, kde-format
 msgid "OpenDocument files (*.odt *.ods)"
-msgstr ""
+msgstr "OpenDocument datoteke (*.odt *.ods)"
 
 #: src/editortab.cpp:1922
 #, kde-format
 msgid "Install python-uno package for additional functionality."
-msgstr ""
+msgstr "Instalirajte paket 'python-uno' za dodatnu funkcionalnost."
 
 #: src/editortab.cpp:2046
 #, kde-format
 msgctxt "@item Undo action item"
 msgid "Set unit text"
-msgstr ""
+msgstr "Postavi tekst jedinice"
 
 #: src/editortab_findreplace.cpp:431
 #, kde-format
@@ -1912,11 +1821,9 @@ msgstr "Prevod &Memorija"
 
 #. i18n: ectx: Menu (alttrans)
 #: src/editorui.rc:135
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Alternate Translations"
+#, kde-format
 msgid "Alternate Translations"
-msgstr "Alternativni prevodi"
+msgstr "Alternativni prijevodi"
 
 #. i18n: ectx: Menu (go)
 #: src/editorui.rc:154 src/filesearch/filesearchtabui.rc:14
@@ -1938,19 +1845,19 @@ msgstr "&Zabilješke"
 #: src/tm/translationmemoryrui.rc:17
 #, kde-format
 msgid "S&ync"
-msgstr "S&inh."
+msgstr "S&inhronizacija"
 
 #. i18n: ectx: Menu (mergesecondary)
 #: src/editorui.rc:204
 #, kde-format
 msgid "&Secondary sync source"
-msgstr "&Sekundarni sinh. izvor"
+msgstr "&Sekundarni izvor sinhronizacije"
 
 #. i18n: ectx: Menu (toolviews)
 #: src/editorui.rc:225 src/lokalizemainwindowui.rc:50
 #, kde-format
 msgid "Tool&views"
-msgstr "Alati&pregledi"
+msgstr "Alat i pregledi"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: src/editorui.rc:240 src/filesearch/filesearchtabui.rc:21
@@ -2008,12 +1915,7 @@ msgstr "Odmotati"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, querySource)
 #: src/filesearch/filesearchoptions.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "Search expression for source language part.\n"
-#| "Press Ctrl+L to go to this control.\n"
-#| "Press Enter to start the search.\n"
-#| "Press Esc to stop the search."
+#, kde-format
 msgid ""
 "Search expression for source language part.\n"
 "Press Ctrl+L to go to this control.\n"
@@ -2042,16 +1944,13 @@ msgstr "Izvor:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, queryTarget)
 #: src/filesearch/filesearchoptions.ui:49 src/tm/queryoptions.ui:78
-#, fuzzy, kde-format
-#| msgid ""
-#| "Search expression for target language part.\n"
-#| "Press Enter to start the search."
+#, kde-format
 msgid ""
 "Search expression for target language part.\n"
 "Press Enter to start the search."
 msgstr ""
-"Traži izraz za dio sa odredišnim jezikom.\n"
-"Pritisnite Enter za start pretrage."
+"Izraz za pretragu u dijelu ciljnog jezika.\n"
+"Pritisnite Enter da biste započeli pretragu."
 
 #. i18n: ectx: property (text), widget (QCheckBox, useRegExps)
 #. i18n: ectx: property (text), widget (QCheckBox, regEx)
@@ -2065,14 +1964,14 @@ msgstr "Regularni izrazi"
 #: src/filesearch/filesearchoptions.ui:63 src/tm/queryoptions.ui:95
 #, kde-format
 msgid "Target:"
-msgstr "Odredište:"
+msgstr "Cilj:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, matchCase)
 #: src/filesearch/filesearchoptions.ui:73
 #: src/filesearch/massreplaceoptions.ui:85
 #, kde-format
 msgid "Match case"
-msgstr ""
+msgstr "Razlikuj veličinu slova"
 
 #. i18n: ectx: property (text), widget (QPushButton, doFind)
 #: src/filesearch/filesearchoptions.ui:96 src/tm/queryoptions.ui:190
@@ -2087,10 +1986,9 @@ msgid "File List"
 msgstr "Spisak datoteka"
 
 #: src/filesearch/filesearchtab.cpp:122
-#, fuzzy, kde-format
-#| msgid "Drop translation files here..."
+#, kde-format
 msgid "Drop translation files here…"
-msgstr "Spusti ovdje datoteke prijevoda..."
+msgstr "Ispustite datoteke prijevoda ovdje…"
 
 #: src/filesearch/filesearchtab.cpp:355 src/tm/tmtab.cpp:70
 #, kde-format
@@ -2099,12 +1997,10 @@ msgid "File"
 msgstr "Datoteka"
 
 #: src/filesearch/filesearchtab.cpp:448
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Search and replace in files"
+#, kde-format
 msgctxt "@title:tab"
 msgid "Search && Replace"
-msgstr "Traži i zamijeni u datotekama"
+msgstr "Traži i zamijeni"
 
 #: src/filesearch/filesearchtab.cpp:478 src/tm/tmtab.cpp:406
 #, kde-format
@@ -2114,7 +2010,7 @@ msgstr "Kopiraj izvor u clipboard"
 #: src/filesearch/filesearchtab.cpp:484 src/tm/tmtab.cpp:412
 #, kde-format
 msgid "Copy target to clipboard"
-msgstr "Kopiraj odredište u clipboard"
+msgstr "Kopiraj cilj u međuspremnik"
 
 #: src/filesearch/filesearchtab.cpp:490 src/tm/tmtab.cpp:418
 #, kde-format
@@ -2122,16 +2018,13 @@ msgid "Open file"
 msgstr "Otvori datoteku"
 
 #: src/filesearch/filesearchtab.cpp:517
-#, fuzzy, kde-format
-#| msgctxt "@title actions category"
-#| msgid "Search and replace in files"
+#, kde-format
 msgctxt "@title actions category"
 msgid "Search && Replace"
-msgstr "Traži i zamijeni u datotekama"
+msgstr "Pretraži i zamijeni"
 
 #: src/filesearch/filesearchtab.cpp:722
-#, fuzzy, kde-format
-#| msgid "Mass Replace"
+#, kde-format
 msgctxt "@title:window"
 msgid "Mass Replace"
 msgstr "Masovna zamjena"
@@ -2171,7 +2064,7 @@ msgstr "Preskoči oznake"
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip markup"
-msgstr "Preskoči oznaku"
+msgstr "Preskoči oznake formatiranja"
 
 #. i18n: ectx: property (text), widget (QCheckBox, m_ignoreAccelMarks)
 #: src/findextension.ui:43
@@ -2200,58 +2093,53 @@ msgid ""
 "%1\n"
 "Details: %2"
 msgstr ""
+"Neuspješno spremanje pojmovnika\n"
+"%1\n"
+"Detalji: %2"
 
 #: src/glossary/glossary.cpp:653
-#, fuzzy, kde-format
-#| msgctxt "@title actions category"
-#| msgid "Glossary"
+#, kde-format
 msgid "Glossary Error"
-msgstr "Rječnik"
+msgstr "Greška u pojmovniku"
 
 #: src/glossary/glossary.cpp:661
 #, kde-format
 msgid "The folder for the glossary does not exist."
-msgstr ""
+msgstr "Fascikla za pojmovnik ne postoji."
 
 #: src/glossary/glossary.cpp:664
 #, kde-format
 msgid "The path points to a folder, not a file."
-msgstr ""
+msgstr "Putanja ukazuje na fasciklu, a ne na datoteku."
 
 #: src/glossary/glossary.cpp:667
 #, kde-format
 msgid "Cannot write to file. Check permissions."
-msgstr ""
+msgstr "Nije moguće pisati u datoteku. Provjerite dozvole."
 
 #: src/glossary/glossarytab.cpp:88
-#, fuzzy, kde-format
-#| msgctxt "@title actions category"
-#| msgid "Glossary"
+#, kde-format
 msgctxt "@title"
 msgid "Glossary"
-msgstr "Rječnik"
+msgstr "Pojmovnik"
 
 #: src/glossary/glossarytab.cpp:138
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Add new glossary entry"
-msgstr ""
+msgstr "Dodaj novi unos u pojmovnik."
 
 #: src/glossary/glossarytab.cpp:139
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Remove this entry"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Remove selected glossary entry"
-msgstr "Ukloni ovaj unos"
+msgstr "Uklonite odabrani unos u pojmovniku"
 
 #: src/glossary/glossarytab.cpp:306
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Define new term"
+#, kde-format
 msgctxt "@title:window"
 msgid "Add New Term"
-msgstr "Definiši novi izraz"
+msgstr "Dodaj novi termin"
 
 #: src/glossary/glossarytab.cpp:310
 #, kde-format
@@ -2260,17 +2148,19 @@ msgid ""
 "multiple meanings should have separate glossary entries, each corresponding "
 "to a specific definition."
 msgstr ""
+"Unosi u pojmovniku (glossary) predstavljaju pojedinačna značenja riječi. "
+"Riječi s više značenja trebale bi imati zasebne unose u pojmovniku, pri čemu "
+"svaki od njih odgovara određenoj definiciji."
 
 #: src/glossary/glossarytab.cpp:317
 #, kde-format
 msgid "English term:"
-msgstr ""
+msgstr "Engleski termin:"
 
 #: src/glossary/glossarytab.cpp:321
-#, fuzzy, kde-format
-#| msgid "Target:"
+#, kde-format
 msgid "Target term:"
-msgstr "Odredište:"
+msgstr "Ciljni termin:"
 
 #: src/glossary/glossaryview.cpp:36 src/glossary/glossaryview.cpp:43
 #, kde-format
@@ -2279,14 +2169,7 @@ msgid "Glossary"
 msgstr "Pojmovnik"
 
 #: src/glossary/glossaryview.cpp:55
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid ""
-#| "<p>Translations for common terms appear here.</p><p>Press shortcut "
-#| "displayed near the term to insert its translation.</p><p>Use context menu "
-#| "to add new entry (tip:&nbsp;select words in original and translation "
-#| "fields before calling <interface>Define&nbsp;new&nbsp;term</interface>).</"
-#| "p>"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "<p>Glossary entries will be shown here.</p><p>Press the shortcut displayed "
@@ -2296,10 +2179,12 @@ msgid ""
 "New&nbsp;Term</interface>). You can specify the location of the glossary "
 "file in the project settings.</p>"
 msgstr ""
-"<p>Ovdje su prevodi za učestale pojmove.</p><p>Pritisnite kraticu blizu "
-"pojma da ga dodate u prevod.</p><p>Koristite kontekstualni meni da dodate "
-"novi unos (savjet:&nbsp;označite riječi u  originalu i prevodu prije "
-"pozivanja <interface>Define&nbsp;new&nbsp;term</interface>).</p>"
+"<p>Unosi iz pojmovnika bit će prikazani ovdje.</p><p>Pritisnite prečicu "
+"prikazanu pored termina da biste umetnuli njegov prijevod.</p><p>Koristite "
+"kontekstni meni za dodavanje novog unosa u pojmovnik (savjet: odaberite "
+"termine u izvornom i ciljnom polju jedinice prijevoda prije nego što "
+"pozovete <interface>Definiši&nbsp;novi&nbsp;termin</interface>). Lokaciju "
+"datoteke pojmovnika možete navesti u postavkama projekta.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/glossary/termedit.ui:25
@@ -2310,9 +2195,7 @@ msgstr "Engleski sinonimi:"
 #. i18n: ectx: property (text), widget (QPushButton, addEngTerm)
 #. i18n: ectx: property (text), widget (QPushButton, addTargetTerm)
 #: src/glossary/termedit.ui:32 src/glossary/termedit.ui:78
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Add"
+#, kde-format
 msgid "Add"
 msgstr "Dodaj"
 
@@ -2320,7 +2203,7 @@ msgstr "Dodaj"
 #: src/glossary/termedit.ui:35
 #, kde-format
 msgid "Add new source synonym"
-msgstr ""
+msgstr "Dodajte novi izvorni sinonim"
 
 #. i18n: ectx: property (text), widget (QPushButton, remove)
 #. i18n: ectx: property (text), widget (QPushButton, remEngTerm)
@@ -2335,7 +2218,7 @@ msgstr "Ukloni"
 #: src/glossary/termedit.ui:48
 #, kde-format
 msgid "Remove selected source synonym"
-msgstr ""
+msgstr "Ukloni odabrani izvorni sinonim"
 
 #. i18n: ectx: property (text), widget (QLabel, l2)
 #: src/glossary/termedit.ui:71
@@ -2347,13 +2230,13 @@ msgstr "Sinonimi u odgovarajućem jeziku:"
 #: src/glossary/termedit.ui:81
 #, kde-format
 msgid "Add new target synonym"
-msgstr ""
+msgstr "Dodaj novi sinonim cilja"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, remTargetTerm)
 #: src/glossary/termedit.ui:94
 #, kde-format
 msgid "Remove selected target synonym"
-msgstr ""
+msgstr "Ukloni odabrani sinonim cilja"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/glossary/termedit.ui:109
@@ -2381,23 +2264,15 @@ msgstr "Definicija:"
 #: src/languagetool/languagetoolgrammarerror.cpp:26
 #, kde-format
 msgid "Suggestions:"
-msgstr ""
+msgstr "Prijedlozi:"
 
 #: src/languagetool/languagetoolparser.cpp:29
 #, kde-format
 msgid "No errors"
-msgstr ""
+msgstr "Nema grešaka"
 
 #: src/lokalizemainwindow.cpp:97
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html>You do not have to be a software developer to be a member of the "
-#| "KDE team. You can join the national teams that translate program "
-#| "interfaces. You can provide graphics, themes, sounds, and improved "
-#| "documentation. You decide!<br /><br />Visit <a href=\"%1\">%1</a> for "
-#| "information on some projects in which you can participate.<br /><br />If "
-#| "you need more information or documentation, then a visit to <a href="
-#| "\"%2\">%2</a> will provide you with what you need.</html>"
+#, kde-format
 msgid ""
 "<html>You do not have to be a software developer to be a member of the KDE "
 "team. You can join the language teams that translate program interfaces. You "
@@ -2405,39 +2280,35 @@ msgid ""
 "<br /><br />Visit <a href=\"%1\">%1</a> for information on some projects in "
 "which you can participate.</html>"
 msgstr ""
-"<html><p>Ne morate biti programer da biste postali član tima. Možete se "
-"pridružiti jezičkim timovima koji prevode programska sučelja. Možete crtati "
-"grafiku, teme, snimati zvuke, ili pisati dokumentaciju. Na vama je da "
-"odlučite!</p><p>Posjetite <link url='%1'>%1</link> za detalje o nekim "
-"projektima u kojima možete učestvovati.</p><p>Ako vam je potrebno još "
-"informacija ili dokumentacije, posjetite <link url='%2'>%2</link> i pronaći "
-"ćete što vas zanima.</p></html>"
+"<html>Ne morate biti programer da biste bili član KDE tima. Možete se "
+"pridružiti jezičkim timovima koji prevode korisničke interfejse programa. "
+"Možete doprinositi izradom grafike, tema, zvukova i poboljšanjem "
+"dokumentacije. Vi odlučujete!<br /><br />Posjetite <a href=\"%1\">%1</a> za "
+"informacije o nekim projektima u kojima možete učestvovati.</html>"
 
 #: src/lokalizemainwindow.cpp:114
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Configure Lokalize…"
 msgstr "&Podesi Lokalize..."
 
 #: src/lokalizemainwindow.cpp:115 src/lokalizemainwindow.cpp:742
 #: src/project/projecttab.cpp:163
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Open project"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Project…"
-msgstr "Otvori projekat"
+msgstr "Otvori projekat..."
 
 #: src/lokalizemainwindow.cpp:116
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Translate Software…"
-msgstr "Prevodilac"
+msgstr "Prevedi softver…"
 
 #: src/lokalizemainwindow.cpp:117
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Translate OpenDocument…"
-msgstr "Prevesti dokument"
+msgstr "Prevedi OpenDocument…"
 
 #: src/lokalizemainwindow.cpp:178
 #, kde-format
@@ -2446,10 +2317,9 @@ msgid "No Qt Sql modules were found. Translation memory will not work."
 msgstr "Nema Qt Sql modula. Prevodilačka memorija neće raditi."
 
 #: src/lokalizemainwindow.cpp:574 src/project/project.cpp:217
-#, fuzzy, kde-format
-#| msgid "TM facility requires SQLite Qt module."
+#, kde-format
 msgid "Translation memory facility requires SQLite Qt module."
-msgstr "TM mogućnost zahtijeva SQLite Qt modul."
+msgstr "Memorija prijevoda zahtijeva SQLite Qt modul."
 
 #: src/lokalizemainwindow.cpp:574 src/project/project.cpp:217
 #, kde-format
@@ -2469,27 +2339,24 @@ msgid "Project"
 msgstr "Projekt"
 
 #: src/lokalizemainwindow.cpp:700
-#, fuzzy, kde-format
-#| msgid "Next tab"
+#, kde-format
 msgid "Next Tab"
 msgstr "Sljedeća kartica"
 
 #: src/lokalizemainwindow.cpp:703
-#, fuzzy, kde-format
-#| msgid "Previous tab"
+#, kde-format
 msgid "Previous Tab"
 msgstr "Prethodna kartica"
 
 #: src/lokalizemainwindow.cpp:706
-#, fuzzy, kde-format
-#| msgid "Previous tab"
+#, kde-format
 msgid "Previously Active Tab"
-msgstr "Prethodna kartica"
+msgstr "Prethodno aktivna kartica"
 
 #: src/lokalizemainwindow.cpp:709
 #, kde-format
 msgid "Close Current Tab"
-msgstr ""
+msgstr "Zatvori trenutnu karticu"
 
 #: src/lokalizemainwindow.cpp:715
 #, kde-format
@@ -2498,80 +2365,67 @@ msgid "Glossary"
 msgstr "Rječnik"
 
 #: src/lokalizemainwindow.cpp:721
-#, fuzzy, kde-format
-#| msgid "Translation Memory"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Translation Memory"
 msgstr "Prevodilačka memorija"
 
 #: src/lokalizemainwindow.cpp:725 src/tm/tmtab.cpp:490
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Manage translation memories"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Manage Translation Memories"
-msgstr "Upravljanje memorijama prevoda"
+msgstr "Upravljanje prevodilačkim memorijama"
 
 #: src/lokalizemainwindow.cpp:729
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Project Overview"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Project Overview"
 msgstr "Pregled projekta"
 
 #: src/lokalizemainwindow.cpp:733
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure Project…"
-msgstr "Podešavanje projekta"
+msgstr "Podesi projekat…"
 
 #: src/lokalizemainwindow.cpp:736
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Create Software Translation Project…"
-msgstr "Izaberite lokaciju projekta za prevod softvera"
+msgstr "Kreiraj projekt softverskog prijevoda…"
 
 #: src/lokalizemainwindow.cpp:739
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Create OpenDocument Translation Project…"
-msgstr "Izaberite lokaciju projekta za prevod softvera"
+msgstr "Kreiraj OpenDocument projekat prevođenja…"
 
 #: src/lokalizemainwindow.cpp:746
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Open project"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Close Project"
-msgstr "Otvori projekat"
+msgstr "Zatvori projekat"
 
 #: src/lokalizemainwindow.cpp:749
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Open recent project"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open Recent Project"
-msgstr "Otvori nedavno korišteni projekat"
+msgstr "Otvori nedavni projekat"
 
 #: src/lokalizemainwindow.cpp:759
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Search and replace in files"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Search && Replace"
-msgstr "Traži i zamijeni u datotekama"
+msgstr "Traži i zamijeni"
 
 #: src/lokalizemainwindow.cpp:762
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Go To Next Search && Replace Entry"
-msgstr ""
+msgstr "Idi na sljedeći unos pretrage i zamjene"
 
 #: src/lokalizemainwindow.cpp:766
-#, fuzzy, kde-format
-#| msgctxt "@title"
-#| msgid "Widget Text Capture"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Widget Text Capture"
 msgstr "Zahvati tekst grafičke kontrole"
@@ -2579,12 +2433,12 @@ msgstr "Zahvati tekst grafičke kontrole"
 #: src/lokalizemainwindow.cpp:777
 #, kde-format
 msgid "&Window Color Scheme"
-msgstr ""
+msgstr "Šema &boja prozora"
 
 #: src/lokalizemainwindow.cpp:780
 #, kde-format
 msgid "Toggle Menu Bar"
-msgstr ""
+msgstr "Uključi/isključi traku menija"
 
 #: src/lokalizemainwindow.cpp:973
 #, kde-format
@@ -2618,15 +2472,16 @@ msgstr ""
 "Ne prevodi ono što je već prevedeno."
 
 #: src/main.cpp:76
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:credit"
 msgid ""
 "(c) 2018-2019 Simon Depiets\n"
 "(c) 2007-2015 Nick Shaforostoff\n"
 "(c) 1999-2006 The KBabel developers"
 msgstr ""
-"(c) 2007-2013 Nick Shaforostoff\n"
-"(c) 1999-2006 The KBabel developers"
+"(c) 2018-2019 Simon Depiets\n"
+"(c) 2007-2015 Nick Shaforostoff\n"
+"(c) 1999-2006 KBabel programeri"
 
 #: src/main.cpp:77
 #, kde-format
@@ -2646,12 +2501,12 @@ msgstr "sponzorisani razvoj kao dio Google Summer Of Code programa"
 #: src/main.cpp:82
 #, kde-format
 msgid "NLNet Foundation"
-msgstr ""
+msgstr "NLNet fondacija"
 
 #: src/main.cpp:82
 #, kde-format
 msgid "sponsored XLIFF-related work"
-msgstr ""
+msgstr "Sponzorisani rad na XLIFF-u"
 
 #: src/main.cpp:83
 #, kde-format
@@ -2664,15 +2519,14 @@ msgid "provided excellent cross-format converting scripts"
 msgstr "pruža odlične među-formatske skripte za konverziju"
 
 #: src/main.cpp:87
-#, fuzzy, kde-format
-#| msgid "Language"
+#, kde-format
 msgid "LanguageTool"
-msgstr "Jezik"
+msgstr "LanguageTool"
 
 #: src/main.cpp:87
 #, kde-format
 msgid "grammar, style and spell checker"
-msgstr ""
+msgstr "gramatiku, stil i provjeru pravopisa"
 
 #: src/main.cpp:88
 #, kde-format
@@ -2737,23 +2591,22 @@ msgstr "XLIFF poboljšanja"
 #: src/main.cpp:95
 #, kde-format
 msgid "Simon Depiets"
-msgstr ""
+msgstr "Simon Depiets"
 
 #: src/main.cpp:95 src/main.cpp:96 src/main.cpp:97
-#, fuzzy, kde-format
-#| msgid "bug fixing patches"
+#, kde-format
 msgid "bug fixing and improvements"
-msgstr "zakrpe za ispravljanje grešaka"
+msgstr "ispravke grešaka i poboljšanja"
 
 #: src/main.cpp:96
 #, kde-format
 msgid "Karl Ove Hufthammer"
-msgstr ""
+msgstr "Karl Ove Hufthammer"
 
 #: src/main.cpp:97
 #, kde-format
 msgid "Finley Watson"
-msgstr ""
+msgstr "Finley Watson"
 
 #: src/main.cpp:101
 #, kde-format
@@ -2799,12 +2652,14 @@ msgid "Secondary Sync"
 msgstr "Sekundarna sinhronizacija"
 
 #: src/mergemode/mergeview.cpp:40
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip"
 msgid ""
 "Drop file to be merged into / synced with the current one here, then see "
 "context menu options"
-msgstr "Ovdje ubaci datoteku za spajanje / sinhronizaciju sa trenutnom"
+msgstr ""
+"Ispustite datoteku koju želite spojiti s trenutnom ili sinhronizirati s njom "
+"ovdje, a zatim pogledajte opcije u kontekstnom meniju"
 
 #: src/mergemode/mergeview.cpp:205
 #, kde-format
@@ -2827,9 +2682,7 @@ msgstr ""
 "Nespareni unosi: %2"
 
 #: src/msgctxtview.cpp:34
-#, fuzzy, kde-format
-#| msgctxt "@title toolview name"
-#| msgid "Unit metadata"
+#, kde-format
 msgctxt "@title toolview name"
 msgid "Unit Metadata"
 msgstr "Metapodaci jedinice"
@@ -2842,22 +2695,16 @@ msgid "<b>Temporary notes:</b>"
 msgstr "<b>Privremene bilješke:</b>"
 
 #: src/msgctxtview.cpp:99
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info notes to translation unit which expire when the catalog is closed"
-#| msgid "<b>Temporary notes:</b>"
+#, kde-format
 msgctxt "@info notes generated by the pology check"
 msgid "<b>Pology notes:</b>"
-msgstr "<b>Privremene bilješke:</b>"
+msgstr "<b>Pology bilješke:</b>"
 
 #: src/msgctxtview.cpp:108
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "@info notes to translation unit which expire when the catalog is closed"
-#| msgid "<b>Temporary notes:</b>"
+#, kde-format
 msgctxt "@info notes generated by the languagetool check"
 msgid "<b>LanguageTool notes:</b>"
-msgstr "<b>Privremene bilješke:</b>"
+msgstr "<b>LanguageTool bilješke:</b>"
 
 #: src/msgctxtview.cpp:120
 #, kde-format
@@ -2878,11 +2725,10 @@ msgid "<br><b>Context:</b><br>"
 msgstr "<br><b>Kontekst:</b><br>"
 
 #: src/msgctxtview.cpp:223
-#, fuzzy, kde-format
-#| msgid "Empty"
+#, kde-format
 msgctxt "@info The pology command didn't return anything"
 msgid "(empty)"
-msgstr "Prazno"
+msgstr "(prazno)"
 
 #: src/noteeditor.cpp:41
 #, kde-format
@@ -2894,7 +2740,7 @@ msgstr "Od:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Save empty note to remove it"
-msgstr "Snimite kao praznu bilješku da biste je izbrisali"
+msgstr "Sačuvajte praznu napomenu da biste je uklonili."
 
 #: src/noteeditor.cpp:46
 #, kde-format
@@ -2922,21 +2768,19 @@ msgstr "<b>Bilješke:</b>"
 #, kde-format
 msgctxt "link to edit note"
 msgid "edit…"
-msgstr ""
+msgstr "uredi…"
 
 #: src/noteeditor.cpp:130
 #, kde-format
 msgctxt "link to add a note"
 msgid "Add…"
-msgstr ""
+msgstr "Dodaj…"
 
 #: src/noteeditor.cpp:132
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Add a note"
+#, kde-format
 msgctxt "link to add a note"
 msgid "Add a note…"
-msgstr "Dodati bilješku"
+msgstr "Dodaj bilješku…"
 
 #: src/phaseswindow.cpp:144
 #, kde-format
@@ -2966,7 +2810,7 @@ msgstr "Osoba"
 #, kde-format
 msgctxt "@title:column"
 msgid "Tool"
-msgstr "Alatka"
+msgstr "Alat"
 
 #: src/phaseswindow.cpp:177
 #, kde-format
@@ -2987,7 +2831,7 @@ msgstr "Odobrenje"
 #, kde-format
 msgctxt "noun"
 msgid "Process (this will also change your role):"
-msgstr ""
+msgstr "Proces (ovo će također promijeniti vašu ulogu):"
 
 #: src/phaseswindow.cpp:255
 #, kde-format
@@ -3023,27 +2867,27 @@ msgstr "Ime prevodioca na odredišnom jeziku"
 #: src/prefs/lokalize.kcfg:27
 #, kde-format
 msgid "Override Language Team"
-msgstr ""
+msgstr "Tim za nadjačavanje jezika"
 
 #. i18n: ectx: whatsthis, entry, group (Identity)
 #: src/prefs/lokalize.kcfg:28
 #, kde-format
 msgid "Use user-provided language team name instead of generating it"
 msgstr ""
+"Koristite naziv jezičkog tima koji je naveo korisnik, umjesto da ga sami "
+"generišete"
 
 #. i18n: ectx: label, entry, group (Identity)
 #: src/prefs/lokalize.kcfg:34
-#, fuzzy, kde-format
-#| msgid "Language"
+#, kde-format
 msgid "Language Team"
-msgstr "Jezik"
+msgstr "Jezički tim"
 
 #. i18n: ectx: whatsthis, entry, group (Identity)
 #: src/prefs/lokalize.kcfg:35
-#, fuzzy, kde-format
-#| msgid "Translator's name"
+#, kde-format
 msgid "Translator team's name"
-msgstr "Ime prevodioca"
+msgstr "Naziv prevodilačkog tima"
 
 #. i18n: ectx: whatsthis, entry, group (Identity)
 #: src/prefs/lokalize.kcfg:41
@@ -3070,16 +2914,13 @@ msgstr "Podrazumijevana lista slanja poruka za nove projekte"
 #. i18n: ectx: label, entry (WhitespacePoints), group (Appearance)
 #: src/prefs/lokalize.kcfg:67 src/prefs/lokalize.kcfg:83
 #: src/prefs/lokalize.kcfg:88
-#, fuzzy, kde-format
-#| msgid ""
-#| "\n"
-#| "        "
+#, kde-format
 msgid ""
 "\n"
 "            "
 msgstr ""
 "\n"
-"        "
+"            "
 
 #. i18n: ectx: label, entry (MsgFont), group (Appearance)
 #: src/prefs/lokalize.kcfg:73
@@ -3100,6 +2941,9 @@ msgid ""
 "%1 - Path of the source file\n"
 "%2 - Line number"
 msgstr ""
+"Dostupni su sljedeći parametri\n"
+"%1 - Putanja izvorne datoteke\n"
+"%2 - Broj linije"
 
 #: src/prefs/prefs.cpp:99 src/prefs/prefs.cpp:206
 #, kde-format
@@ -3123,20 +2967,19 @@ msgstr "Izgled"
 #, kde-format
 msgctxt "@title:tab"
 msgid "Translation Memory"
-msgstr "Memorija prevoda"
+msgstr "Memorija prijevoda"
 
 #: src/prefs/prefs.cpp:123
 #, kde-format
 msgctxt "@title:tab"
 msgid "Pology"
-msgstr ""
+msgstr "Pology"
 
 #: src/prefs/prefs.cpp:131
-#, fuzzy, kde-format
-#| msgid "Language"
+#, kde-format
 msgctxt "@title:tab"
 msgid "LanguageTool"
-msgstr "Jezik"
+msgstr "LanguageTool"
 
 #: src/prefs/prefs.cpp:145
 #, kde-format
@@ -3144,47 +2987,42 @@ msgid ""
 "You have accessed a feature that requires a project to be loaded. Do you "
 "want to create a new project or open an existing project?"
 msgstr ""
-"Pristupili ste mogućnosti koja zahtijeva da bude učitan projekat. Želite li "
-"da napravite novi projekat ili otvorite neki postojeći?"
+"Pristupili ste opciji za koju je potrebno učitati projekat. Želite li "
+"kreirati novi projekat ili otvoriti postojeći?"
 
 #: src/prefs/prefs.cpp:146
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Project overview"
+#, kde-format
 msgctxt "@title"
 msgid "Project Required"
-msgstr "Pregled projekta"
+msgstr "Potreban projekat"
 
 #: src/prefs/prefs.cpp:147
-#, fuzzy, kde-format
-#| msgid "Create new project"
+#, kde-format
 msgctxt "@action"
 msgid "Create Project…"
-msgstr "Napravi novi projekat"
+msgstr "Kreiraj projekat…"
 
 #: src/prefs/prefs.cpp:148
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Open project"
+#, kde-format
 msgctxt "@action"
 msgid "Open Project…"
-msgstr "Otvori projekat"
+msgstr "Otvori projekat..."
 
 #: src/prefs/prefs.cpp:160 src/prefs/prefs.cpp:177
-#, fuzzy, kde-format
+#, kde-format
 msgid "Lokalize translation project (*.lokalize)"
-msgstr "*.lokalize|Lokalize prevodilački projekat"
+msgstr "Lokalize prevodilački projekat (*.lokalize)"
 
 #: src/prefs/prefs.cpp:175
 #, kde-format
 msgctxt "@window:title"
 msgid "Select folder with Gettext .po files to translate"
-msgstr ""
+msgstr "Odaberite fasciklu s Gettext .po datotekama za prevođenje."
 
 #: src/prefs/prefs.cpp:195
-#, fuzzy, kde-format
+#, kde-format
 msgid "Create software or OpenDocument translation project first."
-msgstr "Izaberite lokaciju projekta za prevod softvera"
+msgstr "Prvo kreirajte projekat za prevođenje softvera ili OpenDocument-a."
 
 #: src/prefs/prefs.cpp:251
 #, kde-format
@@ -3261,28 +3099,16 @@ msgstr "Markiraj razmake na kraju"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_MouseWheelGo)
 #: src/prefs/prefs_editor.ui:32
-#, fuzzy, kde-format
-#| msgid ""
-#| "If set, mouse wheel goes to previous or next unit, otherwise it scrolls "
-#| "text"
+#, kde-format
 msgid ""
 "If set, mouse wheel goes to previous or next unit, otherwise it scrolls text"
 msgstr ""
-"Ako je postavljeno, točkić miša ide na prethodnu ili slijedeću jedinicu, "
-"inače skrola tekst"
+"Ako je postavljeno, točkić miša prelazi na prethodnu ili sljedeću jedinicu; "
+"u suprotnom, pomjera tekst."
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_MouseWheelGo)
 #: src/prefs/prefs_editor.ui:35
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html>When this option is enabled, the mouse wheel is used to go to the "
-#| "previous or next translation unit (without modifier keys). Modifier keys "
-#| "can be used to change this behavior. Use:<ul><li><b>Shift</b> to scroll "
-#| "within the text of the current unit,</li><li><b>Ctrl+Shift</b> to go to "
-#| "previous or next non-ready unit,</li><li><b>Ctrl</b> to go to previous or "
-#| "next non-ready not empty unit,</li><li><b>Alt</b> to go to previous or "
-#| "next untranslated unit.</li></ul>When the option is disabled, the mouse "
-#| "wheel scrolls within the text of the current translation unit.</html>"
+#, kde-format
 msgid ""
 "<html>When this option is enabled, the mouse wheel is used to go to the "
 "previous or next translation unit (without modifier keys). Modifier keys can "
@@ -3293,15 +3119,16 @@ msgid ""
 "unit.</li></ul>When the option is disabled, the mouse wheel scrolls within "
 "the text of the current translation unit.</html>"
 msgstr ""
-"<html>Kada je omogućena ova opcija, točkićem miša se prelazi na prethodnu "
-"ili slijedeću jedinicu prevoda (bez modifikacijskih tipki). Modifikacijske "
-"tipke se mogu koristiti da se promijeni ponašanje. Koristite "
-"<ul><li><b>Shift</b> za skrolanje unutar teksta ili trenutne jedinice, </"
-"li><li><b>Ctrl+Shift</b> za prethodnu ili slijedeću nezavršenu jedinicu, </"
-"li><li><b>Ctrl</b>za prethodnu ili slijedeću nezavršenu jedinicu, </"
-"li><li><b>Alt</b> za prelazak na prethodnu ili slijedeću neprevedenu "
-"jedinicu. </li></ul> Kada je ova opcija isključena točkić na mišu skrola "
-"unutar teksta trenutne prevodne jedinice. </html>"
+"<html>Kada je ova opcija omogućena, točkić miša koristi se za prelazak na "
+"prethodnu ili sljedeću prevodilačku jedinicu (bez korištenja modifikacijskih "
+"tipki). Modifikacijske tipke mogu se koristiti za promjenu ovog ponašanja. "
+"Koristite:<ul><li><b>Shift </b> za pomicanje unutar teksta trenutne "
+"jedinice, </li><li><b>Ctrl+Shift</b> za prelazak na prethodnu ili sljedeću "
+"jedinicu koja nije označena kao spremna,</li><li><b>Ctrl</b> za prelazak na "
+"prethodnu ili sljedeću jedinicu koja nije spremna i nije prazna, </"
+"li><li><b>Alt</b> za prelazak na prethodnu ili sljedeću neprevedenu "
+"jedinicu. </li></l>Kada je ova opcija onemogućena, točkić miša pomjera "
+"sadržaj unutar teksta trenutne prevodilačke jedinice.</html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_MouseWheelGo)
 #: src/prefs/prefs_editor.ui:38
@@ -3320,6 +3147,8 @@ msgstr "Postavite status 'pregledano'  automatski kada počne uređivanje"
 #, kde-format
 msgid "Visualize separators such as spaces, tabs and new lines in the editor"
 msgstr ""
+"Vizualizirajte separatore kao što su razmaci, tabulatori i novi redovi u "
+"uređivaču"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, l1)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_WordCompletionLength)
@@ -3344,43 +3173,43 @@ msgstr "Isključi dovršavanje riječi"
 #: src/prefs/prefs_editor.ui:105
 #, kde-format
 msgid "Automatically convert XML special characters in TS files"
-msgstr ""
+msgstr "Automatski konvertujte XML posebne znakove u TS datoteke"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_RestoreRecentFilesOnStartup)
 #: src/prefs/prefs_general.ui:45
 #, kde-format
 msgid "Restore the previously opened files when launching Lokalize"
-msgstr ""
+msgstr "Vrati prethodno otvorene datoteke pri pokretanju Lokalize-a"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, l2)
 #: src/prefs/prefs_general.ui:54
 #, kde-format
 msgid "Defines the behavior of the next/previous tab shortcuts"
-msgstr ""
+msgstr "Definiše ponašanje prečica sljedeće/prethodne kartice"
 
 #. i18n: ectx: property (text), widget (QLabel, l2)
 #: src/prefs/prefs_general.ui:57
 #, kde-format
 msgid "Next/previous tab shortcut behavior"
-msgstr ""
+msgstr "Ponašanje prečica sljedeće/prethodne kartice"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TabSwitch)
 #: src/prefs/prefs_general.ui:68
 #, kde-format
 msgid "According to tab position"
-msgstr ""
+msgstr "Prema poziciji kartice"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, kcfg_TabSwitch)
 #: src/prefs/prefs_general.ui:73
 #, kde-format
 msgid "According to tab activation order"
-msgstr ""
+msgstr "Prema redoslijedu aktiviranja kartica"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_CustomEditorEnabled)
 #: src/prefs/prefs_general.ui:83
 #, kde-format
 msgid "Use a custom editor to open source files"
-msgstr ""
+msgstr "Koristi prilagođeni uređivač za otvaranje izvornih datoteka"
 
 #. i18n: ectx: property (whatsThis), widget (QWidget, prefs_identity)
 #: src/prefs/prefs_identity.ui:14
@@ -3401,21 +3230,17 @@ msgstr "Podrazumijevani jezik:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: src/prefs/prefs_identity.ui:48
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Email:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "&Email:"
-msgstr "E-pošta:"
+msgstr "&E-mail:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_2)
 #: src/prefs/prefs_identity.ui:61
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Name:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "&Name:"
-msgstr "Ime:"
+msgstr "&Ime:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_authorName)
 #: src/prefs/prefs_identity.ui:74
@@ -3431,12 +3256,10 @@ msgstr "Molimo unesite vaše ime i prezime na engleskom"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/prefs/prefs_identity.ui:84
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Default mailing list:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "&Default mailing list:"
-msgstr "Podrazumijevana lista za slanje poruka:"
+msgstr "&Zadana mailing lista:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_DefaultMailingList)
 #: src/prefs/prefs_identity.ui:94
@@ -3499,36 +3322,34 @@ msgstr "Lokalizovano ime:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_overrideLangTeam)
 #: src/prefs/prefs_identity.ui:164
-#, fuzzy, kde-format
-#| msgctxt "@label:chooser"
-#| msgid "Default language:"
+#, kde-format
 msgid "Default Language-Team:"
-msgstr "Podrazumijevani jezik:"
+msgstr "Zadani jezički tim:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_LanguageToolCustom)
 #: src/prefs/prefs_languagetool.ui:16
 #, kde-format
 msgid "Use custom LanguageTool server"
-msgstr ""
+msgstr "Koristi prilagođeni LanguageTool server"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_2)
 #: src/prefs/prefs_languagetool.ui:25
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Server Path:"
-msgstr ""
+msgstr "Putanja servera:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_LanguageToolInstancePath)
 #: src/prefs/prefs_languagetool.ui:38
 #, kde-format
 msgid "The path of your custom Language Tool server"
-msgstr ""
+msgstr "Putanja do vašeg prilagođenog Language Tool servera"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, kcfg_LanguageToolInstancePath)
 #: src/prefs/prefs_languagetool.ui:41
 #, kde-format
 msgid "Please enter the path of your custom Language Tool server, if any"
-msgstr ""
+msgstr "Unesite putanju do vlastitog LanguageTool servera, ako ga imate."
 
 #. i18n: ectx: property (text), widget (QLabel, l1)
 #: src/prefs/prefs_languagetool.ui:52
@@ -3537,20 +3358,21 @@ msgid ""
 "Delay before automatic checking after you stop typing (in seconds, 0 to "
 "disable)"
 msgstr ""
+"Odgoda prije automatske provjere nakon prestanka kucanja (u sekundama; 0 za "
+"onemogućavanje)"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, l1)
 #. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_LanguageToolDelay)
 #: src/prefs/prefs_languagetool.ui:58 src/prefs/prefs_languagetool.ui:65
-#, fuzzy, kde-format
-#| msgid "Set to 2 to disable word completion"
+#, kde-format
 msgid "Set to 0 to disable auto checking"
-msgstr "Postavite na 2 da biste isključili dovršavanje riječi"
+msgstr "Postavite na 0 da onemogućite automatsku provjeru"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_PologyEnabled)
 #: src/prefs/prefs_pology.ui:21
 #, kde-format
 msgid "Enable Pology verification"
-msgstr ""
+msgstr "Omogućite verifikaciju Pology-a"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3_0)
 #: src/prefs/prefs_pology.ui:28
@@ -3561,12 +3383,15 @@ msgid ""
 "following placeholders in order to set-up the commands: %u is the entry "
 "number, %f is the file name. For instance: posieve -u %u check-rules %f"
 msgstr ""
+"Pology naredba koja se izvršava radi provjere pojedinačnog unosa. Koristite "
+"sljedeće zamjenske oznake za postavljanje naredbi: %u predstavlja broj "
+"unosa, %f naziv datoteke. Naprimjer: posieve -u %u check-rules %f"
 
 #. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_PologyCommandEntry)
 #: src/prefs/prefs_pology.ui:44
 #, kde-format
 msgid "The Pology command to run in order to check a single entry."
-msgstr ""
+msgstr "Pology naredba koju treba pokrenuti radi provjere jednog unosa."
 
 #. i18n: ectx: property (whatsThis), widget (QPlainTextEdit, kcfg_PologyCommandEntry)
 #: src/prefs/prefs_pology.ui:47
@@ -3575,6 +3400,7 @@ msgid ""
 "Please enter here the Pology command to be run in order to check a single "
 "entry"
 msgstr ""
+"Ovdje unesite Pology naredbu koju treba pokrenuti radi provjere jednog unosa."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel4_0)
 #: src/prefs/prefs_pology.ui:54
@@ -3585,12 +3411,15 @@ msgid ""
 "should include \"-s lokalize\", placeholder %f is the file name. For "
 "instance: posieve -s lokalize check-rules %f"
 msgstr ""
+"Pology naredba koja se izvršava radi provjere cijele datoteke. Ova naredba "
+"treba sadržavati \"-s lokalize\", zamjenska oznaka %f predstavlja naziv "
+"datoteke. Naprimjer: posieve -s lokalize check-rules %f"
 
 #. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_PologyCommandFile)
 #: src/prefs/prefs_pology.ui:70
 #, kde-format
 msgid "The Pology command to run in order to check a whole file."
-msgstr ""
+msgstr "Naredba Pology za pokretanje kako bi se provjerila cijela datoteka."
 
 #. i18n: ectx: property (whatsThis), widget (QPlainTextEdit, kcfg_PologyCommandFile)
 #: src/prefs/prefs_pology.ui:73
@@ -3598,6 +3427,8 @@ msgstr ""
 msgid ""
 "Please enter here the Pology command to be run in order to check a whole file"
 msgstr ""
+"Molimo unesite ovdje Pology naredbu koja će se pokrenuti kako biste "
+"provjerili cijeli fajl"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_PrefetchTM)
 #: src/prefs/prefs_tm.ui:45
@@ -3640,38 +3471,37 @@ msgstr "Možete mijenjati maksimalni broj sugestija, podrazumijevano je 7."
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/prefs/prefs_tm.ui:97
-#, fuzzy, kde-format
-#| msgid "Maximum number of suggestions:"
+#, kde-format
 msgid "Minimum score (0-100) of suggestions:"
-msgstr "Maksimalni broj prijedloga:"
+msgstr "Minimalni rezultat (0-100) prijedloga:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_SuggScore)
 #: src/prefs/prefs_tm.ui:107
-#, fuzzy, kde-format
-#| msgid "Set the maximum number of suggestions"
+#, kde-format
 msgid "Set the minimum score (0-100) of suggestions"
-msgstr "Postavi maksimalan broj prijedloga"
+msgstr "Postavite minimalni rezultat (0–100) za prijedloge"
 
 #. i18n: ectx: property (whatsThis), widget (QSpinBox, kcfg_SuggScore)
 #: src/prefs/prefs_tm.ui:110
-#, fuzzy, kde-format
-#| msgid "You can change the maximum number of suggestions, default is 7."
+#, kde-format
 msgid ""
 "You can change the minimum score (0-100) required for suggestions, default "
 "is 0."
-msgstr "Možete mijenjati maksimalni broj sugestija, podrazumijevano je 7."
+msgstr ""
+"Možete promijeniti minimalni rezultat (0-100) potreban za prijedloge, zadano "
+"je 0."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoaddTM)
 #: src/prefs/prefs_tm.ui:138
 #, kde-format
 msgid "Update/Add edited entries to translation memory"
-msgstr "Ažurirati/Dodati izmijenjene unose u memoriju prevoda"
+msgstr "Ažuriraj/dodaj izmijenjene unose u memoriju prijevoda"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ScanToTMOnOpen)
 #: src/prefs/prefs_tm.ui:145
 #, kde-format
 msgid "Add opened files to translation memory automatically"
-msgstr "Dodaj otvorene datoteke u memoriju prevoda automatski"
+msgstr "Automatski dodaj otvorene datoteke u memoriju prijevoda"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DeleteFromTMOnMissing)
 #: src/prefs/prefs_tm.ui:152
@@ -3680,6 +3510,8 @@ msgid ""
 "Delete missing files from translation memory on rescan or when right-"
 "clicking on a missing entry"
 msgstr ""
+"Izbriši nedostajuće datoteke iz prevodilačke memorije prilikom ponovnog "
+"skeniranja ili klikom desne tipke miša na nedostajući unos."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/project/prefs_project_advanced.ui:17
@@ -3709,16 +3541,7 @@ msgstr "Oznaka:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_Markup)
 #: src/project/prefs_project_advanced.ui:57
-#, fuzzy, kde-format
-#| msgid ""
-#| "Regular expression of markup. It is used for translation memory matching "
-#| "and for 'Insert tag' feature.\n"
-#| "\n"
-#| "A default value (suitable for XML-based texts) is:\n"
-#| "(<[^>]+>)+|(&[A-Za-z_:][A-Za-z0-9_\\.:-]*;)+\n"
-#| "\n"
-#| "It is only used for gettext PO files, as XLIFF format has its own way of "
-#| "specifying where markup is."
+#, kde-format
 msgid ""
 "Regular expression of markup. It is used for translation memory matching and "
 "for 'Insert tag' feature.\n"
@@ -3729,18 +3552,21 @@ msgid ""
 "It is only used for gettext PO files, as XLIFF format has its own way of "
 "specifying where markup is."
 msgstr ""
-"<html><p>Regularni izraz za obilježavanje. Koristi se za poklapanje u "
-"prevodilačkoj memoriji i mogućnost umetanja oznaka.</p><p>Podrazumijevana "
-"vrednost (pogodna za tekstove XML tipa) glasi: <icode>(&lt;[^>]+>)+|(&amp;[A-"
-"Za-z_:][A-Za-z0-9_\\.:-]*;)+</icode></p><p>Potrebno samo za PO datoteke, "
-"pošto XLIFF navodi položaj obilježavanja na svoj način.</p></html>."
+"Regularni izraz markupa. Koristi se za usklađivanje prevodilačke memorije i "
+"za funkciju 'Insert tag'.\n"
+"\n"
+"Zadana vrijednost (prikladna za tekstove zasnovane na XML-u) je: (<[^>]+>)+|"
+"(&[A-Za-z_:][A-Za-z0-9_\\.:-]*;)+\n"
+"\n"
+"Koristi se samo za gettext PO datoteke, jer XLIFF format ima svoj način "
+"navodeći gdje je markiranje."
 
 #. i18n: ectx: property (text), widget (QLabel, l2)
 #: src/project/prefs_project_advanced.ui:64
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Word wrap:"
-msgstr ""
+msgstr "Prelom riječi:"
 
 #. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_WordWrap)
 #: src/project/prefs_project_advanced.ui:74
@@ -3750,6 +3576,10 @@ msgid ""
 "disable the word wrap. Use -1 when translating for KDE PO Summit. 1 to 3 "
 "doesn't change anything."
 msgstr ""
+"Širina koja se koristi za automatsko prelamanje teksta, slično alatu msgfmt. "
+"Vrijednost „0“ koristi se za isključivanje prelamanja teksta. Koristite "
+"vrijednost -1 prilikom prevođenja za KDE PO Summit. Od 1 do 3 ne mijenja "
+"ništa."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: src/project/prefs_project_advanced.ui:90
@@ -3766,14 +3596,7 @@ msgstr "Direktorij za datoteke šablona:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, potBaseDir)
 #: src/project/prefs_project_advanced.ui:120
-#, fuzzy, kde-format
-#| msgid ""
-#| "Usually your translation project will be a subproject of a project\n"
-#| "for translating same texts into multiple languages.\n"
-#| "\n"
-#| "Set this to path of a folder containing empty translation files\n"
-#| "(i.e. files without translation into any language)\n"
-#| "shared among all subprojects."
+#, kde-format
 msgid ""
 "Usually your translation project will be a subproject of a project for "
 "translating same texts into multiple languages.\n"
@@ -3781,12 +3604,12 @@ msgid ""
 "Set this to path of a folder containing empty translation files (i.e. files "
 "without translation into any language) shared among all subprojects."
 msgstr ""
-"Obično je vaš projekat podprojekat u većem projektu\n"
-"za prevođenje istih tekstova u više jezika.\n"
+"Obično će vaš prevodilački projekat biti potprojekat šireg projekta koji "
+"obuhvata prevođenje istih tekstova na više jezika.\n"
 "\n"
-"Postavite ovo u putanju direktorija koji sadrži prazne datoteke s prevodima\n"
-"(npr. datoteke bez prevoda u bilo koji jezik)\n"
-"dijeljene među svim podprojektima."
+"Postavite ovo na putanju do fascikle koja sadrži prazne datoteke za "
+"prevođenje (tj. datoteke koje ne sadrže prijevod ni na jedan jezik), a koje "
+"su zajedničke za sve potprojekte."
 
 #. i18n: ectx: property (text), widget (QLabel, l4)
 #: src/project/prefs_project_advanced.ui:127
@@ -3797,23 +3620,7 @@ msgstr "Granski direktorij:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, branchDir)
 #: src/project/prefs_project_advanced.ui:153
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "This setting is for Sync Mode.\n"
-#| "\n"
-#| "Sync Mode may be used to make changes to translation\n"
-#| "for two branches simultaneously.\n"
-#| "\n"
-#| "Set this to path that corresponds to root folder of the branch project,\n"
-#| "and Secondary Sync view will automatically open files from branch.\n"
-#| "Then, each time you make changes in files of your main branch,\n"
-#| "they will automatically be replicated to the branch\n"
-#| "(of course, if it contains the same English string).\n"
-#| "\n"
-#| "See documentation for more details."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3831,49 +3638,28 @@ msgid ""
 "\n"
 "See documentation for more details."
 msgstr ""
-"Ova postavka je za Sinhronizacijski režim.\n"
+"Ova postavka služi za režim sinhronizacije.\n"
 "\n"
-"Sinhronizacijski režim se može koristiti za prevođenje\n"
-"dvije grane istovremeno.\n"
-"\n"
-"Postavite ovu putanju da odgovara korijenskom direktoriju granskog "
-"projekta,\n"
-"i Sekundarni Sinhronizacijski pregled će automatski otvoriti datoteke iz "
+"Režim sinhronizacije omogućava istovremeno mijenjanje prijevoda u dvije "
 "grane.\n"
-"Potom, svaki put kad izmijenite datoteke vaše glavne grane,\n"
-"one će automatski biti replicirani u granu\n"
-"(naravno, ako sadrži isti engleski string).\n"
 "\n"
-"Pogledajte u dokumentaciju za više detalja."
+"Unesite putanju do osnovne fascikle projekta u drugoj grani i prikaz "
+"„Sekundarna sinhronizacija“ automatski će otvoriti datoteke iz te grane. "
+"Svaki put kada izmijenite datoteke u glavnoj grani, izmjene će se automatski "
+"prenijeti u drugu granu (ako ona sadrži istu englesku poruku).\n"
+"\n"
+"Za više pojedinosti pogledajte dokumentaciju."
 
 #. i18n: ectx: property (text), widget (QLabel, l5)
 #: src/project/prefs_project_advanced.ui:160
-#, fuzzy, kde-format
-#| msgctxt "@label:textbox"
-#| msgid "Template files folder:"
+#, kde-format
 msgctxt "@label:textbox"
 msgid "Branch template files folder:"
-msgstr "Direktorij za datoteke šablona:"
+msgstr "Fascikla s datotekama šablona za granu:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, potBranchDir)
 #: src/project/prefs_project_advanced.ui:184
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "This setting is for Sync Mode.\n"
-#| "\n"
-#| "Sync Mode may be used to make changes to translation\n"
-#| "for two branches simultaneously.\n"
-#| "\n"
-#| "Set this to path that corresponds to root folder of the branch project,\n"
-#| "and Secondary Sync view will automatically open files from branch.\n"
-#| "Then, each time you make changes in files of your main branch,\n"
-#| "they will automatically be replicated to the branch\n"
-#| "(of course, if it contains the same English string).\n"
-#| "\n"
-#| "See documentation for more details."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3887,20 +3673,14 @@ msgid ""
 "templates folder, and Secondary Sync view will automatically create files "
 "from branch."
 msgstr ""
-"Ova postavka je za Sinhronizacijski režim.\n"
+"Ova postavka služi za režim sinhronizacije.\n"
 "\n"
-"Sinhronizacijski režim se može koristiti za prevođenje\n"
-"dvije grane istovremeno.\n"
-"\n"
-"Postavite ovu putanju da odgovara korijenskom direktoriju granskog "
-"projekta,\n"
-"i Sekundarni Sinhronizacijski pregled će automatski otvoriti datoteke iz "
+"Režim sinhronizacije omogućava istovremeno mijenjanje prijevoda u dvije "
 "grane.\n"
-"Potom, svaki put kad izmijenite datoteke vaše glavne grane,\n"
-"one će automatski biti replicirani u granu\n"
-"(naravno, ako sadrži isti engleski string).\n"
 "\n"
-"Pogledajte u dokumentaciju za više detalja."
+"Unesite putanju do osnovne fascikle sa šablonima projekta u drugoj grani i "
+"prikaz „Sekundarna sinhronizacija“ automatski će kreirati datoteke iz te "
+"grane."
 
 #. i18n: ectx: property (text), widget (QLabel, l6)
 #: src/project/prefs_project_advanced.ui:191
@@ -3911,23 +3691,7 @@ msgstr "Direktorij sa alternativnim prevodima:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, altDir)
 #: src/project/prefs_project_advanced.ui:217
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "Set this to path of a folder with structure similar to Root Folder.\n"
-#| "\n"
-#| "On each translation file open, a corresponding file in Alternate "
-#| "translations directory will be looked up and,\n"
-#| "if it is found, it will be used for Alternate Translations view.\n"
-#| "\n"
-#| "You will likely want to use translations of another target language (i.e. "
-#| "another subproject), which is close to yours.\n"
-#| "Also, you can use other subproject's translations either immediately, or "
-#| "have them pretranslated to your language by machine.\n"
-#| "\n"
-#| "See documentation for more details."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3945,14 +3709,18 @@ msgid ""
 "\n"
 "See documentation for more details."
 msgstr ""
-"<html><p>Postavite ovo na putanju direktorija s strukturom sličnom "
-"korjenskom direktoriju.</p><p>Pri svakom otvaranju datoteke prijevoda, biće "
-"potražena odgovarajuća datoteka u direktoriju alternativnih prevoda, i, ako "
-"bude pronađena, upotrebljen u prikazu alternativnih prevoda.</p><p>Ovo je "
-"zgodno kada možete da se poslužite prijevodima na drugi ciljni jezik (npr. "
-"iz drugog potprojekta), jer je blizak vašem. Prevode iz drugog potprojekta "
-"takođe možete upotrebiti bilo odmah, bilo po mašinskom prevođenju na vaš "
-"jezik.</p><p>Više detalja potražite u dokumentaciji.</p></html>."
+"Unesite putanju do fascikle čija je struktura slična strukturi osnovne "
+"fascikle projekta.\n"
+"\n"
+"Pri svakom otvaranju datoteke prijevoda Lokalize će potražiti odgovarajuću "
+"datoteku u fascikli alternativnih prijevoda. Ako je pronađe, koristit će je "
+"u prikazu „Alternativni prijevodi“.\n"
+"\n"
+"Vjerovatno ćete htjeti koristiti prijevode na drugom ciljnom jeziku koji je "
+"blizak vašem, iz drugog potprojekta. Prijevode iz tog potprojekta možete "
+"koristiti odmah ili ih prethodno mašinski prevesti na svoj jezik.\n"
+"\n"
+"Za više pojedinosti pogledajte dokumentaciju."
 
 #. i18n: ectx: property (text), widget (QLabel, l0)
 #: src/project/prefs_project_local.ui:21
@@ -3994,25 +3762,17 @@ msgstr "Odredišni jezik:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_ProjectID)
 #: src/project/prefs_projectmain.ui:43
-#, fuzzy, kde-format
-#| msgid ""
-#| "Project ID is used to differentiate translation memories of absolutely "
-#| "different projects and languages.\n"
-#| "\n"
-#| "For example, if you have several projects for translating KDE "
-#| "applications\n"
-#| "(e.g. they are in different repositories), use same ID for all of them."
+#, kde-format
 msgid ""
 "Project ID is used to differentiate translation memories of absolutely "
 "different projects and languages. For example, if you have several projects "
 "for translating KDE applications (e.g. they are in different repositories), "
 "use same ID for all of them."
 msgstr ""
-"ID projekta se koristi da se razlikuju memorije prevoda za različite "
-"projekte ili jezike\n"
-"\n"
-"Na primjer, ako imate više projekata za prevođenje KDE aplikacija\n"
-"(npr. ako su u različitim repozitorijima), koristite isti ID za sve."
+"ID projekta koristi se za razlikovanje prevodilačkih memorija potpuno "
+"različitih projekata i jezika. Naprimjer, ako imate nekoliko projekata za "
+"prevođenje KDE aplikacija (npr. nalaze se u različitim repozitorijima), "
+"koristite isti ID za sve njih."
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, LangCode)
 #: src/project/prefs_projectmain.ui:56
@@ -4036,18 +3796,13 @@ msgstr "ID:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, poBaseDir)
 #: src/project/prefs_projectmain.ui:114
-#, fuzzy, kde-format
-#| msgid ""
-#| "This is main setting. Set this to path of a folder with translation "
-#| "files\n"
-#| "for your project (or a subproject for your target language)."
+#, kde-format
 msgid ""
 "This is main setting. Set this to path of a folder with translation files "
 "for your project (or a subproject for your target language)."
 msgstr ""
-"Ovo je glavna postavka. Postavite ovu lokaciju direktorija sa datotekama "
-"prevoda\n"
-"za Vaš projekat (ili podprojekt za Vaš odredišni jezik)."
+"Ovo je glavna postavka. Postavite je na putanju do fascikle s datotekama "
+"prijevoda za vaš projekat (ili potprojekat za ciljni jezik)."
 
 #. i18n: ectx: property (text), widget (QLabel, l1)
 #: src/project/prefs_projectmain.ui:137
@@ -4060,14 +3815,13 @@ msgstr "Root direktorij:"
 #: src/project/prefs_projectmain.ui:151
 #, kde-format
 msgid "Automatic"
-msgstr ""
+msgstr "Automatski"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_LanguageSource)
 #: src/project/prefs_projectmain.ui:156
-#, fuzzy, kde-format
-#| msgid "Location:"
+#, kde-format
 msgid "Application"
-msgstr "Lokacija:"
+msgstr "Aplikacija"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_LanguageSource)
 #: src/project/prefs_projectmain.ui:161
@@ -4077,28 +3831,25 @@ msgstr "Projekat"
 
 #. i18n: ectx: property (text), widget (QLabel, l5)
 #: src/project/prefs_projectmain.ui:176
-#, fuzzy, kde-format
-#| msgid "Language"
+#, kde-format
 msgid "Language-Team:"
-msgstr "Jezik"
+msgstr "Jezički tim:"
 
 #: src/project/project.cpp:371
 #, kde-format
 msgid "Scanning folders with source files"
-msgstr ""
+msgstr "Skeniranje mapa sa izvornim datotekama"
 
 #: src/project/project.cpp:371
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu Edit term"
-#| msgid "Edit"
+#, kde-format
 msgid "Editor"
-msgstr "Izmijeni"
+msgstr "Uređivač"
 
 #: src/project/project.cpp:411
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "project folder name. %2 is targetLangCode"
 msgid "%1 %2 Translation"
-msgstr "Prevod"
+msgstr "%1 %2 prijevod"
 
 #. i18n: ectx: label, entry (LangCode), group (General)
 #: src/project/projectbase.kcfg:17
@@ -4110,21 +3861,19 @@ msgstr "Jezik"
 #: src/project/projectbase.kcfg:31
 #, kde-format
 msgid "User Language Team in Lokalize settings"
-msgstr ""
+msgstr "Korisnikov jezički tim u postavkama programa Lokalize-a."
 
 #. i18n: ectx: label, entry (OverrideLangTeam), group (General)
 #: src/project/projectbase.kcfg:37
 #, kde-format
 msgid "Override Lokalize Language Team"
-msgstr ""
+msgstr "Nadjačaj Lokalize-ov jezički tim"
 
 #. i18n: ectx: label, entry (ProjLangTeam), group (General)
 #: src/project/projectbase.kcfg:43
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Target language"
+#, kde-format
 msgid "Project Language Team"
-msgstr "Odredišni jezik"
+msgstr "Projektni jezički tim"
 
 #. i18n: ectx: label, entry (PoBaseDir), group (General)
 #: src/project/projectbase.kcfg:58
@@ -4156,7 +3905,7 @@ msgctxt ""
 "@title:column Graphical representation of Translated/Fuzzy/Untranslated "
 "counts"
 msgid "Graph"
-msgstr "Graf"
+msgstr "Grafikon"
 
 #: src/project/projectmodel.cpp:471
 #, kde-format
@@ -4171,9 +3920,7 @@ msgid "Translated"
 msgstr "Prevedeno"
 
 #: src/project/projectmodel.cpp:475
-#, fuzzy, kde-format
-#| msgctxt "@title:column Number of entries"
-#| msgid "Not ready"
+#, kde-format
 msgctxt "@title:column Number of entries"
 msgid "Not Ready"
 msgstr "Nije spremno"
@@ -4188,19 +3935,19 @@ msgstr "Neprevedeno"
 #, kde-format
 msgctxt "@title:column Number of fuzzy or untranslated entries"
 msgid "Incomplete"
-msgstr ""
+msgstr "Nepotpuno"
 
 #: src/project/projectmodel.cpp:481
 #, kde-format
 msgctxt "@title:column"
 msgid "Last Translation"
-msgstr "Poslijednji prevod"
+msgstr "Posljednji prijevod"
 
 #: src/project/projectmodel.cpp:483
 #, kde-format
 msgctxt "@title:column"
 msgid "Comment"
-msgstr ""
+msgstr "Komentar"
 
 #: src/project/projectmodel.cpp:485
 #, kde-format
@@ -4215,78 +3962,64 @@ msgid "Last Translator"
 msgstr "Posljednji prevodilac"
 
 #: src/project/projecttab.cpp:53
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Project Overview"
+#, kde-format
 msgctxt "@title:tab"
 msgid "Project Overview"
 msgstr "Pregled projekta"
 
 #: src/project/projecttab.cpp:123
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Previous template only"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Previous Template Only"
 msgstr "Samo prethodni šablon"
 
 #: src/project/projecttab.cpp:129
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Next template only"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Next Template Only"
-msgstr "Samo slijedeći šablon"
+msgstr "Samo sljedeći šablon"
 
 #: src/project/projecttab.cpp:134
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Previous translation only"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Previous Translation Only"
-msgstr "Samo prethodni prevod"
+msgstr "Samo prethodni prijevod"
 
 #: src/project/projecttab.cpp:137
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Next translation only"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Next Translation Only"
-msgstr "Samo slijedeći prevod"
+msgstr "Samo slijedeći prijevod"
 
 #: src/project/projecttab.cpp:141
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Hide Completed Items"
-msgstr ""
+msgstr "Sakrij završene stavke"
 
 #: src/project/projecttab.cpp:142
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide fully translated files and folders"
-msgstr ""
+msgstr "Sakrij potpuno prevedene datoteke i fascikle."
 
 #: src/project/projecttab.cpp:150
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Next untranslated"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Expand Untranslated Folders"
-msgstr "Sljedeći neprevedeni"
+msgstr "Proširi neprevedene fascikle"
 
 #: src/project/projecttab.cpp:151
-#, fuzzy, kde-format
-#| msgid "Prefetch for the next untranslated"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Open the directory tree to untranslated files"
-msgstr "Predohvat za sledeću neprevedenu"
+msgstr "Otvori stablo fascikle do neprevedenih datoteka"
 
 #: src/project/projecttab.cpp:193
-#, fuzzy, kde-format
-#| msgid "Select file:"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Open selected files"
-msgstr "Odabir datoteke:"
+msgstr "Otvori odabrane datoteke"
 
 #: src/project/projecttab.cpp:196
 #, kde-format
@@ -4307,18 +4040,16 @@ msgid "Search in files"
 msgstr "Traži u datotekama"
 
 #: src/project/projecttab.cpp:202
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Add a note"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Add a comment"
-msgstr "Dodati bilješku"
+msgstr "Dodaj komentar"
 
 #: src/project/projecttab.cpp:204
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Launch Pology on files"
-msgstr ""
+msgstr "Pokreni Pology nad datotekama"
 
 #: src/project/projecttab.cpp:207
 #, kde-format
@@ -4329,25 +4060,25 @@ msgstr "Traži u datotekama (uključi predloške)"
 #: src/project/projecttab.cpp:234
 #, kde-format
 msgid "Project file comment"
-msgstr ""
+msgstr "Komentar datoteke projekta"
 
 #: src/project/projecttab.cpp:234
 #, kde-format
 msgid "Input a comment for this project file:"
-msgstr ""
+msgstr "Unesite komentar za ovaj projektni fajl:"
 
 #: src/project/projecttab.cpp:300
 #, kde-format
 msgid "The Pology check has succeeded"
-msgstr ""
+msgstr "Provjera Pology-a je uspješno završena"
 
 #: src/project/projecttab.cpp:319
 #, kde-format
 msgid "You are about to open %1 file"
 msgid_plural "You are about to open %1 files"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Sada ćete otvoriti %1 datoteku"
+msgstr[1] "Sada ćete otvoriti %1 datoteke"
+msgstr[2] "Sada ćete otvoriti %1 datoteka"
 
 #: src/project/projecttab.cpp:320
 #, kde-format
@@ -4355,20 +4086,21 @@ msgid ""
 "Opening a large number of files at the same time can make Lokalize "
 "unresponsive."
 msgstr ""
+"Otvaranje velikog broja datoteka istovremeno može dovesti do toga da "
+"Lokalize prestane reagovati."
 
 #: src/project/projecttab.cpp:321
 #, kde-format
 msgid "Are you sure you want to open this many files?"
-msgstr ""
+msgstr "Jeste li sigurni da želite otvoriti ovoliko datoteka?"
 
 #: src/project/projecttab.cpp:322
-#, fuzzy, kde-format
-#| msgid "Open file"
+#, kde-format
 msgid "&Open %1 File"
 msgid_plural "&Open %1 Files"
-msgstr[0] "Otvori datoteku"
-msgstr[1] "Otvori datoteku"
-msgstr[2] "Otvori datoteku"
+msgstr[0] "&Otvori %1 datoteku"
+msgstr[1] "&Otvori %1 datoteke"
+msgstr[2] "&Otvori %1 datoteka"
 
 #: src/statusbar.cpp:53
 #, kde-format
@@ -4514,7 +4246,7 @@ msgstr "Akcelerator:"
 #: src/tm/managedatabases.ui:19
 #, kde-format
 msgid "Create"
-msgstr "Napravi"
+msgstr "Kreiraj"
 
 #. i18n: ectx: property (text), widget (QPushButton, addData)
 #: src/tm/managedatabases.ui:26
@@ -4524,15 +4256,13 @@ msgstr "Dodaj podatke"
 
 #. i18n: ectx: property (text), widget (QPushButton, importTMX)
 #: src/tm/managedatabases.ui:33
-#, fuzzy, kde-format
-#| msgid "Add Data from TMX"
+#, kde-format
 msgid "Add Data from TMX…"
-msgstr "Dodaj podatke iz TMX"
+msgstr "Dodaj podatke iz TMX..."
 
 #. i18n: ectx: property (text), widget (QPushButton, exportTMX)
 #: src/tm/managedatabases.ui:40
-#, fuzzy, kde-format
-#| msgid "Export to TMX"
+#, kde-format
 msgid "Export to TMX…"
 msgstr "Izvoz u TMX"
 
@@ -4540,13 +4270,13 @@ msgstr "Izvoz u TMX"
 #, kde-format
 msgctxt "@title:column Translator's false friend"
 msgid "False Friend"
-msgstr "Lažni prijatelj"
+msgstr "Lažni prijatelj (parnjak)"
 
 #: src/tm/qaview.cpp:21
 #, kde-format
 msgctxt "@title:window"
 msgid "Quality Assurance"
-msgstr "Osiguranje Kvaliteta"
+msgstr "Osiguranje kvaliteta"
 
 #: src/tm/qaview.cpp:35
 #, kde-format
@@ -4562,26 +4292,21 @@ msgstr "Ukloni"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/tm/queryoptions.ui:32
-#, fuzzy, kde-format
-#| msgid "Translation Memory"
+#, kde-format
 msgid "Translation Memory:"
 msgstr "Prevodilačka memorija"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, querySource)
 #: src/tm/queryoptions.ui:70
-#, fuzzy, kde-format
-#| msgid ""
-#| "Search expression for source language part.\n"
-#| "Press Enter to start the search.\n"
-#| "Press Ctrl+L to go to this control."
+#, kde-format
 msgid ""
 "Search expression for source language part.\n"
 "Press Enter to start the search.\n"
 "Press Ctrl+L to go to this control."
 msgstr ""
-"Traži izraz za dio sa izvornim jezikom.\n"
-"Pritisnite Enter za početak pretrage. Pritisnite Ctl+L da idete na tu "
-"kontrolu."
+"Izraz za pretraživanje dijela na izvornom jeziku.\n"
+"Pritisnite Enter za pokretanje pretrage.\n"
+"Pritisnite Ctrl+L za prelazak na ovu kontrolu."
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, invertTarget)
 #. i18n: ectx: property (toolTip), widget (QCheckBox, invertSource)
@@ -4592,10 +4317,9 @@ msgstr "Prikaži rezultate koji se ne poklapaju sa izrazom u pretrazi"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/tm/queryoptions.ui:139
-#, fuzzy, kde-format
-#| msgid "File mask:"
+#, kde-format
 msgid "File Mask:"
-msgstr "Datotečna maska:"
+msgstr "Maska datoteka:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, filemask)
 #: src/tm/queryoptions.ui:155
@@ -4606,8 +4330,7 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label_s)
 #: src/tm/queryoptions.ui:162
-#, fuzzy, kde-format
-#| msgid "Query syntax:"
+#, kde-format
 msgid "Query Syntax:"
 msgstr "Sintaksa upita:"
 
@@ -4623,10 +4346,9 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QPushButton, doUpdateTM)
 #: src/tm/queryoptions.ui:200
-#, fuzzy, kde-format
-#| msgid "&Rescan project files"
+#, kde-format
 msgid "&Rescan Project"
-msgstr "&Ponovo skeniraj projektne datoteke"
+msgstr "&Ponovo skeniraj projekat"
 
 #: src/tm/tmmanager.cpp:34
 #, kde-format
@@ -4644,7 +4366,7 @@ msgstr "Izaberi koji će se direktorij skenirati"
 #, kde-format
 msgctxt "@title:window"
 msgid "New Translation Memory"
-msgstr "Nova memorija prevoda"
+msgstr "Nova memorija prijevoda"
 
 #: src/tm/tmmanager.cpp:77
 #, kde-format
@@ -4661,7 +4383,7 @@ msgstr "Izaberite koju TMX datoteku treba unijeti u odabranu bazu podataka"
 #: src/tm/tmmanager.cpp:214 src/tm/tmmanager.cpp:235
 #, kde-format
 msgid "TMX files (*.tmx *.xml)"
-msgstr ""
+msgstr "TMX datoteke (*.tmx *.xml)"
 
 #: src/tm/tmmanager.cpp:233
 #, kde-format
@@ -4680,18 +4402,16 @@ msgid "TM"
 msgstr "TM"
 
 #: src/tm/tmtab.cpp:80
-#, fuzzy, kde-format
-#| msgid "Source:"
+#, kde-format
 msgctxt "@title:column Original text"
 msgid "Source: %1"
-msgstr "Izvor:"
+msgstr "Izvor: %1"
 
 #: src/tm/tmtab.cpp:85
-#, fuzzy, kde-format
-#| msgid "Target:"
+#, kde-format
 msgctxt "@title:column Text in target language"
 msgid "Target: %1"
-msgstr "Odredište:"
+msgstr "Cilj: %1"
 
 #: src/tm/tmtab.cpp:364
 #, kde-format
@@ -4724,25 +4444,26 @@ msgid ""
 "Rescanning files is only possible while a project is open. Please open a "
 "project and try again."
 msgstr ""
+"Ponovno skeniranje datoteka moguće je samo dok je projekat otvoren. Otvorite "
+"projekat i pokušajte ponovo."
 
 #: src/tm/tmtab.cpp:517
-#, fuzzy, kde-format
-#| msgid "&Rescan project files"
+#, kde-format
 msgid "Rescan not possible"
-msgstr "&Ponovo skeniraj projektne datoteke"
+msgstr "Ponovno skeniranje nije moguće"
 
 #: src/tm/tmtab.cpp:616 src/tm/tmview.cpp:621
 #, kde-format
 msgctxt "@info"
 msgid ""
 "The file %1 does not exist, it has been removed from the translation memory."
-msgstr ""
+msgstr "Datoteka %1 ne postoji i uklonjena je iz prevodilačke memorije."
 
 #: src/tm/tmview.cpp:185 src/tm/tmview.cpp:190
 #, kde-format
 msgctxt "@title:window"
 msgid "Translation Memory"
-msgstr "Memorija prevoda"
+msgstr "Memorija prijevoda"
 
 #: src/tm/tmview.cpp:225
 #, kde-format
@@ -4780,17 +4501,15 @@ msgctxt ""
 "A perfect match between a Translation Memory source string and the source "
 "string being translated."
 msgid "100% (perfect match)"
-msgstr ""
+msgstr "100 % (potpuno podudaranje)"
 
 #: src/tm/tmview.cpp:500
-#, fuzzy, kde-format
-#| msgctxt "percentages in statusbar"
-#| msgid " (%1%)"
+#, kde-format
 msgctxt ""
 "The similarity between a Translation Memory source string and the source "
 "string being translated, %1 is 0 to 99 (percent)."
 msgid "%1%"
-msgstr " (%1%)"
+msgstr "%1%"
 
 #: src/tm/tmview.cpp:506
 #, kde-format
@@ -4799,9 +4518,9 @@ msgctxt ""
 "the number."
 msgid "Occurred %1 time"
 msgid_plural "Occurred %1 times"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "Dogodilo se %1 put"
+msgstr[1] "Dogodilo se %1 puta"
+msgstr[2] "Dogodilo se %1 puta"
 
 #: src/tm/tmview.cpp:516
 #, kde-format
@@ -4809,7 +4528,7 @@ msgctxt ""
 "Percentage match (%1), number of occurrences (%2), and keyboard shortcut "
 "(%3). Bullet point is a separator between the data and can be translated."
 msgid "%1 • %2 • %3"
-msgstr ""
+msgstr "%1 • %2 • %3"
 
 #: src/tm/tmview.cpp:524
 #, kde-format
@@ -4817,7 +4536,7 @@ msgctxt ""
 "Percentage match (%1) and number of occurrences (%2). Bullet point is a "
 "separator between the data and can be translated."
 msgid "%1 • %2"
-msgstr ""
+msgstr "%1 • %2"
 
 #: src/tm/tmview.cpp:576
 #, kde-format
@@ -4832,36 +4551,28 @@ msgid "File: %1<br />Addition date: %2"
 msgstr "Datoteka: %1<br/>Datum dodavanja: %2"
 
 #: src/tm/tmview.cpp:580
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip on TM entry continues"
-#| msgid "<br />Last change date: %1"
+#, kde-format
 msgctxt "@info:tooltip on translation memory entry continues"
 msgid "<br />Last change date: %1"
-msgstr "<br />Datum zadnje izmjene: %1"
+msgstr "<br />Datum posljednje izmjene: %1"
 
 #: src/tm/tmview.cpp:582
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip on TM entry continues"
-#| msgid "<br />Last change author: %1"
+#, kde-format
 msgctxt "@info:tooltip on translation memory entry continues"
 msgid "<br />Last change author: %1"
-msgstr "<br />Autor zadnje izmjene: %1"
+msgstr "<br />Autor posljednje izmjene: %1"
 
 #: src/tm/tmview.cpp:583
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Translation memory"
+#, kde-format
 msgctxt "@info:tooltip on translation memory entry continues"
 msgid "<br />Translation memory: %1"
-msgstr "Prevodilačka memorija"
+msgstr "<br />Prevodilačka memorija: %1"
 
 #: src/tm/tmview.cpp:585
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip on TM entry continues"
-#| msgid "<br />Is not present in the file anymore"
+#, kde-format
 msgctxt "@info:tooltip on translation memory entry continues"
 msgid "<br />Is not present in the file anymore"
-msgstr "<br />Više nije u datoteci."
+msgstr "<br />Više nije prisutno u datoteci"
 
 #: src/tm/tmview.cpp:600
 #, kde-format
@@ -4891,31 +4602,25 @@ msgid "Open file containing this entry"
 msgstr "Otvori datoteku koja sadrži ovaj unos"
 
 #: src/tm/tmview.cpp:661
-#, fuzzy, kde-format
-#| msgid "Adding files to Lokalize translation memory"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove this missing file from the translation memory"
-msgstr "Dodavanje datoteka u Lokalize memoriju prevoda"
+msgstr "Ovu datoteku koja nedostaje ukloni iz prevodilačke memorije"
 
 #: src/tm/tmview.cpp:675
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html>Do you really want to remove this entry:<br/><i>%1</i><br/>from "
-#| "translation memory %2?</html>"
+#, kde-format
 msgid ""
 "<html>Do you really want to remove this missing file:<br/><i>%1</i><br/>from "
 "translation memory %2?</html>"
 msgstr ""
-"<html>Da li želite izbrisati ovaj unos:<br/><i>%1</i><br/>iz memorije "
-"prevoda %2?</html>"
+"<html>Želite li zaista ukloniti ovu datoteku koja nedostaje:<br/><i>%1</"
+"i><br/>iz prevodilačke memorije %2?</html>"
 
 #: src/tm/tmview.cpp:679
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Translation Memory Entry Removal"
+#, kde-format
 msgctxt "@title:window"
 msgid "Translation Memory Missing File Removal"
-msgstr "Brisanje unosa iz memorije prevoda"
+msgstr "Uklanjanje nedostajuće datoteke iz prevodilačke memorije"
 
 #: src/tm/tmview.cpp:962
 #, kde-format
@@ -4931,20 +4636,7 @@ msgstr "Zahvati tekst grafičke kontrole"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/tools/widgettextcaptureconfig.ui:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html>\n"
-#| "<p align=\"justify\">To facilitate KDE translation, Lokalize can capture "
-#| "text from applications' user interfaces and search for translation files "
-#| "containing the text.</p>\n"
-#| "<p align=\"justify\">When enabled, the capture can be initiated by middle "
-#| "mouse clicking on any non-editable GUI element (widget). After that, "
-#| "switch to the Lokalize window and choose the entry with this text. Even "
-#| "if several files contain the same string, the right one will be chosen in "
-#| "most cases.</p>\n"
-#| "<p align=\"justify\">Remember that you need to have an up-to-date actual "
-#| "translation memory with all translation files indexed for this feature to "
-#| "work.</p></html>"
+#, kde-format
 msgid ""
 "<html>\n"
 "<p align=\"justify\">To facilitate KDE translation, Lokalize can capture "
@@ -4960,46 +4652,49 @@ msgid ""
 "work.</p></html>"
 msgstr ""
 "<html>\n"
-"<p align=\"justify\">Da bi se olakšalo prevođenje, Lokalize može uhvatiti "
-"tekst iz aplikacijskih korisničkih okruženja i tražiti datoteke prevoda koje "
-"sadrže tekst.</p>\n"
-"<p align=\"justify\">Ako je omogućeno, hvatanje teksta se može pokrenuti "
-"srednjim klikom miša na bilo koji ne-izmjenljivi element GUI-a (widget). "
-"Potom, prebacite na Lokalize prozor i izaberite unos sa ovim tekstom.  Čak "
-"iako više datoteka sadrži isti string, pravi će se izabrati u većini "
-"slučajeva.</p>\n"
-"<p align=\"justify\">Upamtite da morate imati ažuriran prevod sa svim "
-"prevodskim datotekama indeksiranim da bi ova mogućnost radila.</p></html>"
+"<p align=\"justify\">Radi lakšeg prevođenja KDE-a, Lokalize može preuzimati "
+"tekst iz korisničkih interfejsa aplikacija i tražiti datoteke prijevoda koje "
+"sadrže taj tekst.</p>\n"
+"<p align=\"justify\">Kada je ova opcija omogućena, preuzimanje teksta može "
+"se pokrenuti klikom srednjom tipkom miša na bilo koji element grafičkog "
+"korisničkog interfejsa (widget) koji se ne može uređivati. Nakon toga "
+"pređite na prozor programa Lokalize i odaberite unos koji sadrži taj tekst."
+"Čak i ako se isti niz znakova nalazi u više datoteka, u većini slučajevabit "
+"će odabrana odgovarajuća datoteka.</p>\n"
+"<p align=\"justify\">Imajte na umu da je za funkcionisanje ove mogućnosti "
+"potrebno imati ažuriranu prevodilačku memoriju s indeksiranim svim "
+"datotekama prijevoda.</p></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/tools/widgettextcaptureconfig.ui:42
 #, kde-format
 msgid "Middle Mouse Button Click Reaction"
-msgstr "Reakcija klika srednjom tipkom miša"
+msgstr "Reakcija na klik srednjom tipkom miša"
 
 #. i18n: ectx: property (text), widget (QRadioButton, none)
 #: src/tools/widgettextcaptureconfig.ui:48
 #, kde-format
 msgid "None"
-msgstr "Nijedan"
+msgstr "Ništa"
 
 #. i18n: ectx: property (text), widget (QRadioButton, search)
 #: src/tools/widgettextcaptureconfig.ui:58
 #, kde-format
 msgid "Search GUI element text in translation memory"
-msgstr "Traži GUI element tekst u prevodilačkoj memoriji"
+msgstr ""
+"Traži tekst elementa grafičkog interfejsa (GUI-a) u prevodilačkoj memoriji"
 
 #. i18n: ectx: property (text), widget (QRadioButton, clipboard)
 #: src/tools/widgettextcaptureconfig.ui:65
 #, kde-format
 msgid "Copy GUI element text to clipboard"
-msgstr "Kopriraj GUI element u clipboard"
+msgstr "Kopiraj tekst elementa grafičkog interfejsa (GUI-a) u međuspremnik."
 
 #: src/xlifftextedit.cpp:876
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Lookup selected text in translation memory"
-msgstr "Traži GUI element tekst u prevodilačkoj memoriji"
+msgstr "Potraži odabrani tekst u memoriji prijevoda"
 
 #: src/xlifftextedit.cpp:956
 #, kde-format
@@ -5010,445 +4705,15 @@ msgstr "Zamijeni tekst"
 #: src/xlifftextedit.cpp:995
 #, kde-format
 msgid "no spellcheck available"
-msgstr "nema dostupne provjere pravopisa"
+msgstr "provjera pravopisa nije dostupna"
 
 #: src/xlifftextedit.cpp:1011
 #, kde-format
 msgid "An error was reported: %1"
-msgstr ""
+msgstr "Prijavljena je greška: %1"
 
 #: src/xlifftextedit.cpp:1171
 #, kde-format
 msgctxt "@item Undo action item"
 msgid "Copy source to target"
-msgstr "Kopiraj izvor u odredište"
-
-#~ msgid ""
-#~ "Note: one glossary entry corresponds exactly to one term, not word/word "
-#~ "sequence.\n"
-#~ "\n"
-#~ "That is, there may be several entries with the same word/word sequence "
-#~ "expressing different meanings."
-#~ msgstr ""
-#~ "Napomena: Jedan unos u riječniku odgovara tačno jednom pojmu, ne riječi/"
-#~ "sekvenci riječi.\n"
-#~ "Može postojati više unosa sa istom riječi/sekvencom riječi sa različitim "
-#~ "značenjem."
-
-#~ msgctxt "@action:button reloads glossary from disk"
-#~ msgid "Restore from disk"
-#~ msgstr "Obnovi s diska"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "Reload glossary from disk, discarding any changes"
-#~ msgstr "Ponovo učitaj pojmovnik sa diska, zanemarujući ikakve izmjene"
-
-#~ msgctxt "@info"
-#~ msgid ""
-#~ "The glossary contains unsaved changes.\n"
-#~ "Do you want to save your changes or discard them?"
-#~ msgstr ""
-#~ "Pojmovnik sadrži nespremljene izmjene.\n"
-#~ "Da li ih želite spremiti ili zanemariti?"
-
-#~ msgid "&Scripts"
-#~ msgstr "&Skripte"
-
-#~ msgid "+"
-#~ msgstr "+"
-
-#~ msgid "-"
-#~ msgstr "–"
-
-#, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "Open project"
-#~ msgctxt "@action:inmenu"
-#~ msgid "Open Project"
-#~ msgstr "Otvori projekat"
-
-#, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "Open project"
-#~ msgctxt "@action"
-#~ msgid "Open Project"
-#~ msgstr "Otvori projekat"
-
-#~ msgid "Quick search..."
-#~ msgstr "Brzo traženje..."
-
-#, fuzzy
-#~ msgctxt "@action:inmenu"
-#~ msgid "Insert TM suggestion #%1"
-#~ msgstr "Umetni TM prijedlog # %1"
-
-#, fuzzy
-#~ msgctxt "@action:inmenu"
-#~ msgid "Remove TM suggestion #%1"
-#~ msgstr "Umetni TM prijedlog # %1"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Word count"
-#~ msgstr "Brojanje riječi"
-
-#~ msgctxt "@title:window"
-#~ msgid "Mass replace"
-#~ msgstr "Masovna zamjena"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Open project"
-#~ msgstr "Otvori projekat"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Project overview"
-#~ msgstr "Pregled projekta"
-
-#, fuzzy
-#~ msgctxt "@action:inmenu"
-#~ msgid "Open project..."
-#~ msgstr "Otvori projekat"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Find next in files"
-#~ msgstr "Nađi naredno u datotekama"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Widget text capture"
-#~ msgstr "Zahvati tekst grafičke kontrole"
-
-#~ msgctxt "link to edit note"
-#~ msgid "edit..."
-#~ msgstr "izmijeni..."
-
-#~ msgctxt "link to add a note"
-#~ msgid "Add..."
-#~ msgstr "Dodaj..."
-
-#~ msgctxt "link to add a note"
-#~ msgid "Add a note..."
-#~ msgstr "Dodaj kao bilješku..."
-
-#~ msgid "TM:"
-#~ msgstr "TM:"
-
-#~ msgctxt "@info:tooltip on TM entry continues"
-#~ msgid "<br />TM: %1"
-#~ msgstr "<br />TM: %1"
-
-#~ msgctxt "@info:status message entry"
-#~ msgid "Current: %1"
-#~ msgstr "Trenutno: %1"
-
-#, fuzzy
-#~| msgctxt "percentages in statusbar"
-#~| msgid " (%1%)"
-#~ msgctxt ""
-#~ "Loading bar percentage indicator %p will be replaced by the actual "
-#~ "percentage number, so make sure you include it in your translation"
-#~ msgid "%p%"
-#~ msgstr " (%1%)"
-
-#~ msgctxt "@info:status message entries"
-#~ msgid "Total: %1 (%2)"
-#~ msgstr "Total: %1 (%2)"
-
-#~ msgid "Tools"
-#~ msgstr "Alati"
-
-#, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "Completion"
-#~ msgid "Compile .po"
-#~ msgstr "Dovršavanje"
-
-#~ msgid "Gettext not found"
-#~ msgstr "Gettekst nije nađen"
-
-#~ msgid "Install gettext package for this feature to work"
-#~ msgstr "Instalirajte Gettekst (paket gettext) da bi ova mogućnost radila"
-
-#~ msgid "Updating from templates..."
-#~ msgstr "Ažuriram iz šablona..."
-
-#~ msgid "Merge has been completed"
-#~ msgstr "Spajanje je završeno"
-
-#~ msgid ""
-#~ "Merge has been completed.\n"
-#~ "Template modification time: %1 (%2 days ago)."
-#~ msgstr ""
-#~ "Spajanje je završeno.\n"
-#~ "Vrijeme prilagodbe šablona: %1 (prije %2 dana)."
-
-#~ msgid "Merge failed."
-#~ msgstr "Spajanje nije uspjelo."
-
-#~ msgid ""
-#~ "Could not find template file for the merge:\n"
-#~ "%1"
-#~ msgstr ""
-#~ "Ne može se pronaći šablon za spajanje:\n"
-#~ "%1"
-
-#~ msgid "File"
-#~ msgstr "Datoteka"
-
-#~ msgid "Update file from template"
-#~ msgstr "Ažuriraj datoteku iz šablona"
-
-#~ msgid "Merge into ODF"
-#~ msgstr "Spoji u ODF"
-
-#~ msgid "Generates translated version of ODF document"
-#~ msgstr "Generiše prevedenu verziju ODF dokumenta"
-
-#~ msgctxt "@title:tab"
-#~ msgid "Spellcheck"
-#~ msgstr "Provjera pravopisa"
-
-#~ msgid "Alternative Translations"
-#~ msgstr "Alternativni prijevodi"
-
-#, fuzzy
-#~| msgid "bug fixing patches"
-#~ msgid "bug fixing and improvments"
-#~ msgstr "zakrpe za ispravljanje grešaka"
-
-#~ msgid "Text colors for the changes in the message."
-#~ msgstr "Boje teksta za izmjene u poruci."
-
-#~ msgid "String Matching"
-#~ msgstr "Poklapanje stringova"
-
-#~ msgctxt "@label:chooser"
-#~ msgid "Text added in the newer string:"
-#~ msgstr "Tekst dodan u novi string:"
-
-#~ msgid "Change the color for the new text added"
-#~ msgstr "Promijeni boju za novi dodani tekst"
-
-#~ msgid ""
-#~ "You can set another color for viewing the text that was added to the "
-#~ "string."
-#~ msgstr ""
-#~ "Možete postaviti drugu boju za pregled teksta koji je unijet u string."
-
-#~ msgctxt "@label:chooser"
-#~ msgid "Text removed in the newer string:"
-#~ msgstr "Tekst premješten u noviji string:"
-
-#~ msgid "Change the color for the text removed"
-#~ msgstr "Promjena boje za uklonjeni tekst"
-
-#~ msgid ""
-#~ "You can set another color for viewing the text that was removed from the "
-#~ "string."
-#~ msgstr ""
-#~ "Možete postaviti drugu boju za gledanje teksta koji je uklonjen iz "
-#~ "stringa."
-
-#, fuzzy
-#~| msgid "Local"
-#~ msgid "Locally"
-#~ msgstr "Lokalno"
-
-#~ msgctxt "@action"
-#~ msgid "New"
-#~ msgstr "Novi"
-
-#~ msgctxt "@action"
-#~ msgid "Open"
-#~ msgstr "Otvori"
-
-#, fuzzy
-#~ msgctxt "@action:inmenu"
-#~ msgid "Insert WebQuery result #%1"
-#~ msgstr "Umetni WebUpit rezultat # %1"
-
-#~ msgid "&WebQuery"
-#~ msgstr "&WebUpit"
-
-#~ msgid "Query"
-#~ msgstr "Upit"
-
-#~ msgid "Autoquery"
-#~ msgstr "Auto upit"
-
-#~ msgid "Prefetch"
-#~ msgstr "Dohvati"
-
-#~ msgid "Web Queries"
-#~ msgstr "Web Upiti"
-
-#~ msgctxt "@title"
-#~ msgid "Batch translation complete"
-#~ msgstr "Paketno prevođenje dovršeno"
-
-#~ msgctxt "@title"
-#~ msgid "Batch translation"
-#~ msgstr "Paketno prevođenje"
-
-#, fuzzy
-#~| msgid "Remove"
-#~ msgctxt "Button label"
-#~ msgid "Remove"
-#~ msgstr "Ukloni"
-
-#~ msgctxt "@info:tooltip"
-#~ msgid "Activated by Ctrl+L."
-#~ msgstr "Aktivira se sa Ctrl+L."
-
-#~ msgctxt "@title:tab"
-#~ msgid "Scripts"
-#~ msgstr "Skripte"
-
-#, fuzzy
-#~ msgctxt ""
-#~ "@option:check whether message is marked as translated/reviewed/approved "
-#~ "(depending on your role)"
-#~ msgid "State"
-#~ msgstr "Stanja"
-
-#, fuzzy
-#~ msgctxt "@info"
-#~ msgid "Error opening the file"
-#~ msgstr ""
-#~ "Greška pri otvaranju sljedećih datoteka:\n"
-#~ "\n"
-
-#, fuzzy
-#~ msgid "Default source language:"
-#~ msgstr "Podrazumijevani jezik:"
-
-#, fuzzy
-#~ msgid "Default target language:"
-#~ msgstr "Podrazumijevani jezik:"
-
-#, fuzzy
-#~ msgid "Glossary file:"
-#~ msgstr "Riječnik:"
-
-#~ msgid ""
-#~ "Translate-Toolkit not found. Please install this package for the feature "
-#~ "to work."
-#~ msgstr ""
-#~ "Prevodilački pribor nije nađen. Instalirajte paket translate-toolkit da "
-#~ "bi ova mogućnost radila."
-
-#~ msgid "What do you want to do?"
-#~ msgstr "Šta želite uraditi?"
-
-#~ msgid "Identify the kind of project you want:"
-#~ msgstr "Odredite koju vrstu projekta želite:"
-
-#~ msgid "Translate application interface"
-#~ msgstr "Prevodi sučelja programa"
-
-#~ msgid "Choose a document to be translated"
-#~ msgstr "Izaberite dokument za prevod"
-
-#~ msgid "Choose document in a source language."
-#~ msgstr "Izaberite dokument u izvornom jeziku."
-
-#~ msgid "Choose project name and location"
-#~ msgstr "Izaberite ime projekta i lokaciju"
-
-#~ msgid ""
-#~ "If you choose custom paths then the source files will be copied to it."
-#~ msgstr ""
-#~ "Ako izaberete vlastite putanje, izvorne datoteke će se kopirati u njih."
-
-#~ msgid "Use initial source dir, generate name automatically"
-#~ msgstr "Koristi početni izvorni direktorij, automatsko imenovanje"
-
-#~ msgid "Custom paths"
-#~ msgstr "Posebne putanje"
-
-#~ msgid "Choose source and target languages"
-#~ msgstr "Izaberite izvorni i odredišni jezik"
-
-#~ msgid "Click on a combobox then start typing the name of the language."
-#~ msgstr "Kliknite na combobox, zatim počnite unositi ime jezika."
-
-#~ msgid "Choose a type of software project"
-#~ msgstr "Izaberite vrstu softverskog projekta"
-
-#~ msgid ""
-#~ "Different projects use different translation files filesystem layout."
-#~ msgstr ""
-#~ "Različiti projekti različito raspoređuju datoteke prevoda u datotečnom "
-#~ "sistemu."
-
-#~ msgid "KDE"
-#~ msgstr "KDE"
-
-#~ msgid ""
-#~ "Choose whether you already have translation files on disk, or if you want "
-#~ "to download them now."
-#~ msgstr ""
-#~ "Izaberite da li već imate datoteke prevoda na disku, ili ako ih želite "
-#~ "sada skinuti."
-
-#~ msgid "Existing:"
-#~ msgstr "Postojeći:"
-
-#~ msgid ""
-#~ "Your language's folder containing messages/ and docmessages/ subfolders"
-#~ msgstr ""
-#~ "Direktorij vašeg jezika koji sadrži poruke/ i dokument poruke/ "
-#~ "poddirektorije"
-
-#~ msgid ""
-#~ "Get from svn repository\n"
-#~ "(approx. 20 MB):"
-#~ msgstr ""
-#~ "Uzmi iz svn repozitorija\n"
-#~ "(približno 20 MB):"
-
-#~ msgid "Local download folder (will/does contain trunk/l10n-kde4/...)"
-#~ msgstr "Lokalni direktorij preuzimanja (gde će se naći trunk/l10n-kde4/...)"
-
-#~ msgid ""
-#~ "Please install 'subversion' package\n"
-#~ "to have Lokalize download KDE translation files."
-#~ msgstr ""
-#~ "Instalirajte Subversion (paket subversion)\n"
-#~ "da bi se mogle preuzeti datotekei prevoda KDE‑a."
-
-#~ msgid "Subversion client not found"
-#~ msgstr "Nema Subverzijinog klijenta"
-
-#~ msgid "New project wizard"
-#~ msgstr "Čarobnjak za novi projekat"
-
-#~ msgid "Fires up a wizard to guide you through project creation"
-#~ msgstr "Pokreće čarobnjaka koji će vas voditi kroz stvaranje projekta"
-
-#~ msgctxt "@title actions category"
-#~ msgid "Tools"
-#~ msgstr "Alati"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Insert # %1 term translation"
-#~ msgstr "Umetni # %1 prevod izraza"
-
-#~ msgctxt "@info"
-#~ msgid "Error opening the file <filename>%1</filename>"
-#~ msgstr "Greška pri otvaranju datoteke <filename>%1</filename>"
-
-#~ msgctxt "@action:inmenu"
-#~ msgid "Create new project"
-#~ msgstr "Napravi novi projekat"
-
-#~ msgid "Process"
-#~ msgstr "Proces"
-
-#~ msgid "*.lokalize *.ktp|Lokalize translation project"
-#~ msgstr "*.lokalize *.ktp|Lokalize prevodilački projekat"
-
-#~ msgid ""
-#~ "*.tmx *.xml|TMX files\n"
-#~ "*|All files"
-#~ msgstr ""
-#~ "*.tmx *.xml|TMX datoteke\n"
-#~ "*|Sve datoteke"
+msgstr "Kopiraj izvor u cilj"
