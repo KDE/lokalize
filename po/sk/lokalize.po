@@ -1677,15 +1677,12 @@ msgid "Attach Alternate Translation File"
 msgstr "Alternatívne preklady"
 
 #: src/editortab.cpp:1760
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Would you like to search for the source file locally or via lxr.kde.org?"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Would you like to search for the source file locally or via codesearch.kde."
 "org?"
-msgstr "Chcete hľadať zdrojový súbor lokálne alebo vez lxr.kde.org?"
+msgstr "Chcete hľadať zdrojový súbor lokálne alebo cez codesearch.kde.org?"
 
 #: src/editortab.cpp:1761
 #, kde-format
@@ -1700,12 +1697,10 @@ msgid "Search Locally"
 msgstr "Lokálne"
 
 #: src/editortab.cpp:1763 src/editortab.cpp:1807
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search on lxr.kde.org"
+#, kde-format
 msgctxt "@action"
 msgid "Search on codesearch.kde.org"
-msgstr "lxr.kde.org"
+msgstr "Hľadať na codesearch.kde.org"
 
 #: src/editortab.cpp:1766 src/editortab.cpp:1811
 #, kde-format
@@ -3619,23 +3614,7 @@ msgstr "Priečinok vetvy:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, branchDir)
 #: src/project/prefs_project_advanced.ui:153
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "This setting is for Sync Mode.\n"
-#| "\n"
-#| "Sync Mode may be used to make changes to translation\n"
-#| "for two branches simultaneously.\n"
-#| "\n"
-#| "Set this to path that corresponds to root folder of the branch project,\n"
-#| "and Secondary Sync view will automatically open files from branch.\n"
-#| "Then, each time you make changes in files of your main branch,\n"
-#| "they will automatically be replicated to the branch\n"
-#| "(of course, if it contains the same English string).\n"
-#| "\n"
-#| "See documentation for more details."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3655,15 +3634,14 @@ msgid ""
 msgstr ""
 "Toto nastavenie je pre režim synchronizácie.\n"
 "\n"
-"Režim synchronizácie sa môže použiť na vykonanie zmien v preklade\n"
-"pre dve vetvy súčasne.\n"
+"Režim synchronizácie sa môže použiť na vykonanie zmien v preklade pre dve "
+"vetvy súčasne.\n"
 "\n"
 "Túto cestu nastavte tak, aby zodpovedala koreňovému priečinku projektu "
-"vetvy,\n"
-"a pohľad sekundárnej synchronizácie automaticky otvorí súbory z vetvy.\n"
-"Potom, vždy keď urobíte zmeny v súboroch vašej hlavnej vetvy,\n"
-"automaticky sa replikujú do vetvy\n"
-"(samozrejme, ak obsahujú rovnaké anglické reťazce).\n"
+"vetvy, a pohľad sekundárnej synchronizácie automaticky otvorí súbory z "
+"vetvy. Potom, vždy keď urobíte zmeny v súboroch vašej hlavnej vetvy, "
+"automaticky sa replikujú do vetvy (samozrejme, ak obsahujú rovnaké anglické "
+"reťazce).\n"
 "\n"
 "Pre viac informácií si pozrite dokumentáciu."
 
@@ -3676,19 +3654,7 @@ msgstr "Priečinok súborov šablón:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, potBranchDir)
 #: src/project/prefs_project_advanced.ui:184
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "This setting is for Sync Mode.\n"
-#| "\n"
-#| "Sync Mode may be used to make changes to translation\n"
-#| "for two branches simultaneously.\n"
-#| "\n"
-#| "Set this to path that corresponds to root folder of the branch project "
-#| "templates folder,\n"
-#| "and Secondary Sync view will automatically create files from branch."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3704,17 +3670,12 @@ msgid ""
 msgstr ""
 "Toto nastavenie je pre režim synchronizácie.\n"
 "\n"
-"Režim synchronizácie sa môže použiť na vykonanie zmien v preklade\n"
-"pre dve vetvy súčasne.\n"
+"Režim synchronizácie sa môže použiť na vykonanie zmien v preklade pre dve "
+"vetvy súčasne.\n"
 "\n"
-"Túto cestu nastavte tak, aby zodpovedala koreňovému priečinku projektu "
-"vetvy,\n"
-"a pohľad sekundárnej synchronizácie automaticky otvorí súbory z vetvy.\n"
-"Potom, vždy keď urobíte zmeny v súboroch vašej hlavnej vetvy,\n"
-"automaticky sa replikujú do vetvy\n"
-"(samozrejme, ak obsahujú rovnaké anglické reťazce).\n"
-"\n"
-"Pre viac informácií si pozrite dokumentáciu."
+"Túto cestu nastavte tak, aby zodpovedala koreňovému priečinku šablón "
+"projektu vetvy, a pohľad sekundárnej synchronizácie automaticky vytvorí "
+"súbory z vetvy."
 
 #. i18n: ectx: property (text), widget (QLabel, l6)
 #: src/project/prefs_project_advanced.ui:191
@@ -3725,23 +3686,7 @@ msgstr "Priečinok alternatívnych prekladov:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, altDir)
 #: src/project/prefs_project_advanced.ui:217
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "Set this to path of a folder with structure similar to Root Folder.\n"
-#| "\n"
-#| "On each translation file open, a corresponding file in Alternate "
-#| "translations directory will be looked up and,\n"
-#| "if it is found, it will be used for Alternate Translations view.\n"
-#| "\n"
-#| "You will likely want to use translations of another target language (i.e. "
-#| "another subproject), which is close to yours.\n"
-#| "Also, you can use other subproject's translations either immediately, or "
-#| "have them pretranslated to your language by machine.\n"
-#| "\n"
-#| "See documentation for more details."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3763,13 +3708,13 @@ msgstr ""
 "priečinok.\n"
 "\n"
 "Pri každom otvorenom súbore prekladu sa prehľadá zodpovedajúci súbor v "
-"adresári alternatívnych prekladov\n"
-"a ak sa nájde, použije sa pre pohľad alternatívnych prekladov.\n"
+"adresári alternatívnych prekladov a ak sa nájde, použije sa pre pohľad "
+"alternatívnych prekladov.\n"
 "\n"
 "Pravdepodobne budete chcieť použiť preklady iného cieľového jazyka (t.j. iný "
-"podprojekt), ktorý je blízky vášmu.\n"
-"Tiež môžete použiť preklady iného podprojektu, buď ihneď, alebo ich necháte "
-"preložiť do vášho jazyka strojovo.\n"
+"podprojekt), ktorý je blízky vášmu. Tiež môžete použiť preklady iného "
+"podprojektu, buď ihneď, alebo ich necháte preložiť do vášho jazyka "
+"strojovo.\n"
 "\n"
 "Pre viac informácií si pozrite dokumentáciu."
 
