@@ -83,8 +83,9 @@ ConversionStatus GettextExportPlugin::save(QIODevice *device, const GettextStora
             writeKeyword(stream, QStringLiteral("msgstr"), catalogItem.msgstr(), true, catalogItem.prependEmptyForMsgstr());
         else {
             qCDebug(LOKALIZE_LOG) << "Saving gettext plural form";
-            // TODO: check len of the actual stringlist??
-            const int forms = catalog->numberOfPluralForms();
+            // write only the forms the entry actually has (msgstr(i) would otherwise fall back
+            // to the last form for i beyond the entry's size, producing duplicated/wrong forms)
+            const int forms = catalogItem.msgstrPlural().size();
             for (int i = 0; i < forms; ++i) {
                 const QString keyword = QStringLiteral("msgstr[") + QString::number(i) + QLatin1Char(']');
                 writeKeyword(stream, keyword, catalogItem.msgstr(i), true, catalogItem.prependEmptyForMsgstr());

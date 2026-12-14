@@ -17,6 +17,7 @@
 #include <KMessageBox>
 #include <KNotification>
 #include <KTextEdit>
+#include <kmessagebox.h>
 
 #include <QDragEnterEvent>
 #include <QFile>
@@ -187,6 +188,53 @@ void MergeView::mergeOpen(QString mergeFilePath)
 
     const int errorLine = m_mergeCatalog->loadFromUrl(mergeFilePath, saidMergeFilePath);
     if (Q_LIKELY(errorLine == 0)) {
+        // plural-form mismatch between the branch and the current file: warn and offer a resolution
+        if (m_mergeCatalog->hasPluralFormMismatch()) {
+            const int baseForms = m_baseCatalog->numberOfPluralForms();
+            const int mergeForms = m_mergeCatalog->numberOfPluralForms();
+            QVector<int> pluralEntries = m_mergeCatalog->pluralMismatchEntries();
+            QStringList pluralEntryList;
+            pluralEntryList.reserve(pluralEntries.size());
+            for (const int entry : pluralEntries)
+                pluralEntryList << QString::number(entry);
+            QString pluralEntriesText = pluralEntries.isEmpty()
+                ? QString()
+                : QStringLiteral("Plural entries with form-count mismatch: %1.").arg(pluralEntryList.join(QStringLiteral(", ")));
+
+            KMessageBox::ButtonCode mismatchResolution =
+                KMessageBox::messageBox(this,
+                                        KMessageBox::DialogType::QuestionTwoActionsCancel,
+                                        i18n("The branch file has %1 plural forms, while the current file has %2. %3. Resolving the mismatch prevents "
+                                             "out-of-range plural-form writes that can crash the app.",
+                                             baseForms,
+                                             mergeForms,
+                                             pluralEntriesText),
+                                        i18nc("@title:dialog", "Plural-form mismatch between branch and current file"),
+                                        KGuiItem(i18n("Apply the plural form from the branch to the current file")),
+                                        KGuiItem(i18nc("@action:keep", "Keep the current file as is")),
+                                        KGuiItem(i18nc("@info:dialog", "Edit manually and apply the result to both files")),
+                                        i18n("The branch file has %1 plural forms, while the current file has %2. Resolving the mismatch prevents out-of-range "
+                                             "plural-form writes that can crash the app.",
+                                             baseForms,
+                                             mergeForms));
+
+            switch (mismatchResolution) {
+            case KMessageBox::PrimaryAction:
+                m_mergeCatalog->applyPluralFormMismatchResolution(MergeCatalog::PluralFormMismatchResolution::ApplyFromBranch);
+                break;
+            case KMessageBox::SecondaryAction:
+                m_mergeCatalog->applyPluralFormMismatchResolution(MergeCatalog::PluralFormMismatchResolution::KeepCurrent);
+                break;
+            case KMessageBox::Cancel:
+                m_mergeCatalog->applyPluralFormMismatchResolution(MergeCatalog::PluralFormMismatchResolution::EditManually);
+                break;
+            default:
+                cleanup();
+                return;
+            }
+            // no mismatch remains after the chosen resolution; continue the normal merge flow below
+        }
+
         if (m_pos.entry > 0)
             Q_EMIT signalPriorChangedAvailable(m_pos.entry > m_mergeCatalog->firstChangedIndex());
 

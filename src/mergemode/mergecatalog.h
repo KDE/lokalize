@@ -105,6 +105,21 @@ public:
         return m_modified;
     }
 
+    /// whether base and merge catalogs disagree on the plural-form count/entries
+    bool hasPluralFormMismatch() const;
+    /// base entry indices whose plural-form slot counts differ from their merge entry
+    QVector<int> pluralMismatchEntries() const;
+
+    /// applies the resolution chosen for a plural-form mismatch (no mismatch remains after this)
+    /// @arg action MergeCatalog::PluralFormMismatchResolution
+    void applyPluralFormMismatchResolution(int action);
+
+    enum PluralFormMismatchResolution {
+        ApplyFromBranch = 0, // copy the branch entry's plural forms to the merge entry
+        KeepCurrent = 1, // keep the merge (current) file as is
+        EditManually = 2, // leave the merge entry as is; edit manually and sync to both files
+    };
+
     /// @arg pos in baseCatalog's coordinates
     void copyToBaseCatalog(DocPosition &pos);
     enum CopyToBaseOptions {
@@ -147,6 +162,8 @@ private:
     std::list<int> m_mergeEmptyIndex; // points to empty baseCatalog entries
     QMap<DocPos, uint> m_originalHashes; // for modified units only
     int m_unmatchedCount{0};
+    bool m_pluralFormMismatch{false}; // plural-form mismatch between base (branch) and merge catalogs
+    QVector<int> m_pluralMismatchBaseEntries; // base entry indices with plural-form slot-count mismatch
     bool m_modified{false}; // need own var here cause we don't use qundostack system for merging
 };
 

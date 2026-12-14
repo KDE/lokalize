@@ -40,16 +40,23 @@ int GettextStorage::load(QIODevice *device)
     }
 
     // for langs with more than 2 forms
-    // we create any form-entries additionally needed
+    // normalize the plural-form count of every entry to match the header count:
+    // pad up when the entry has fewer forms, and trim extra forms when it has more
     uint i = 0;
     uint lim = size();
     while (i < lim) {
         CatalogItem &item = m_entries[i];
-        if (item.isPlural() && item.msgstrPlural().count() < m_numberOfPluralForms) {
-            QVector<QString> msgstr(item.msgstrPlural());
-            while (msgstr.count() < m_numberOfPluralForms)
-                msgstr.append(QString());
-            item.setMsgstr(msgstr);
+        if (item.isPlural()) {
+            const int formCount = item.msgstrPlural().count();
+            if (formCount > m_numberOfPluralForms) {
+                QVector<QString> msgstr(item.msgstrPlural());
+                msgstr.resize(m_numberOfPluralForms); // trim extra forms
+            } else if (formCount < m_numberOfPluralForms) {
+                QVector<QString> msgstr(item.msgstrPlural());
+                while (msgstr.count() < m_numberOfPluralForms)
+                    msgstr.append(QString());
+                item.setMsgstr(msgstr);
+            }
         }
         ++i;
     }
@@ -199,15 +206,42 @@ QString GettextStorage::targetWithPlurals(const DocPosition &pos, bool truncateF
 
 void GettextStorage::targetDelete(const DocPosition &pos, int count)
 {
-    m_entries[pos.entry].d.m_msgStrPlural[pos.form].remove(pos.offset, count);
+    CatalogItem &item = m_entries[pos.entry];
+    const int formCount = item.msgstrPlural().size();
+    if (formCount == 0 || pos.form >= formCount)
+        return; // out of range for this entry's plural forms; do not delete out of bounds
+    item.d.m_msgStrPlural[pos.form].remove(pos.offset, count);
 }
 void GettextStorage::targetInsert(const DocPosition &pos, const QString &arg)
 {
-    m_entries[pos.entry].d.m_msgStrPlural[pos.form].insert(pos.offset, arg);
+    CatalogItem &item = m_entries[pos.entry];
+    const int formCount = item.msgstrPlural().size();
+    if (formCount == 0 || pos.form >= formCount)
+        return; // out of range for this entry's plural forms; do not write out of bounds
+    item.d.m_msgStrPlural[pos.form].insert(pos.offset, arg);
 }
 void GettextStorage::setTarget(const DocPosition &pos, const QString &arg)
 {
-    m_entries[pos.entry].d.m_msgStrPlural[pos.form] = arg;
+    CatalogItem &item = m_entries[pos.entry];
+    const int formCount = item.msgstrPlural().size();
+    if (formCount == 0 || pos.form >= formCount)
+        return; // out of range for this entry's plural forms; do not write out of bounds
+    item.setMsgstr(arg, pos.form);
+}
+
+void GettextStorage::setEntryPluralForms(int entry, const QVector<QString> &forms)
+{
+    CatalogItem &item = m_entries[entry];
+    QVector<QString> msgstr(item.msgstrPlural()); // non-const copy so we can resize
+    if (forms.size() > msgstr.size())
+        msgstr.resize(forms.size());
+    for (int form = 0; form < forms.size(); ++form)
+        item.setMsgstr(forms[form], form);
+}
+
+void GettextStorage::setEntryPluralFormsFrom(int srcEntry, int dstEntry)
+{
+    setEntryPluralForms(dstEntry, m_entries.at(srcEntry).msgstrPlural());
 }
 
 void GettextStorage::targetInsertTag(const DocPosition &pos, const InlineTag &tag)

@@ -41,6 +41,11 @@ public:
 
     int size() const override;
 
+    // copy the plural forms of one entry (used by the merge/sync path to apply the branch file)
+    void setEntryPluralForms(int entry, const QVector<QString> &forms);
+    // copy the plural forms of one entry from another entry of this storage (used by the merge/sync path)
+    void setEntryPluralFormsFrom(int srcEntry, int dstEntry);
+
     // flat-model interface (ignores XLIFF grouping)
     QString source(const DocPosition &pos) const override;
     QString target(const DocPosition &pos) const override;

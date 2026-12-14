@@ -12,6 +12,7 @@
 #include "catalog_private.h"
 #include "catalogstorage.h"
 #include "cmd.h"
+#include "gettextstorage.h"
 #include "lokalize_debug.h"
 
 #include <KLocalizedString>
@@ -134,6 +135,9 @@ int MergeCatalog::loadFromUrl(const QString &filePath, const QString &saidFilePa
     if (Q_UNLIKELY(errorLine != 0))
         return errorLine;
 
+    // plural-form mismatch detection (stage 1: header/stored plural-form counts)
+    m_pluralFormMismatch = (m_baseCatalog->numberOfPluralForms() != m_storage->numberOfPluralForms());
+
     // now calc the entry mapping
 
     CatalogStorage &baseStorage = *(m_baseCatalog->m_storage);
@@ -195,6 +199,23 @@ int MergeCatalog::loadFromUrl(const QString &filePath, const QString &saidFilePa
         }
     }
 
+    // plural-form mismatch detection (stage 2: actual plural-form slot counts per plural entry)
+    m_pluralMismatchBaseEntries.clear();
+    {
+        CatalogStorage &baseStorage = *(m_baseCatalog->m_storage);
+        for (int i = 0; i < baseStorage.size(); ++i) {
+            if (!m_baseCatalog->isPlural(i))
+                continue;
+            const int mergeEntry = m_map[i];
+            if (mergeEntry == -1)
+                continue;
+            if (baseStorage.targetAllForms(DocPosition(i), false).size() != m_storage->targetAllForms(DocPosition(mergeEntry), false).size())
+                m_pluralMismatchBaseEntries.append(i);
+        }
+    }
+    if (!m_pluralMismatchBaseEntries.isEmpty())
+        m_pluralFormMismatch = true;
+
     // fuzzy match unmatched entries?
 
     m_unmatchedCount = numberOfEntries() - mergePositions.count();
@@ -202,6 +223,37 @@ int MergeCatalog::loadFromUrl(const QString &filePath, const QString &saidFilePa
     m_originalHashes.clear();
 
     return 0;
+}
+
+void MergeCatalog::applyPluralFormMismatchResolution(int action)
+{
+    if (!m_pluralFormMismatch)
+        return;
+
+    if (action == PluralFormMismatchResolution::ApplyFromBranch) {
+        // copy the branch entry's plural forms to the merge entry's plural vector
+        GettextCatalog::GettextStorage *mergeStorage = static_cast<GettextCatalog::GettextStorage *>(m_storage);
+        GettextCatalog::GettextStorage *baseStorage = static_cast<GettextCatalog::GettextStorage *>(m_baseCatalog->m_storage);
+        for (int baseEntry : m_pluralMismatchBaseEntries) {
+            const int mergeEntry = m_map[baseEntry];
+            if (mergeEntry == -1)
+                continue;
+            baseStorage->setEntryPluralFormsFrom(baseEntry, mergeEntry);
+        }
+    }
+
+    // no plural-form mismatch remains after the chosen resolution
+    m_pluralFormMismatch = false;
+}
+
+bool MergeCatalog::hasPluralFormMismatch() const
+{
+    return m_pluralFormMismatch;
+}
+
+QVector<int> MergeCatalog::pluralMismatchEntries() const
+{
+    return m_pluralMismatchBaseEntries;
 }
 
 bool MergeCatalog::isModified(DocPos pos) const
