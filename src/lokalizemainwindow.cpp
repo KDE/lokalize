@@ -1218,6 +1218,10 @@ bool LokalizeMainWindow::queryCloseTabAtIndex(int index)
 
 void LokalizeMainWindow::closeTabAtIndex(int index)
 {
+    if (index < 0) {
+        return;
+    }
+
     // Do any closing jobs for the specific tab.
     if (m_projectTab && index == m_mainTabs->indexOf(m_projectTab)) {
         QThreadPool::globalInstance()->clear();
