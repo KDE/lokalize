@@ -132,6 +132,14 @@ EditorTab::~EditorTab()
     ids.removeAll(m_dbusId);
 
     delete m_transUnitsView;
+    delete m_alternateTranslationView;
+    delete m_syncView;
+    delete m_syncViewSecondary;
+    delete m_notesView;
+    delete m_translationMemoryView;
+    delete m_glossaryView;
+    delete m_binUnitsView;
+    delete m_view;
 
     delete m_catalog;
 }
@@ -366,10 +374,10 @@ void EditorTab::setupActions()
     m_glossaryView->addAction(gaction);
     m_glossaryView->setContextMenuPolicy(Qt::ActionsContextMenu);
 
-    BinUnitsView *binUnitsView = new BinUnitsView(m_catalog, this);
-    addDockWidget(Qt::BottomDockWidgetArea, binUnitsView);
-    edit->addAction(QStringLiteral("showbinunitsview_action"), binUnitsView->toggleViewAction());
-    connect(m_view, &EditorView::binaryUnitSelectRequested, binUnitsView, &BinUnitsView::selectUnit);
+    m_binUnitsView = new BinUnitsView(m_catalog, this);
+    addDockWidget(Qt::BottomDockWidgetArea, m_binUnitsView);
+    edit->addAction(QStringLiteral("showbinunitsview_action"), m_binUnitsView->toggleViewAction());
+    connect(m_view, &EditorView::binaryUnitSelectRequested, m_binUnitsView, &BinUnitsView::selectUnit);
 
     // END dockwidgets
 

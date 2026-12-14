@@ -27,6 +27,7 @@
 #include <QProcess>
 
 class AltTransView;
+class BinUnitsView;
 class Catalog;
 class CatalogView;
 class EditorView;
@@ -417,6 +418,7 @@ private:
     MsgCtxtView *m_notesView{};
     AltTransView *m_alternateTranslationView{};
     TM::TMView *m_translationMemoryView{};
+    BinUnitsView *m_binUnitsView{};
     // END views
 
     bool m_srcFileOpenRequestAccepted{};
