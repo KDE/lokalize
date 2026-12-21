@@ -104,12 +104,10 @@ FileMetaData POExtractor::extract(const QString &filePath)
     isTranslated = false;
 
     std::string line;
-    int lines = 0;
     FileMetaData m;
     while (std::getline(fstream, line)) {
         // TODO: add a parsed text of translation units
         handleLine(line.c_str(), line.size());
-        lines++;
 
         if (messages <= 1 && state == MSGSTR) {
             // handle special values in the first messsage
