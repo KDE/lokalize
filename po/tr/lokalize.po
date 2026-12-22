@@ -3520,8 +3520,8 @@ msgid ""
 "Delete missing files from translation memory on rescan or when right-"
 "clicking on a missing entry"
 msgstr ""
-"Eksik dosyaları yeniden tararken veya kayıp girdiye sağ tıkladığında çeviri "
-"belleğinden sil"
+"Yeniden tarama sırasında veya eksik bir girdiye sağ tıklandığında, çeviri "
+"belleğinden kaybolmuş dosyaları sil"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: src/project/prefs_project_advanced.ui:17
