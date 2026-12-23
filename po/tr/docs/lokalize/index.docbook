@@ -511,9 +511,9 @@
 
 <note>
     <para
->Ayarlardaki <guilabel
->Eksik dosyaları yeniden tararken veya kayıp girdiye sağ tıkladığında çeviri belledğinden sil</guilabel
-> seçeneği işaretliyse eski çeviri belleği girdileri &lokalize; çeviri belleğinden yeniden tarama veya eksik bir girdiye sağ tıklandığında kaldırılır (<menuchoice
+>Ayarlardaki, <guilabel
+>Yeniden tarama sırasında veya eksik bir girdiye sağ tıklandığında, çeviri belleğinden kaybolmuş dosyaları sil</guilabel
+> seçeneği işaretliyse eski çeviri belleği girdileri, &lokalize; çeviri belleğinden yeniden tarama veya eksik bir girdiye sağ tıklandığında kaldırılır (<menuchoice
 ><guimenu
 >Ayarlar</guimenu
 ><guimenuitem
