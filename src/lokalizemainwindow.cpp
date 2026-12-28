@@ -1293,4 +1293,3 @@ void DelayedFileOpener::doOpen()
 }
 
 #include "moc_lokalizemainwindow.cpp"
-#include "moc_lokalizetabpagebase.cpp"

@@ -68,3 +68,5 @@ bool SaveLayoutAfterResizeWatcher::eventFilter(QObject *watched, QEvent *event)
     }
     return QObject::eventFilter(watched, event);
 }
+
+#include "moc_resizewatcher.cpp"

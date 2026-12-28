@@ -57,3 +57,5 @@ KXMLGUIClient *LokalizeTabPageBase::guiClient()
 {
     return (KXMLGUIClient *)this;
 }
+
+#include "moc_lokalizetabpagebase.cpp"
