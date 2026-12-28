@@ -8,21 +8,22 @@
 # Einars Sprugis <einars8@gmail.com>, 2010, 2012.
 # Rūdolfs Mazurs <rudolfs.mazurs@gmail.com>, 2012.
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: lokalize\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 01:06+0000\n"
-"PO-Revision-Date: 2026-02-06 15:18+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.12.1\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -242,7 +243,7 @@ msgstr "Nepieciešama pilna lokalizēšanas pārbaude"
 #: src/catalog/catalog.cpp:64
 #, kde-format
 msgid "Needs adaptation review"
-msgstr "Nepieciešam adaptācijas pārbaude"
+msgstr "Nepieciešama adaptācijas pārbaude"
 
 #: src/catalog/catalog.cpp:65
 #, kde-format
@@ -337,8 +338,8 @@ msgid ""
 "abbreviation: an abbreviated form of a simple term resulting from the "
 "omission of some of its letters (e.g. 'adj.' for 'adjective')"
 msgstr ""
-"saīsinājums — saīsināta forma, kas veidota, izlaižot burtus no pilnā "
-"termina, (piemēram, „īpv.“, kas nozīmē 'īpašvārds')"
+"saīsinājums — saīsināta forma, kas veidota, izlaižot burtus no pilnā termina "
+"(piemēram, „īpv.“, kas nozīmē „īpašvārds“)"
 
 #: src/catalog/catalogstring.cpp:116
 #, kde-format
@@ -350,7 +351,7 @@ msgid ""
 msgstr ""
 "akronīms — saīsināta forma, kas veidota, ņemot atsevišķus burtus no "
 "daudzvārdu termina, ko izrunā tikai kā šos burtus (piemēram, ANO, kas nozīmē "
-"'Apvienoto Nāciju Organizācija')"
+"„Apvienoto Nāciju Organizācija“)"
 
 #: src/catalog/catalogstring.cpp:118
 #, kde-format
@@ -359,7 +360,7 @@ msgid ""
 "appellation: a proper-name term, such as the name of an agency or other "
 "proper entity"
 msgstr ""
-"nosaukums — īpašvārda termins, piemēram, aģentūras vai citas vienības "
+"nosaukums — īpašvārda termins, piemēram, aģentūras vai citas organizācijas "
 "nosaukums"
 
 #: src/catalog/catalogstring.cpp:120
@@ -371,9 +372,9 @@ msgid ""
 "series of utterances, even though they do not necessarily have to maintain "
 "immediate proximity to one another"
 msgstr ""
-"vārdkopu veidošana — atkārtotu vārdu kombinācija, ko raksturo vienotība tādā "
-"ziņā, ka vārdkopu komponentēm ir jāatkārtojas izteiksmē vai izteiksmju "
-"virknē, un tiem nav jāatrodas viens otram blakus"
+"kolokācija — atkārtota vārdu kombinācija, ko raksturo saliedētība tādā ziņā, "
+"ka kolokācijas komponentiem jāparādās kopā izteikumā vai izteikumu virknē, "
+"lai gan tiem nav obligāti jāatrodas tieši blakus"
 
 #: src/catalog/catalogstring.cpp:122
 #, kde-format
@@ -401,7 +402,7 @@ msgid ""
 msgstr ""
 "vienādojums — izteiksme, ko izmanto, lai attēlotu jēdzienu, ka divas "
 "matemātiskas izteiksmes ir, piemēram, vienādas (ja tās identificē ar "
-"vienādības zīmi =), vai arī piešķirta viena otrai ar līdzīgu zīmi."
+"vienādības zīmi =), vai arī piešķirta viena otrai ar līdzīgu zīmi"
 
 #: src/catalog/catalogstring.cpp:127
 #, kde-format
@@ -444,7 +445,7 @@ msgstr ""
 "iniciālisms — saīsināta forma terminam, kas sastāv no viena vai vairākiem "
 "pirmajiem burtiem vārdiem, kas veido vairāku vārdu terminus vai termina "
 "elementi, kas veido terminu, kad šie burti tiek izrunāti atsevišķi "
-"(piemēram, VID terminam 'Valsts ieņēmumu dienests')"
+"(piemēram, VID terminam „Valsts ieņēmumu dienests“)"
 
 #: src/catalog/catalogstring.cpp:135
 #, kde-format
@@ -527,8 +528,8 @@ msgid ""
 "of which frequently cannot be deduced based on the combined sense of the "
 "words making up the phrase"
 msgstr ""
-"frazeoloģisms — viena vai vairāku vārdu grupa, kas veido vienumu, kā nozīmi "
-"parasti nevar izsecināt no vārdiem, kas veido šo frāzi"
+"frazeoloģisms — divu vai vairāku vārdu grupa, kas veido vienību, kuras "
+"nozīmi bieži nevar izsecināt no frāzi veidojošo vārdu kopējās nozīmes"
 
 #: src/catalog/catalogstring.cpp:150
 #, kde-format
@@ -543,7 +544,7 @@ msgid ""
 "romanized form: a form of a term resulting from an operation whereby non-"
 "Latin writing systems are converted to the Latin alphabet"
 msgstr ""
-"romanizēta forma — termina forma, kas tiek iegūta veicot darbības, kas "
+"romanizēta forma — termina forma, kas tiek iegūta, veicot darbības, kas "
 "pārveido ne latīņu rakstības sistēmu latīņu alfabētā"
 
 #: src/catalog/catalogstring.cpp:153
@@ -578,7 +579,7 @@ msgid ""
 "designation assigned to an object in an inventory control system"
 msgstr ""
 "krājumu uzturēšanas vienums — inventāra vienums, ko identificē unikāla burtu "
-"un ciparu virkne inventāra vadības sistēmas"
+"un ciparu virkne inventāra vadības sistēmā"
 
 #: src/catalog/catalogstring.cpp:160
 #, kde-format
@@ -631,8 +632,8 @@ msgid ""
 "writing system, taking into account the pronunciation of the characters "
 "converted"
 msgstr ""
-"transkribēta forma — termins formai, kas iegūta, pārveidojot rakstzīmes no "
-"vienas rakstības sistēmas uz rakstzīmēm citā rakstības sistēmā, ņemot vērtā "
+"transkribēta forma — termina forma, kas iegūta, pārveidojot rakstzīmes no "
+"vienas rakstības sistēmas uz rakstzīmēm citā rakstības sistēmā, ņemot vērā "
 "pārnesto rakstzīmju izrunu"
 
 #: src/catalog/catalogstring.cpp:170
@@ -679,7 +680,7 @@ msgstr "Dzēšana"
 #, kde-format
 msgctxt "@item Undo action item"
 msgid "Approvement toggling"
-msgstr "Apstiprināts pārslēgšana"
+msgstr "Apstiprinājuma pārslēgšana"
 
 #: src/catalog/cmd.cpp:180
 #, kde-format
@@ -703,7 +704,7 @@ msgstr "Komentāra ievietošana"
 #, kde-format
 msgctxt "@item Undo action item"
 msgid "Update/add workflow phase"
-msgstr "Atjaunināt/pievienot darba plūsma posmu"
+msgstr "Atjaunināt/pievienot darba plūsmas posmu"
 
 #: src/catalog/cmd.cpp:279
 #, kde-format
@@ -715,7 +716,7 @@ msgstr "Tulkošanas ekvivalences iestatīšana"
 #, kde-format
 msgctxt "@item Undo action item"
 msgid "Remove text with markup"
-msgstr "Izņemt tekstu ar marķējumu"
+msgstr "Noņemt tekstu ar marķējumu"
 
 #: src/catalog/cmd.cpp:381 src/xlifftextedit.cpp:575
 #, kde-format
@@ -757,7 +758,7 @@ msgstr "Trūkst autora e-pasta adreses"
 #: src/catalog/gettextheader.cpp:470
 #, kde-format
 msgid "Your email:"
-msgstr "Tava e-pasta adrese:"
+msgstr "Jūsu e-pasta adrese:"
 
 #: src/catalog/ts/tsstorage.cpp:440
 #, kde-format
@@ -796,7 +797,7 @@ msgstr "Atstatīt individuālo filtru"
 #: src/cataloglistview/cataloglistview.cpp:216 src/tm/tmtab.cpp:370
 #, kde-format
 msgid "Case insensitive"
-msgstr "Reģistrjutīgs"
+msgstr "Reģistrnejutīgs"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_ignoreAccelMarks)
 #: src/cataloglistview/cataloglistview.cpp:217 src/findextension.ui:40
@@ -1048,11 +1049,10 @@ msgid "Insert alternate translation #%1"
 msgstr "Ievietot alternatīvu tulkojumu #%1"
 
 #: src/editortab.cpp:227
-#, fuzzy, kde-format
-#| msgid "Alternate Translations"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Attach Alternate Translation File…"
-msgstr "Alternatīvie tulkojumi"
+msgstr "Pievienot alternatīvo tulkojumu datni…"
 
 #: src/editortab.cpp:293
 #, kde-format
@@ -1085,23 +1085,22 @@ msgid "Define New Term"
 msgstr "Definēt jaunu terminu"
 
 #: src/editortab.cpp:396
-#, fuzzy, kde-format
-#| msgid "Save"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Save All"
-msgstr "Saglabāt"
+msgstr "Saglabāt visu"
 
 #: src/editortab.cpp:402
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Revert All"
-msgstr ""
+msgstr "Atgriezt visu"
 
 #: src/editortab.cpp:410
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Close All"
-msgstr ""
+msgstr "Aizvērt visu"
 
 #: src/editortab.cpp:425
 #, kde-format
@@ -1166,34 +1165,28 @@ msgid "Copy Source to Target"
 msgstr "Kopēt avotu uz tulkojumu"
 
 #: src/editortab.cpp:513
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Source"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Source"
-msgstr "Avota teksts"
+msgstr "Kopēt avota tekstu"
 
 #: src/editortab.cpp:514
-#, fuzzy, kde-format
-#| msgid "Copy source to clipboard"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy source message to clipboard"
-msgstr "Kopēt oriģinālu uz starpliktuvi"
+msgstr "Kopēt avota ziņojumu starpliktuvē"
 
 #: src/editortab.cpp:523
-#, fuzzy, kde-format
-#| msgctxt "@title:column"
-#| msgid "Target"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy Target"
-msgstr "Tulkojums"
+msgstr "Kopēt tulkojumu"
 
 #: src/editortab.cpp:524
-#, fuzzy, kde-format
-#| msgid "Copy target to clipboard"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Copy target message to clipboard"
-msgstr "Kopēt tulkojumu uz starpliktuvi"
+msgstr "Kopēt tulkojuma ziņojumu starpliktuvē"
 
 #: src/editortab.cpp:532
 #, kde-format
@@ -1229,7 +1222,7 @@ msgstr "Pievienot nākamo birku"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Skip to next non-tag text"
-msgstr "Izlaist nākamo tekstu bez birkas"
+msgstr "Pāriet uz nākamo tekstu bez birkām"
 
 #: src/editortab.cpp:559
 #, kde-format
@@ -1241,7 +1234,7 @@ msgstr "Pabeigšana"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Replace with best spellcheck suggestion"
-msgstr "Aizvietot ar labāko pareizrakstības ieteikumu"
+msgstr "Aizstāt ar labāko pareizrakstības ieteikumu"
 
 #: src/editortab.cpp:568
 #, kde-format
@@ -1423,13 +1416,13 @@ msgstr "Kopēt visus jaunos tulkojumus"
 #, kde-format
 msgctxt "@info:status"
 msgid "This changes only empty and non-ready entries in base file"
-msgstr "Šis izmaina tikai tukšus un negatavus ierakstus"
+msgstr "Šis izmaina tikai tukšus un negatavus ierakstus bāzes datnē"
 
 #: src/editortab.cpp:727 src/editortab.cpp:773
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Copy to merging source"
-msgstr "Kopēt no sapludināšanas avota"
+msgstr "Kopēt uz sapludināšanas avotu"
 
 #: src/editortab.cpp:736
 #, kde-format
@@ -1475,7 +1468,7 @@ msgstr "Atlasīt tulkojamo datni"
 #, kde-format
 msgctxt "@info"
 msgid "Error opening the file %1, line: %2"
-msgstr "Kļūda atverot datni „%1“, rinda: %2"
+msgstr "Kļūda, atverot datni „%1“, rinda: %2"
 
 #: src/editortab.cpp:960
 #, kde-format
@@ -1496,7 +1489,7 @@ msgid ""
 "Error saving the file %1\n"
 "Do you want to save to another file or cancel?"
 msgstr ""
-"Kļūda saglabājot datni „%1“\n"
+"Kļūda, saglabājot datni „%1“\n"
 "Vai vēlaties saglabāt citā datnē vai atcelt?"
 
 #: src/editortab.cpp:1006
@@ -1523,18 +1516,19 @@ msgid ""
 "you save now, any changes made in the other program will be lost. Are you "
 "sure you want to continue?"
 msgstr ""
+"Datni <filename>%1</filename> ir mainījusi cita lietotne. Ja saglabāsiet "
+"tagad, visas citā lietotnē veiktās izmaiņas tiks zaudētas. Vai tiešām "
+"vēlaties turpināt?"
 
 #: src/editortab.cpp:1032
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Warning"
+#, kde-format
 msgid "Save - Warning"
-msgstr "Brīdinājums"
+msgstr "Saglabāšana — brīdinājums"
 
 #: src/editortab.cpp:1034
 #, kde-format
 msgid "Save a Copy Elsewhere"
-msgstr ""
+msgstr "Saglabāt kopiju citur"
 
 #: src/editortab.cpp:1127
 #, kde-format
@@ -1594,34 +1588,31 @@ msgstr "Ieraksts ir pilnībā lokalizēts (t. i., fināls)"
 #, kde-format
 msgctxt "@info"
 msgid "There are no bookmarked entries."
-msgstr ""
+msgstr "Nav neviena ieraksta ar grāmatzīmi."
 
 #: src/editortab.cpp:1502
-#, fuzzy, kde-format
-#| msgid "&Bookmarks"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit Bookmarks"
-msgstr "&Grāmatzīmes"
+msgstr "Rediģēt grāmatzīmes"
 
 #: src/editortab.cpp:1509
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Uncheck to remove this bookmark."
-msgstr ""
+msgstr "Noņemiet atzīmi, lai noņemtu šo grāmatzīmi."
 
 #: src/editortab.cpp:1525
 #, kde-format
 msgctxt "@item:inlistbox"
 msgid "Entry %1: %2"
-msgstr ""
+msgstr "Ieraksts %1: %2"
 
 #: src/editortab.cpp:1553
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Clear"
+#, kde-format
 msgctxt "@action:button"
 msgid "Clear All"
-msgstr "Notīrīt"
+msgstr "Notīrīt visu"
 
 #: src/editortab.cpp:1597 src/project/projecttab.cpp:289
 #, kde-format
@@ -1686,23 +1677,19 @@ msgid "Word Count"
 msgstr "Vārdu skaits"
 
 #: src/editortab.cpp:1666
-#, fuzzy, kde-format
-#| msgctxt "@title:window"
-#| msgid "Alternate Translations"
+#, kde-format
 msgctxt "@title:window"
 msgid "Attach Alternate Translation File"
-msgstr "Alternatīvie tulkojumi"
+msgstr "Pievienot alternatīvo tulkojumu datni"
 
 #: src/editortab.cpp:1768
-#, fuzzy, kde-format
-#| msgctxt "@info"
-#| msgid ""
-#| "Would you like to search for the source file locally or via lxr.kde.org?"
+#, kde-format
 msgctxt "@info"
 msgid ""
 "Would you like to search for the source file locally or via codesearch.kde."
 "org?"
-msgstr "Vai vēlaties avota teksta datni meklēt lokāli vai caur „lxr.kde.org“?"
+msgstr ""
+"Vai vēlaties avota teksta datni meklēt lokāli vai caur codesearch.kde.org?"
 
 #: src/editortab.cpp:1769
 #, kde-format
@@ -1717,12 +1704,10 @@ msgid "Search Locally"
 msgstr "Meklēt lokāli"
 
 #: src/editortab.cpp:1771 src/editortab.cpp:1815
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Search on lxr.kde.org"
+#, kde-format
 msgctxt "@action"
 msgid "Search on codesearch.kde.org"
-msgstr "Meklēt „lxr.kde.org“"
+msgstr "Meklēt codesearch.kde.org"
 
 #: src/editortab.cpp:1774 src/editortab.cpp:1819
 #, kde-format
@@ -1749,7 +1734,7 @@ msgstr "Avota teksta datnes uzmeklēšana"
 #, kde-format
 msgctxt "@action"
 msgid "Select Folder"
-msgstr "Atlasiet mapi"
+msgstr "Atlasīt mapi"
 
 #: src/editortab.cpp:1856
 #, kde-format
@@ -1802,7 +1787,7 @@ msgstr "Iestatīt vienības tekstu"
 #, kde-format
 msgctxt "@item Undo action item"
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: src/editortab_findreplace.cpp:494
 #, kde-format
@@ -1893,7 +1878,7 @@ msgstr "Rī&kskati"
 #: src/project/projectmanagerui.rc:32 src/tm/translationmemoryrui.rc:21
 #, kde-format
 msgid "Main Toolbar"
-msgstr "Galvenā rīkjosla "
+msgstr "Galvenā rīkjosla"
 
 #: src/editorview.cpp:43
 #, kde-format
@@ -1934,7 +1919,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:tab"
 msgid "Plural Form %1"
-msgstr "Daudzskaitlis %1"
+msgstr "Daudzskaitļa forma %1"
 
 #: src/editorview.cpp:240
 #, kde-format
@@ -1944,12 +1929,7 @@ msgstr "Noņemt aplaušanu"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, querySource)
 #: src/filesearch/filesearchoptions.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "Search expression for source language part.\n"
-#| "Press Ctrl+L to go to this control.\n"
-#| "Press Enter to start the search.\n"
-#| "Press Esc to stop the search."
+#, kde-format
 msgid ""
 "Search expression for source language part.\n"
 "Press Ctrl+L to go to this control.\n"
@@ -1978,10 +1958,7 @@ msgstr "Avots:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, queryTarget)
 #: src/filesearch/filesearchoptions.ui:49 src/tm/queryoptions.ui:78
-#, fuzzy, kde-format
-#| msgid ""
-#| "Search expression for target language part.\n"
-#| "Press Enter to start the search."
+#, kde-format
 msgid ""
 "Search expression for target language part.\n"
 "Press Enter to start the search."
@@ -2037,7 +2014,7 @@ msgstr "Datne"
 #, kde-format
 msgctxt "@title:tab"
 msgid "Search && Replace"
-msgstr "Meklēt un aizvietot"
+msgstr "Meklēt un aizstāt"
 
 #: src/filesearch/filesearchtab.cpp:478 src/tm/tmtab.cpp:406
 #, kde-format
@@ -2058,19 +2035,19 @@ msgstr "Atvērt datni"
 #, kde-format
 msgctxt "@title actions category"
 msgid "Search && Replace"
-msgstr "Meklēt un aizvietot"
+msgstr "Meklēt un aizstāt"
 
 #: src/filesearch/filesearchtab.cpp:722
 #, kde-format
 msgctxt "@title:window"
 msgid "Mass Replace"
-msgstr "Aizvietot viscaur"
+msgstr "Aizstāt viscaur"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/filesearch/massreplaceoptions.ui:17
 #, kde-format
 msgid "Replace:"
-msgstr "Aizvietot:"
+msgstr "Aizstāt:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: src/filesearch/massreplaceoptions.ui:27
@@ -2088,7 +2065,7 @@ msgstr "Priekšskatīt"
 #: src/filesearch/massreplaceoptions.ui:56
 #, kde-format
 msgid "Mass Replace"
-msgstr "Aizvietot viscaur"
+msgstr "Aizstāt viscaur"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, m_skipTags)
 #: src/findextension.ui:30
@@ -2130,28 +2107,29 @@ msgid ""
 "%1\n"
 "Details: %2"
 msgstr ""
+"Neizdevās saglabāt glosāriju\n"
+"%1\n"
+"Sīkāka informācija: %2"
 
 #: src/glossary/glossary.cpp:653
-#, fuzzy, kde-format
-#| msgctxt "@title actions category"
-#| msgid "Glossary"
+#, kde-format
 msgid "Glossary Error"
-msgstr "Glosārijs"
+msgstr "Glosārija kļūda"
 
 #: src/glossary/glossary.cpp:661
 #, kde-format
 msgid "The folder for the glossary does not exist."
-msgstr ""
+msgstr "Glosārija mape neeksistē."
 
 #: src/glossary/glossary.cpp:664
 #, kde-format
 msgid "The path points to a folder, not a file."
-msgstr ""
+msgstr "Ceļš norāda uz mapi, nevis datni."
 
 #: src/glossary/glossary.cpp:667
 #, kde-format
 msgid "Cannot write to file. Check permissions."
-msgstr ""
+msgstr "Nevar rakstīt datnē. Pārbaudiet atļaujas."
 
 #: src/glossary/glossarytab.cpp:88
 #, kde-format
@@ -2172,12 +2150,10 @@ msgid "Remove selected glossary entry"
 msgstr "Noņemt atlasīto glosārija ierakstu"
 
 #: src/glossary/glossarytab.cpp:306
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Define New Term"
+#, kde-format
 msgctxt "@title:window"
 msgid "Add New Term"
-msgstr "Definēt jaunu terminu"
+msgstr "Pievienot jaunu terminu"
 
 #: src/glossary/glossarytab.cpp:310
 #, kde-format
@@ -2186,17 +2162,19 @@ msgid ""
 "multiple meanings should have separate glossary entries, each corresponding "
 "to a specific definition."
 msgstr ""
+"Glosārija ieraksti atbilst atsevišķām vārda nozīmēm. Vārdiem ar vairākām "
+"nozīmēm jābūt atsevišķiem glosārija ierakstiem — katram savai noteiktai "
+"definīcijai."
 
 #: src/glossary/glossarytab.cpp:317
 #, kde-format
 msgid "English term:"
-msgstr ""
+msgstr "Angļu termins:"
 
 #: src/glossary/glossarytab.cpp:321
-#, fuzzy, kde-format
-#| msgid "Target:"
+#, kde-format
 msgid "Target term:"
-msgstr "Tulkojums:"
+msgstr "Tulkojuma termins:"
 
 #: src/glossary/glossaryview.cpp:36 src/glossary/glossaryview.cpp:43
 #, kde-format
@@ -2215,12 +2193,12 @@ msgid ""
 "New&nbsp;Term</interface>). You can specify the location of the glossary "
 "file in the project settings.</p>"
 msgstr ""
-"<p>Te būs redzami glosārija ieraksti.</p><p>Nospiežot uz īsceļa pie termina, "
-"programma terminu ievietos tulkojumā.</p><p>Izmantojiet konteksta izvēlni, "
-"lai glosārijam pievienotu jaunu ierakstu (padoms:&nbsp;iezīmējiet vārdus "
-"oriģinālā un tulkojumā, bet tad spiediet <interface>Pievienot&nbsp;"
-"jaunu&nbsp;terminu</interface>). Glosārija datnes vietu varat norādīt "
-"projekta iestatījumos.</p>"
+"<p>Te būs redzami glosārija ieraksti.</p><p>Nospiediet saīsni, kas redzama "
+"pie termina, lai ievietotu tā tulkojumu.</p><p>Izmantojiet konteksta "
+"izvēlni, lai glosārijam pievienotu jaunu ierakstu (padoms:&nbsp;pirms "
+"izsaucat <interface>Definēt&nbsp;jaunu&nbsp;terminu</interface>, iezīmējiet "
+"terminus tulkošanas vienības avota un tulkojuma laukos). Glosārija datnes "
+"vietu varat norādīt projekta iestatījumos.</p>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/glossary/termedit.ui:25
@@ -2248,7 +2226,7 @@ msgstr "Pievienot jaunu avota sinonīmu"
 #: src/tm/managedatabases.ui:47
 #, kde-format
 msgid "Remove"
-msgstr "Izņemt"
+msgstr "Noņemt"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, remEngTerm)
 #: src/glossary/termedit.ui:48
@@ -2316,11 +2294,11 @@ msgid ""
 "<br /><br />Visit <a href=\"%1\">%1</a> for information on some projects in "
 "which you can participate.</html>"
 msgstr ""
-"<html>Lai iesaistītos KDE komandā, tev nav jābūt programmētājam. Vari "
-"pievienoties arī valodu komandām, kas tulko programmu saskarnes. Tāpat vari "
-"veidot attēlus, motīvus, skaņas un uzlabot dokumentāciju. Izlem, ko vēlies!"
-"<br /><br />Lai uzzinātu vairāk par projektiem, kuros vari piedalīties, "
-"apmeklē <a href=\"%1\">%1</a>.</html>"
+"<html>Lai iesaistītos KDE komandā, jums nav jābūt programmētājam. Varat "
+"pievienoties valodu komandām, kas tulko lietotņu saskarnes. Varat arī veidot "
+"attēlus, motīvus, skaņas un uzlabot dokumentāciju. Izlemiet paši!<br /><br /"
+">Lai uzzinātu vairāk par projektiem, kuros varat piedalīties, apmeklējiet <a "
+"href=\"%1\">%1</a>.</html>"
 
 #: src/lokalizemainwindow.cpp:114
 #, kde-format
@@ -2355,7 +2333,7 @@ msgstr "„Qt Sql“ moduļi nav atrasti. Tulkošanas atmiņa nedarbosies."
 #: src/lokalizemainwindow.cpp:574 src/project/project.cpp:217
 #, kde-format
 msgid "Translation memory facility requires SQLite Qt module."
-msgstr "Tulkošanas atmiņās darbībai ir nepieciešams „SQLite Qt“ modulis."
+msgstr "Tulkošanas atmiņas darbībai ir nepieciešams „SQLite Qt“ modulis."
 
 #: src/lokalizemainwindow.cpp:574 src/project/project.cpp:217
 #, kde-format
@@ -2452,19 +2430,19 @@ msgstr "Atvērt nesenu projektu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Search && Replace"
-msgstr "Meklēt un aizvietot"
+msgstr "Meklēt un aizstāt"
 
 #: src/lokalizemainwindow.cpp:762
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Go To Next Search && Replace Entry"
-msgstr "Iet uz nākamo meklēšanas un aizvietošanas ierakstu"
+msgstr "Iet uz nākamo meklēšanas un aizstāšanas ierakstu"
 
 #: src/lokalizemainwindow.cpp:766
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Widget Text Capture"
-msgstr "Logdaļu teksta tveršana"
+msgstr "Logrīku teksta tveršana"
 
 #: src/lokalizemainwindow.cpp:777
 #, kde-format
@@ -2474,7 +2452,7 @@ msgstr "&Loga krāsu shēma"
 #: src/lokalizemainwindow.cpp:780
 #, kde-format
 msgid "Toggle Menu Bar"
-msgstr ""
+msgstr "Ieslēgt/izslēgt izvēļņu joslu"
 
 #: src/lokalizemainwindow.cpp:973
 #, kde-format
@@ -2483,7 +2461,7 @@ msgid ""
 "Error opening the following files:\n"
 "\n"
 msgstr ""
-"Kļūda atverot datnes:\n"
+"Kļūda, atverot šīs datnes:\n"
 "\n"
 
 #. i18n: ectx: Menu (project)
@@ -2505,7 +2483,7 @@ msgid ""
 "Do not translate what had already been translated."
 msgstr ""
 "Datorizētās tulkošanas sistēma.\n"
-"Ļaut netulkot to, kas jau reiz ir iztulkots."
+"Netulkojiet to, kas jau reiz ir iztulkots."
 
 #: src/main.cpp:76
 #, kde-format
@@ -2572,7 +2550,7 @@ msgstr "Viesturs Zarins"
 #: src/main.cpp:88
 #, kde-format
 msgid "project tree merging translation+templates"
-msgstr "tulkojumu un sagatavju sapludināšana projektu kokā"
+msgstr "tulkojumu un veidņu sapludināšana projektu kokā"
 
 #: src/main.cpp:89
 #, kde-format
@@ -2652,7 +2630,7 @@ msgstr "Neskenēt projekta datnes."
 #: src/main.cpp:102
 #, kde-format
 msgid "Load specified project."
-msgstr "Atvērt noradīto projektu."
+msgstr "Ielādēt norādīto projektu."
 
 #: src/main.cpp:103
 #, kde-format
@@ -2745,7 +2723,7 @@ msgstr "<b>„LanguageTool“ piezīmes:</b>"
 #, kde-format
 msgctxt "@info translation unit metadata"
 msgid "<b>Phase:</b><br>"
-msgstr "<br><b>Frāze:</b><br>"
+msgstr "<b>Posms:</b><br>"
 
 #: src/msgctxtview.cpp:144
 #, kde-format
@@ -2775,7 +2753,7 @@ msgstr "No:"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Save empty note to remove it"
-msgstr "Saglabājiet tukšu komentāru, lai to izņemtu"
+msgstr "Saglabājiet tukšu komentāru, lai to noņemtu"
 
 #: src/noteeditor.cpp:46
 #, kde-format
@@ -2872,7 +2850,7 @@ msgstr "Process (mainīs arī jūsu lomu):"
 #, kde-format
 msgctxt "@item Undo action item"
 msgid "Edit phases"
-msgstr "Rediģēšanas posmi"
+msgstr "Rediģēt posmus"
 
 #. i18n: ectx: label, entry, group (Identity)
 #: src/prefs/lokalize.kcfg:13
@@ -2902,7 +2880,7 @@ msgstr "Tulkotāja vārds tulkošanas valodā"
 #: src/prefs/lokalize.kcfg:27
 #, kde-format
 msgid "Override Language Team"
-msgstr "Pārrakstīt valodas komandu"
+msgstr "Pārdefinēt valodas komandu"
 
 #. i18n: ectx: whatsthis, entry, group (Identity)
 #: src/prefs/lokalize.kcfg:28
@@ -2940,7 +2918,7 @@ msgstr "Noklusējuma valodas kods jauniem projektiem"
 #: src/prefs/lokalize.kcfg:54 src/prefs/lokalize.kcfg:55
 #, kde-format
 msgid "Default mailing list for new projects"
-msgstr "Noklusējuma adresātu saraksts jauniem projektiem"
+msgstr "Noklusējuma vēstkopa jauniem projektiem"
 
 #. i18n: ectx: label, entry (CleverEditing), group (Appearance)
 #. i18n: ectx: label, entry (OnFlySpellCheck), group (Appearance)
@@ -2982,7 +2960,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/prefs/prefs.cpp:105
 #, kde-format
@@ -3062,7 +3040,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:tab"
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #: src/prefs/prefs.cpp:256
 #, kde-format
@@ -3135,10 +3113,7 @@ msgstr "Izcelt atstarpes teksta beigās"
 
 #. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_MouseWheelGo)
 #: src/prefs/prefs_editor.ui:32
-#, fuzzy, kde-format
-#| msgid ""
-#| "If set, mouse wheel goes to previous or next unit, otherwise it scrolls "
-#| "text"
+#, kde-format
 msgid ""
 "If set, mouse wheel goes to previous or next unit, otherwise it scrolls text"
 msgstr ""
@@ -3147,16 +3122,7 @@ msgstr ""
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_MouseWheelGo)
 #: src/prefs/prefs_editor.ui:35
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html>When this option is enabled, the mouse wheel is used to go to the "
-#| "previous or next translation unit (without modifier keys). Modifier keys "
-#| "can be used to change this behavior. Use:<ul><li><b>Shift</b> to scroll "
-#| "within the text of the current unit,</li><li><b>Ctrl+Shift</b> to go to "
-#| "previous or next non-ready unit,</li><li><b>Ctrl</b> to go to previous or "
-#| "next non-ready not empty unit,</li><li><b>Alt</b> to go to previous or "
-#| "next untranslated unit.</li></ul>When the option is disabled, the mouse "
-#| "wheel scrolls within the text of the current translation unit.</html>"
+#, kde-format
 msgid ""
 "<html>When this option is enabled, the mouse wheel is used to go to the "
 "previous or next translation unit (without modifier keys). Modifier keys can "
@@ -3174,8 +3140,8 @@ msgstr ""
 "li><li><b>Ctrl+Shift</b>, lai ietu uz iepriekšējo vai nākamo negatavo "
 "vienību, </li><li><b>Ctrl</b>, lai ietu uz iepriekšējo vai nākamo negatavo "
 "netukšo vienību, </li><li><b>Alt</b>, lai ietu uz iepriekšējo vai nākamo "
-"netulkoto vienību.</li></ul>Kad šī opcija ir izslēgta, peles rullītis pārtin "
-"pašreizējās tulkojamās vienības tekstu.</html>"
+"netulkoto vienību.</li></ul>Kad šī opcija ir izslēgta, peles rullītis ritina "
+"pašreizējās tulkošanas vienības tekstu.</html>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_MouseWheelGo)
 #: src/prefs/prefs_editor.ui:38
@@ -3187,7 +3153,7 @@ msgstr "Peles rullītis iet uz iepriekšējo vai nākamo tulkošanas ierakstu"
 #: src/prefs/prefs_editor.ui:45
 #, kde-format
 msgid "Set 'approved' status automatically when editing started"
-msgstr "Automātiski iestata „apstiprināts“ statusu, sākot rediģēšanu"
+msgstr "Automātiski iestatīt „apstiprināts“ statusu, sākot rediģēšanu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_VisualizeSeparators)
 #: src/prefs/prefs_editor.ui:65
@@ -3226,7 +3192,7 @@ msgstr "Automātiski pārveidot XML īpašās rakstzīmes TS datnēs"
 #: src/prefs/prefs_general.ui:45
 #, kde-format
 msgid "Restore the previously opened files when launching Lokalize"
-msgstr "Atjaunojiet iepriekš atvērtās datnes, palaižot „Lokalize“"
+msgstr "Atjaunot iepriekš atvērtās datnes, palaižot „Lokalize“"
 
 #. i18n: ectx: property (toolTip), widget (QLabel, l2)
 #: src/prefs/prefs_general.ui:54
@@ -3306,19 +3272,19 @@ msgstr "Ievadiet jūsu vārdu un uzvārdu angļu valodā"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "&Default mailing list:"
-msgstr "&Noklusējuma adresātu saraksts:"
+msgstr "&Noklusējuma vēstkopa:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_DefaultMailingList)
 #: src/prefs/prefs_identity.ui:94
 #, kde-format
 msgid "The email of your team mailing list"
-msgstr "Jūsu tulkošanas komandas adresātu saraksta e-pasta adrese"
+msgstr "Jūsu tulkošanas komandas vēstkopas e-pasta adrese"
 
 #. i18n: ectx: property (whatsThis), widget (QLineEdit, kcfg_DefaultMailingList)
 #: src/prefs/prefs_identity.ui:97
 #, kde-format
 msgid "Write the email of your translating team mailing list"
-msgstr "Ievadiet jūsu tulkošanas komandas adresātu saraksta e-pasta adresi"
+msgstr "Ievadiet jūsu tulkošanas komandas vēstkopas e-pasta adresi"
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, DefaultLangCode)
 #: src/prefs/prefs_identity.ui:104
@@ -3432,9 +3398,9 @@ msgid ""
 "following placeholders in order to set-up the commands: %u is the entry "
 "number, %f is the file name. For instance: posieve -u %u check-rules %f"
 msgstr ""
-"„Pology“ komanda atsevišķa ieraksta pārbaudei. Komandau izmantojiet šos "
+"„Pology“ komanda atsevišķa ieraksta pārbaudei. Komandās izmantojiet šos "
 "vietturus: %u ir ieraksta numurs, %f ir datnes nosaukums. Piemēram, „posieve "
-"-u %u check-rules %f“."
+"-u %u check-rules %f“"
 
 #. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_PologyCommandEntry)
 #: src/prefs/prefs_pology.ui:44
@@ -3459,9 +3425,9 @@ msgid ""
 "should include \"-s lokalize\", placeholder %f is the file name. For "
 "instance: posieve -s lokalize check-rules %f"
 msgstr ""
-"„Pology“ komanda visas datnes pārbaudei. Šai komandai datnes nosaukumā ir "
-"jāiekļauj „-s lokalize“, bet vietturis %s ir datnes nosaukums. Piemēram, "
-"„posieve -s lokalize check-rules %f“"
+"„Pology“ komanda visas datnes pārbaudei. Šai komandai ir jāiekļauj „-s "
+"lokalize“, vietturis %f ir datnes nosaukums. Piemēram, „posieve -s lokalize "
+"check-rules %f“"
 
 #. i18n: ectx: property (toolTip), widget (QPlainTextEdit, kcfg_PologyCommandFile)
 #: src/prefs/prefs_pology.ui:70
@@ -3480,7 +3446,7 @@ msgstr "Ierakstiet „Pology“ komandu visas datnes pārbaudei"
 #: src/prefs/prefs_tm.ui:45
 #, kde-format
 msgid "If checked, get translation memory suggestions "
-msgstr "Ja ieslēgts, ielādē tulkošanas atmiņas ieteikumus "
+msgstr "Ja ieslēgts, ielādēt tulkošanas atmiņas ieteikumus "
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_PrefetchTM)
 #: src/prefs/prefs_tm.ui:48
@@ -3489,7 +3455,7 @@ msgid ""
 "If this is checked, the program will fetch translation memories as soon as "
 "you open a file."
 msgstr ""
-"Ja ieslēgts, programma sāks ielādēt ieteikumus no tulkošanas atmiņas jau "
+"Ja ieslēgts, lietotne sāks ielādēt ieteikumus no tulkošanas atmiņas jau "
 "datnes atvēršanas brīdī."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_PrefetchTM)
@@ -3548,7 +3514,7 @@ msgstr "Pievienot vai atjaunot rediģētos tekstus tulkošanas atmiņai"
 #: src/prefs/prefs_tm.ui:145
 #, kde-format
 msgid "Add opened files to translation memory automatically"
-msgstr "Automātiski pievieno atvērtās datnes „Lokalize“ tulkošanas atmiņai"
+msgstr "Automātiski pievienot atvērtās datnes tulkošanas atmiņai"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_DeleteFromTMOnMissing)
 #: src/prefs/prefs_tm.ui:152
@@ -3577,7 +3543,7 @@ msgstr "Paātrinātājs:"
 #: src/project/prefs_project_advanced.ui:33
 #, kde-format
 msgid "Usually '&', but may also be '_' for GTK apps."
-msgstr "Parasti „&“, bet GTK programmās var būt arī „_“."
+msgstr "Parasti „&“, bet GTK lietotnēs var būt arī „_“."
 
 #. i18n: ectx: property (text), widget (QLabel, l1)
 #: src/project/prefs_project_advanced.ui:40
@@ -3588,16 +3554,7 @@ msgstr "Marķējums:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_Markup)
 #: src/project/prefs_project_advanced.ui:57
-#, fuzzy, kde-format
-#| msgid ""
-#| "Regular expression of markup. It is used for translation memory matching "
-#| "and for 'Insert tag' feature.\n"
-#| "\n"
-#| "A default value (suitable for XML-based texts) is:\n"
-#| "(<[^>]+>)+|(&[A-Za-z_:][A-Za-z0-9_\\.:-]*;)+\n"
-#| "\n"
-#| "It is only used for gettext PO files, as XLIFF format has its own way of "
-#| "specifying where markup is."
+#, kde-format
 msgid ""
 "Regular expression of markup. It is used for translation memory matching and "
 "for 'Insert tag' feature.\n"
@@ -3611,11 +3568,11 @@ msgstr ""
 "Regulāra izteiksme marķējumam. To izmanto tulkošanas atmiņas atbilstību "
 "atrašanai un „Ievietot birku“ iespējai.\n"
 "\n"
-"Noklusējuma vērtība (der XML bāzētiem tekstiem) ir:\n"
-"(<[^>]+>)+|(&[A-Za-z_:][A-Za-z0-9_\\.:-]*;)+\n"
+"Noklusējuma vērtība (der XML bāzētiem tekstiem) ir: (<[^>]+>)+|(&[A-Za-z_:]"
+"[A-Za-z0-9_\\.:-]*;)+\n"
 "\n"
-"Tas tiek izmantots tikai „gettext“ PO datnēm, bet XLIFF formātam ir savs "
-"veids, kā norādīt, kas ir marķējums."
+"To izmanto tikai „gettext“ PO datnēm, jo XLIFF formātam ir savs veids, kā "
+"norādīt, kur ir marķējums."
 
 #. i18n: ectx: property (text), widget (QLabel, l2)
 #: src/project/prefs_project_advanced.ui:64
@@ -3633,7 +3590,7 @@ msgid ""
 "doesn't change anything."
 msgstr ""
 "Platums automātiskai „msgfmt“ veida vārdu aplaušanai. Izmantojiet „0“ "
-"vērtību, lai izslēgtu vārdu aplaušanu. Izmantojiet -1, kad tulkojiet „KDE PO "
+"vērtību, lai izslēgtu vārdu aplaušanu. Izmantojiet -1, kad tulkojat „KDE PO "
 "Summit“. 1 līdz 3 neko nemaina."
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
@@ -3647,18 +3604,11 @@ msgstr "Ceļi"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Template files folder:"
-msgstr "Sagatavju datņu mape:"
+msgstr "Veidņu datņu mape:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, potBaseDir)
 #: src/project/prefs_project_advanced.ui:120
-#, fuzzy, kde-format
-#| msgid ""
-#| "Usually your translation project will be a subproject of a project\n"
-#| "for translating same texts into multiple languages.\n"
-#| "\n"
-#| "Set this to path of a folder containing empty translation files\n"
-#| "(i.e. files without translation into any language)\n"
-#| "shared among all subprojects."
+#, kde-format
 msgid ""
 "Usually your translation project will be a subproject of a project for "
 "translating same texts into multiple languages.\n"
@@ -3666,12 +3616,11 @@ msgid ""
 "Set this to path of a folder containing empty translation files (i.e. files "
 "without translation into any language) shared among all subprojects."
 msgstr ""
-"Parasti tulkošanas projekts būs apakšprojekts projektam, kas vienu un to "
-"pašu tekstu tulko dažādās valodās,\n"
+"Parasti tulkošanas projekts būs apakšprojekts projektam, kas vienus un tos "
+"pašus tekstus tulko vairākās valodās.\n"
 "\n"
-"Šo ceļu iestatiet uz mapi, kas satur visiem projektiem\n"
-"kopīgās tukšās tulkošanas datnes,\n"
-"(t.i., datnes bez tulkojuma kādā valodā)."
+"Iestatiet šo ceļu uz mapi, kas satur visiem apakšprojektiem kopīgās tukšās "
+"tulkojumu datnes (t. i., datnes bez tulkojuma kādā valodā)."
 
 #. i18n: ectx: property (text), widget (QLabel, l4)
 #: src/project/prefs_project_advanced.ui:127
@@ -3682,23 +3631,7 @@ msgstr "Atzara mape:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, branchDir)
 #: src/project/prefs_project_advanced.ui:153
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "This setting is for Sync Mode.\n"
-#| "\n"
-#| "Sync Mode may be used to make changes to translation\n"
-#| "for two branches simultaneously.\n"
-#| "\n"
-#| "Set this to path that corresponds to root folder of the branch project,\n"
-#| "and Secondary Sync view will automatically open files from branch.\n"
-#| "Then, each time you make changes in files of your main branch,\n"
-#| "they will automatically be replicated to the branch\n"
-#| "(of course, if it contains the same English string).\n"
-#| "\n"
-#| "See documentation for more details."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3718,15 +3651,13 @@ msgid ""
 msgstr ""
 "Šis ir sinhronizācijas režīma iestatījums.\n"
 "\n"
-"Sinhronizācijas režīmu var izmantot, lai veiktu tulkojumu izmaiņas\n"
+"Sinhronizācijas režīmu var izmantot, lai veiktu tulkojumu izmaiņas "
 "vienlaicīgi divos atzaros.\n"
 "\n"
-"Šo ceļu iestatiet uz atzara projekta saknes mapi,\n"
-"bet „Sekundārās sinhronizācijas“ skats automātiski atvērs datnes no šī "
-"atzara.\n"
-"Tad, katrreiz veicot izmaiņas galvenajā atzarā,\n"
-"tās tiks automātiski pievienotas otram atzaram\n"
-"(protams, ja tajā ir tāda pati angliskā virkne).\n"
+"Šo ceļu iestatiet uz atzara projekta saknes mapi, bet „Sekundārās "
+"sinhronizācijas“ skats automātiski atvērs datnes no šī atzara. Tad, katrreiz "
+"veicot izmaiņas galvenā atzara datnēs, tās tiks automātiski pārnestas uz "
+"otru atzaru (protams, ja tajā ir tāda pati angliskā virkne).\n"
 "\n"
 "Vairāk informācijas lasiet dokumentācijā."
 
@@ -3735,23 +3666,11 @@ msgstr ""
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Branch template files folder:"
-msgstr "Zara veidņu datņu mape:"
+msgstr "Atzara veidņu datņu mape:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, potBranchDir)
 #: src/project/prefs_project_advanced.ui:184
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "This setting is for Sync Mode.\n"
-#| "\n"
-#| "Sync Mode may be used to make changes to translation\n"
-#| "for two branches simultaneously.\n"
-#| "\n"
-#| "Set this to path that corresponds to root folder of the branch project "
-#| "templates folder,\n"
-#| "and Secondary Sync view will automatically create files from branch."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3767,12 +3686,11 @@ msgid ""
 msgstr ""
 "Šis ir sinhronizācijas režīma iestatījums.\n"
 "\n"
-"Sinhronizācijas režīmu var izmantot, lai veiktu tulkojumu izmaiņas\n"
+"Sinhronizācijas režīmu var izmantot, lai veiktu tulkojumu izmaiņas "
 "vienlaicīgi divos atzaros.\n"
 "\n"
-"Šo ceļu iestatiet uz atzara projekta saknes mapi,\n"
-"bet „Sekundārās sinhronizācijas“ skats automātiski atvērs datnes no šī "
-"atzara."
+"Šo ceļu iestatiet uz atzara projekta veidņu mapes saknes mapi, bet "
+"„Sekundārās sinhronizācijas“ skats automātiski izveidos datnes no šī atzara."
 
 #. i18n: ectx: property (text), widget (QLabel, l6)
 #: src/project/prefs_project_advanced.ui:191
@@ -3783,23 +3701,7 @@ msgstr "Alternatīvo tulkojumu mape:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, altDir)
 #: src/project/prefs_project_advanced.ui:217
-#, fuzzy, kde-format
-#| msgctxt ""
-#| "this message contains text from documentation, so use its translation "
-#| "when you're translating docs"
-#| msgid ""
-#| "Set this to path of a folder with structure similar to Root Folder.\n"
-#| "\n"
-#| "On each translation file open, a corresponding file in Alternate "
-#| "translations directory will be looked up and,\n"
-#| "if it is found, it will be used for Alternate Translations view.\n"
-#| "\n"
-#| "You will likely want to use translations of another target language (i.e. "
-#| "another subproject), which is close to yours.\n"
-#| "Also, you can use other subproject's translations either immediately, or "
-#| "have them pretranslated to your language by machine.\n"
-#| "\n"
-#| "See documentation for more details."
+#, kde-format
 msgctxt ""
 "this message contains text from documentation, so use its translation when "
 "you're translating docs"
@@ -3817,15 +3719,15 @@ msgid ""
 "\n"
 "See documentation for more details."
 msgstr ""
-"Iestatiet šo ceļu uz mapi ar saknes mapei līdzīgu datņu struktūru.\n"
+"Iestatiet šo ceļu uz mapi ar saknes mapei līdzīgu struktūru.\n"
 "\n"
-"Katram atvērtajam tulkojumu failam tiks atrasts atbilstošais fails "
-"alternatīvo tulkojumu mapē un izmantots alternatīvo tulkojumu skatā.\n"
+"Katrreiz, atverot tulkojuma datni, alternatīvo tulkojumu mapē tiks meklēta "
+"atbilstošā datne un, ja tā tiks atrasta, tā tiks izmantota alternatīvo "
+"tulkojumu skatā.\n"
 "\n"
-"Šeit noderīgi ir norādīt tulkojumus uz citu valodu (t.i. citu "
-"apakšprojektu), kas ir tuva jūsējai.\n"
-"Varat kopēt cita projekta tulkojumus, vai automātiski ievietot tos "
-"tulkojumos ar mašīntulkošanas palīdzību.\n"
+"Visticamāk, vēlēsieties izmantot tulkojumus citā tulkojuma valodā (t. i., "
+"citu apakšprojektu), kas ir tuva jūsējai. Citu apakšprojektu tulkojumus "
+"varat izmantot arī tieši vai arī tos iepriekš mašīntulkot savā valodā.\n"
 "\n"
 "Vairāk informācijas lasiet dokumentācijā."
 
@@ -3869,25 +3771,17 @@ msgstr "Tulkojuma valoda:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_ProjectID)
 #: src/project/prefs_projectmain.ui:43
-#, fuzzy, kde-format
-#| msgid ""
-#| "Project ID is used to differentiate translation memories of absolutely "
-#| "different projects and languages.\n"
-#| "\n"
-#| "For example, if you have several projects for translating KDE "
-#| "applications\n"
-#| "(e.g. they are in different repositories), use same ID for all of them."
+#, kde-format
 msgid ""
 "Project ID is used to differentiate translation memories of absolutely "
 "different projects and languages. For example, if you have several projects "
 "for translating KDE applications (e.g. they are in different repositories), "
 "use same ID for all of them."
 msgstr ""
-"Projekta ID izmanto, lai atdalītu dažādu projektu un valodu tulkošanas "
-"atmiņas.\n"
-"\n"
-"Piemēram, ja jums ir vairāki projekti KDE programmu tulkošanai\n"
-"(t.i., tās atrodas dažādās krātuvēs), lietojiet tiem vienādu ID."
+"Projekta ID izmanto, lai atdalītu pilnīgi atšķirīgu projektu un valodu "
+"tulkošanas atmiņas. Piemēram, ja jums ir vairāki projekti KDE lietotņu "
+"tulkošanai (piemēram, tās atrodas dažādos repozitorijos), lietojiet visiem "
+"tiem vienādu ID."
 
 #. i18n: ectx: property (toolTip), widget (KComboBox, LangCode)
 #: src/project/prefs_projectmain.ui:56
@@ -3900,7 +3794,7 @@ msgstr "Projekta tulkojuma valoda."
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Mailing list:"
-msgstr "Adresātu saraksts:"
+msgstr "Vēstkopa:"
 
 #. i18n: ectx: property (text), widget (QLabel, l3)
 #: src/project/prefs_projectmain.ui:89
@@ -3911,17 +3805,13 @@ msgstr "ID:"
 
 #. i18n: ectx: property (toolTip), widget (KUrlRequester, poBaseDir)
 #: src/project/prefs_projectmain.ui:114
-#, fuzzy, kde-format
-#| msgid ""
-#| "This is main setting. Set this to path of a folder with translation "
-#| "files\n"
-#| "for your project (or a subproject for your target language)."
+#, kde-format
 msgid ""
 "This is main setting. Set this to path of a folder with translation files "
 "for your project (or a subproject for your target language)."
 msgstr ""
-"Šis ir galvenais iestatījums. Iestatiet to uz mapi ar jūsu projekta\n"
-"tulkojuma datnēm (vai ar apakšprojektu tulkojuma valodai)."
+"Šis ir galvenais iestatījums. Iestatiet to uz mapi ar jūsu projekta "
+"tulkojumu datnēm (vai apakšprojekta datnēm jūsu tulkojuma valodā)."
 
 #. i18n: ectx: property (text), widget (QLabel, l1)
 #: src/project/prefs_projectmain.ui:137
@@ -3940,7 +3830,7 @@ msgstr "Automātiski"
 #: src/project/prefs_projectmain.ui:156
 #, kde-format
 msgid "Application"
-msgstr "Programma"
+msgstr "Lietotne"
 
 #. i18n: ectx: property (text), item, widget (KComboBox, kcfg_LanguageSource)
 #: src/project/prefs_projectmain.ui:161
@@ -3957,7 +3847,7 @@ msgstr "Valodas komanda:"
 #: src/project/project.cpp:371
 #, kde-format
 msgid "Scanning folders with source files"
-msgstr "Skenē mapi ar avota datnēm"
+msgstr "Skenē mapes ar avota datnēm"
 
 #: src/project/project.cpp:371
 #, kde-format
@@ -3986,7 +3876,7 @@ msgstr "Lietotāja valodas komanda „Lokalize“ iestatījumos"
 #: src/project/projectbase.kcfg:37
 #, kde-format
 msgid "Override Lokalize Language Team"
-msgstr "Pārrakstīt „Lokalize“ valodas komandu"
+msgstr "Pārdefinēt „Lokalize“ valodas komandu"
 
 #. i18n: ectx: label, entry (ProjLangTeam), group (General)
 #: src/project/projectbase.kcfg:43
@@ -4004,7 +3894,7 @@ msgstr "PO datņu (tulkojumu) pamata mape"
 #: src/project/projectbase.kcfg:64
 #, kde-format
 msgid "The base directory for POT files (templates to be translated)"
-msgstr "POT datņu (tulkošanas sagatavju) pamata mape"
+msgstr "POT datņu (tulkošanas veidņu) pamata mape"
 
 #. i18n: ectx: label, entry (GlossaryTbx), group (General)
 #: src/project/projectbase.kcfg:73
@@ -4072,7 +3962,7 @@ msgstr "Komentārs"
 #, kde-format
 msgctxt "@title:column"
 msgid "Template Revision"
-msgstr "Sagataves versija"
+msgstr "Veidnes versija"
 
 #: src/project/projectmodel.cpp:487
 #, kde-format
@@ -4090,13 +3980,13 @@ msgstr "Projekta kopskats"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Previous Template Only"
-msgstr "Tikai iepriekšējā sagatave"
+msgstr "Tikai iepriekšējā veidne"
 
 #: src/project/projecttab.cpp:129
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Next Template Only"
-msgstr "Tikai nākamā sagatave"
+msgstr "Tikai nākamā veidne"
 
 #: src/project/projecttab.cpp:134
 #, kde-format
@@ -4117,27 +4007,22 @@ msgid "Hide Completed Items"
 msgstr "Slēpt pabeigtos vienumus"
 
 #: src/project/projecttab.cpp:142
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Hide fully translated files and folders"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Hide fully translated files and folders"
 msgstr "Slēpt pilnībā iztulkotas datnes un mapes"
 
 #: src/project/projecttab.cpp:150
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "Next Untranslated"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Expand Untranslated Folders"
-msgstr "Nākamais netulkotais"
+msgstr "Izvērst netulkotās mapes"
 
 #: src/project/projecttab.cpp:151
-#, fuzzy, kde-format
-#| msgid "Prefetch for the next untranslated"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Open the directory tree to untranslated files"
-msgstr "Iepriekš ielādēt nākamo netulkoto"
+msgstr "Izvērst mapju koku līdz netulkotajām datnēm"
 
 #: src/project/projecttab.cpp:193
 #, kde-format
@@ -4189,7 +4074,7 @@ msgstr "Projekta datnes komentārs"
 #: src/project/projecttab.cpp:234
 #, kde-format
 msgid "Input a comment for this project file:"
-msgstr "Ieraksties komentāru šai projekta datnei:"
+msgstr "Ievadiet komentāru šai projekta datnei:"
 
 #: src/project/projecttab.cpp:300
 #, kde-format
@@ -4210,7 +4095,7 @@ msgid ""
 "Opening a large number of files at the same time can make Lokalize "
 "unresponsive."
 msgstr ""
-"Daudzu lielu datņu vienlaicīga atvēršana „Lokalize“ var padarīt nereaģējošu."
+"Liela datņu skaita vienlaicīga atvēršana var padarīt „Lokalize“ nereaģējošu."
 
 #: src/project/projecttab.cpp:321
 #, kde-format
@@ -4411,7 +4296,7 @@ msgstr "Pievienot"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove"
-msgstr "Izņemt"
+msgstr "Noņemt"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/tm/queryoptions.ui:32
@@ -4421,17 +4306,13 @@ msgstr "Tulkošanas atmiņa:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, querySource)
 #: src/tm/queryoptions.ui:70
-#, fuzzy, kde-format
-#| msgid ""
-#| "Search expression for source language part.\n"
-#| "Press Enter to start the search.\n"
-#| "Press Ctrl+L to go to this control."
+#, kde-format
 msgid ""
 "Search expression for source language part.\n"
 "Press Enter to start the search.\n"
 "Press Ctrl+L to go to this control."
 msgstr ""
-"Meklēšanas izteiksme oriģinālajam tekstam.\n"
+"Meklēšanas izteiksme tekstam avota valodā.\n"
 "Nospiediet „Enter“, lai sāktu meklēt.\n"
 "Nospiediet „Ctrl+L“, lai pārietu uz šo vadīklu."
 
@@ -4601,13 +4482,13 @@ msgstr "Dubultklikšķis uz jebkura vārda pievieno to tulkojumam"
 #, kde-format
 msgctxt "@item Undo action"
 msgid "Batch translation memory filling"
-msgstr "Masveida tulkošanas atmiņas aizpildīšana"
+msgstr "Tulkošanas atmiņas aizpildīšana pakešrežīmā"
 
 #: src/tm/tmview.cpp:333
 #, kde-format
 msgctxt "@info"
 msgid "Batch translation has been completed."
-msgstr "Masveida tulkošana ir pabeigta."
+msgstr "Pakeštulkošana ir pabeigta."
 
 #: src/tm/tmview.cpp:339
 #, kde-format
@@ -4619,7 +4500,7 @@ msgstr "Netika atrasts neviens ieteikums ar precīzu sakritību."
 #, kde-format
 msgctxt "@info"
 msgid "Batch translation has been scheduled."
-msgstr "Masveida tulkošana ir ieplānota."
+msgstr "Pakeštulkošana ir ieplānota."
 
 #: src/tm/tmview.cpp:495
 #, kde-format
@@ -4674,7 +4555,7 @@ msgstr "šis"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "File: %1<br />Addition date: %2"
-msgstr "Datne: %1<br /> Pievienošanas datums: %2"
+msgstr "Datne: %1<br />Pievienošanas datums: %2"
 
 #: src/tm/tmview.cpp:580
 #, kde-format
@@ -4706,20 +4587,20 @@ msgid ""
 "<html>Do you really want to remove this entry:<br/><i>%1</i><br/>from "
 "translation memory %2?</html>"
 msgstr ""
-"<html>Vai tiešām vēlaties izņemt šo ierakstu:<br/><i>%1</i><br/>no "
+"<html>Vai tiešām vēlaties noņemt šo ierakstu:<br/><i>%1</i><br/>no "
 "tulkošanas atmiņas „%2“?</html>"
 
 #: src/tm/tmview.cpp:603
 #, kde-format
 msgctxt "@title:window"
 msgid "Translation Memory Entry Removal"
-msgstr "Tulkošanas atmiņas ieraksta izņemšana"
+msgstr "Tulkošanas atmiņas ieraksta noņemšana"
 
 #: src/tm/tmview.cpp:648
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove this entry"
-msgstr "Izņemt šo ierakstu"
+msgstr "Noņemt šo ierakstu"
 
 #: src/tm/tmview.cpp:651
 #, kde-format
@@ -4731,7 +4612,7 @@ msgstr "Atvērt datni, kas satur ierakstu"
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Remove this missing file from the translation memory"
-msgstr "No tulkošanas atmiņas izņemt šo trūkstošo datni"
+msgstr "No tulkošanas atmiņas noņemt šo trūkstošo datni"
 
 #: src/tm/tmview.cpp:675
 #, kde-format
@@ -4739,14 +4620,14 @@ msgid ""
 "<html>Do you really want to remove this missing file:<br/><i>%1</i><br/>from "
 "translation memory %2?</html>"
 msgstr ""
-"<html>Vai vēlaties izņemt trūkstošo datni:<br/><i>%1</i><br/>no tulkošanas "
+"<html>Vai vēlaties noņemt trūkstošo datni:<br/><i>%1</i><br/>no tulkošanas "
 "atmiņas „%2“?</html>"
 
 #: src/tm/tmview.cpp:679
 #, kde-format
 msgctxt "@title:window"
 msgid "Translation Memory Missing File Removal"
-msgstr "Trūkstošas datnes izņemšana no tulkošanas atmiņas"
+msgstr "Trūkstošas datnes noņemšana no tulkošanas atmiņas"
 
 #: src/tm/tmview.cpp:962
 #, kde-format
@@ -4758,24 +4639,11 @@ msgstr "Tulkošanas atmiņas ieteikuma izmantošana"
 #, kde-format
 msgctxt "@title"
 msgid "Widget Text Capture"
-msgstr "Logdaļu teksta tveršana"
+msgstr "Logrīku teksta tveršana"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: src/tools/widgettextcaptureconfig.ui:26
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html>\n"
-#| "<p align=\"justify\">To facilitate KDE translation, Lokalize can capture "
-#| "text from applications' user interfaces and search for translation files "
-#| "containing the text.</p>\n"
-#| "<p align=\"justify\">When enabled, the capture can be initiated by middle "
-#| "mouse clicking on any non-editable GUI element (widget). After that, "
-#| "switch to the Lokalize window and choose the entry with this text. Even "
-#| "if several files contain the same string, the right one will be chosen in "
-#| "most cases.</p>\n"
-#| "<p align=\"justify\">Remember that you need to have an up-to-date actual "
-#| "translation memory with all translation files indexed for this feature to "
-#| "work.</p></html>"
+#, kde-format
 msgid ""
 "<html>\n"
 "<p align=\"justify\">To facilitate KDE translation, Lokalize can capture "
@@ -4791,11 +4659,11 @@ msgid ""
 "work.</p></html>"
 msgstr ""
 "<html>\n"
-"<p align=\"justify\">Lai veicinātu KDE tulkošanu, „Lokalize“ spēj savākt "
-"tekstu no programmas lietotāja saskarnes un meklēt tulkojumu datnes, kas "
-"satur šo tekstu.</p>\n"
+"<p align=\"justify\">Lai atvieglotu KDE tulkošanu, „Lokalize“ spēj savākt "
+"tekstu no lietotņu lietotāja saskarnes un meklēt tulkojumu datnes, kas satur "
+"šo tekstu.</p>\n"
 "<p align=\"justify\">Kad ieslēgts, savākšanu var sākt, noklikšķinot ar peles "
-"vidējo pogu uz jebkura nerediģējama saskarnes elementa (logdaļas). Pēc tam "
+"vidējo pogu uz jebkura nerediģējama saskarnes elementa (logrīka). Pēc tam "
 "pārslēdzieties uz „Lokalize“ logu un izvēlieties ierakstu ar šo tekstu. Pat "
 "gadījumā, ja virkne ir sastopama vairākās datnēs, vairumā gadījumu tiks "
 "atrasta pareizā.</p>\n"
@@ -4837,7 +4705,7 @@ msgstr "Meklēt izvēlēto tekstu tulkošanas atmiņā"
 #, kde-format
 msgctxt "@item Undo action item"
 msgid "Replace text"
-msgstr "Aizvietot tekstu"
+msgstr "Aizstāt tekstu"
 
 #: src/xlifftextedit.cpp:995
 #, kde-format
@@ -4847,7 +4715,7 @@ msgstr "pareizrakstības pārbaude nav pieejama"
 #: src/xlifftextedit.cpp:1011
 #, kde-format
 msgid "An error was reported: %1"
-msgstr "Programma ziņo par kļūdu: %1"
+msgstr "Ziņots par kļūdu: %1"
 
 #: src/xlifftextedit.cpp:1171
 #, kde-format
@@ -4894,8 +4762,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ msgstr "−"
 
 #, fuzzy
-#~| msgctxt "@action"
-#~| msgid "Open Project"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Open Project"
 #~ msgstr "Atvērt projektu"
@@ -5034,7 +4900,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ msgstr "Alternatīvie tulkojumi"
 
 #, fuzzy
-#~| msgid "bug fixing and improvements"
 #~ msgid "bug fixing and improvments"
 #~ msgstr "kļūdu labojumi un uzlabojumi"
 
@@ -5079,7 +4944,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ "tekstu."
 
 #, fuzzy
-#~| msgid "Local"
 #~ msgid "Locally"
 #~ msgstr "Lokāla"
 
@@ -5092,8 +4956,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ msgstr "Atvērt"
 
 #, fuzzy
-#~| msgctxt "@action:inmenu"
-#~| msgid "Insert WebQuery result # %1"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Insert WebQuery result #%1"
 #~ msgstr "Ievietot tīmekļa vaicājuma rezultātu # %1"
@@ -5122,7 +4984,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ msgstr "Masveida tulkošana"
 
 #, fuzzy
-#~| msgid "Remove"
 #~ msgctxt "Button label"
 #~ msgid "Remove"
 #~ msgstr "Izņemt"
@@ -5136,8 +4997,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ msgstr "Skripti"
 
 #, fuzzy
-#~| msgctxt "@title:inmenu"
-#~| msgid "States"
 #~ msgctxt ""
 #~ "@option:check whether message is marked as translated/reviewed/approved "
 #~ "(depending on your role)"
@@ -5145,10 +5004,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ msgstr "Stāvokļi"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid ""
-#~| "Error opening the following files:\n"
-#~| "\n"
 #~ msgctxt "@info"
 #~ msgid "Error opening the file"
 #~ msgstr ""
@@ -5156,20 +5011,14 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ "\n"
 
 #, fuzzy
-#~| msgctxt "@label:chooser"
-#~| msgid "Default language:"
 #~ msgid "Default source language:"
 #~ msgstr "Noklusētā valoda:"
 
 #, fuzzy
-#~| msgctxt "@label:chooser"
-#~| msgid "Default language:"
 #~ msgid "Default target language:"
 #~ msgstr "Noklusētā valoda:"
 
 #, fuzzy
-#~| msgctxt "@label:textbox"
-#~| msgid "Glossary:"
 #~ msgid "Glossary file:"
 #~ msgstr "Vārdnīca:"
 
@@ -5285,7 +5134,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ msgstr "Process"
 
 #, fuzzy
-#~| msgid "*.lokalize|Lokalize translation project"
 #~ msgid "*.lokalize *.ktp|Lokalize translation project"
 #~ msgstr "*.lokalize|Lokalize tulkošanas projekts"
 
@@ -5312,8 +5160,6 @@ msgstr "Kopēt avotu uz tulkojumu"
 #~ msgstr "Atjaunot"
 
 #, fuzzy
-#~| msgctxt "@info"
-#~| msgid "Error opening the file <filename>%1</filename> for synchronization"
 #~ msgctxt "@info %1 is full filename"
 #~ msgid "Error opening the file <filename>%1</filename> for synchronization"
 #~ msgstr "Kļūda atverot failu <filename>%1</filename> sinhronizācijai"
