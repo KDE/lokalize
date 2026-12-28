@@ -58,7 +58,7 @@ private:
     QStackedLayout *m_stackedLayout{};
 
     Catalog *m_catalog{};
-    QMap<DocPos, QPair<Note, int>> m_unfinishedNotes; // note and its index
+    QMap<DocPos, std::pair<Note, int>> m_unfinishedNotes; // note and its index
     QMultiMap<int, QString> m_tempNotes;
     QMultiMap<int, QString> m_pologyNotes;
     QMultiMap<int, QString> m_languageToolNotes;

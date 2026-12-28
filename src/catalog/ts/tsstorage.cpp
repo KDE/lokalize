@@ -16,7 +16,6 @@
 
 #include <QElapsedTimer>
 #include <QList>
-#include <QPair>
 #include <QString>
 #include <QXmlStreamReader>
 
