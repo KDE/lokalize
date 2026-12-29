@@ -17,7 +17,6 @@
 #include <QDialog>
 #include <QTimer>
 
-class QModelIndex;
 class QTreeView;
 
 namespace TM

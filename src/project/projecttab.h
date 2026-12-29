@@ -21,8 +21,6 @@ class KProcess;
 class KXMLGUIClient;
 class QContextMenuEvent;
 class QLineEdit;
-class QProgressBar;
-class QStackedLayout;
 
 /**
  * Project Overview Tab

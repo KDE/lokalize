@@ -19,10 +19,6 @@
 class Catalog;
 class FlowLayout;
 class QAction;
-class QDragEnterEvent;
-class QDropEvent;
-class QEvent;
-class QFrame;
 class QScrollArea;
 class QByteArray;
 

@@ -40,6 +40,7 @@ class QMenu;
 class QUrl;
 class QStackedLayout;
 class QByteArray;
+class QProgressBar;
 
 namespace TM
 {

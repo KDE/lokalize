@@ -21,7 +21,6 @@ class LedsWidget;
 class TranslationUnitTextEdit;
 class KLed;
 class QContextMenuEvent;
-class QDragEnterEvent;
 class QLabel;
 class QTabBar;
 

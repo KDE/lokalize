@@ -20,10 +20,6 @@
 class TMResultsSortFilterProxyModel;
 class Ui_QueryOptions;
 class KXMLGUIClient;
-class QCheckBox;
-class QComboBox;
-class QSortFilterProxyModel;
-class QTreeView;
 class QaView;
 
 namespace TM

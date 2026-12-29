@@ -18,7 +18,6 @@
 
 class QMouseEvent;
 class SyntaxHighlighter; // TODO: rename
-class KCompletionBox;
 class MyCompletionBox;
 
 class TranslationUnitTextEdit : public KTextEdit

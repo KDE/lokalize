@@ -16,7 +16,6 @@
 
 #include <QDockWidget>
 
-class QTreeView;
 class CatalogTreeFilterModel;
 class CatalogTreeModel;
 class Catalog;

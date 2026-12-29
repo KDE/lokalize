@@ -24,7 +24,6 @@ class Glossary;
 }
 namespace GlossaryNS
 {
-class GlossaryTab;
 }
 namespace TM
 {

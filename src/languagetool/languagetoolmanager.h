@@ -11,7 +11,6 @@
 
 #include <QObject>
 
-class QColor;
 class QNetworkAccessManager;
 
 class LanguageToolManager : public QObject
