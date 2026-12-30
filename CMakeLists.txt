@@ -24,6 +24,7 @@ include(ECMQtDeclareLoggingCategory)
 include(ECMAddTests)
 include(KDEClangFormat)
 include(KDEGitCommitHooks)
+include(ECMDeprecationSettings)
 
 option(BUILD_DOC "Whether to build the documentation" ON)
 
@@ -59,6 +60,9 @@ set_package_properties(
     TYPE        REQUIRED
     PURPOSE     "Required to build Lokalize.")
 
+ecm_set_disabled_deprecation_versions(QT 6.13.0
+    KF 6.33.0
+)
 
 add_definitions(-DQT_ENABLE_STRICT_MODE_UP_TO=0x060600)
 
