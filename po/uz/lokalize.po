@@ -1886,7 +1886,7 @@ msgstr "Tarjima qilinmagan:"
 #, kde-format
 msgctxt "@action"
 msgid "Hide"
-msgstr "Yarişiriş"
+msgstr "Yaşiriş"
 
 #: src/editorview.cpp:66
 #, kde-format
@@ -1968,7 +1968,7 @@ msgstr "Muntazam ifodalar"
 #: src/filesearch/filesearchoptions.ui:63 src/tm/queryoptions.ui:95
 #, kde-format
 msgid "Target:"
-msgstr "Manzil:"
+msgstr "Maqsad:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, matchCase)
 #: src/filesearch/filesearchoptions.ui:73
@@ -2739,7 +2739,7 @@ msgstr "(böş)"
 #, kde-format
 msgctxt "@info:label"
 msgid "From:"
-msgstr "Dan:"
+msgstr "Kimdan:"
 
 #: src/noteeditor.cpp:45
 #, kde-format
@@ -3247,7 +3247,7 @@ msgstr "&Elektron poçta:"
 #, kde-format
 msgctxt "@label:textbox"
 msgid "&Name:"
-msgstr "&Nomi:"
+msgstr "&Ism:"
 
 #. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_authorName)
 #: src/prefs/prefs_identity.ui:74
@@ -4219,7 +4219,7 @@ msgstr "Mahalliy"
 #: src/tm/dbparams.ui:104
 #, kde-format
 msgid "Name:"
-msgstr "Ismi:"
+msgstr "Nomi:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/tm/dbparams.ui:114
